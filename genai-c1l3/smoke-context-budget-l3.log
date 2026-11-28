@@ -1,0 +1,77 @@
+tiktoken 0.14.0 | python 3.12.16
+--- encoding o200k_base ---
+== A: 10 docs, 6 history turns ==
+    system:     62 tokens
+     tools:     48 tokens
+   history:     63 tokens
+      docs:    970 tokens
+  question:     23 tokens
+      used:   1166 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   5507 tokens
+verdict: FITS
+
+== B: 40 docs (overflow case) ==
+    system:     62 tokens
+     tools:     48 tokens
+   history:     63 tokens
+      docs:   3880 tokens
+  question:     23 tokens
+      used:   4076 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   2597 tokens
+verdict: FITS
+
+== C: 40 docs cut to top 10 + last 2 turns ==
+    system:     62 tokens
+     tools:     48 tokens
+   history:     19 tokens
+      docs:    970 tokens
+  question:     23 tokens
+      used:   1122 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   5551 tokens
+verdict: FITS
+
+--- encoding cl100k_base ---
+== A: 10 docs, 6 history turns ==
+    system:    130 tokens
+     tools:     48 tokens
+   history:    109 tokens
+      docs:   1810 tokens
+  question:     47 tokens
+      used:   2144 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   4529 tokens
+verdict: FITS
+
+== B: 40 docs (overflow case) ==
+    system:    130 tokens
+     tools:     48 tokens
+   history:    109 tokens
+      docs:   7240 tokens
+  question:     47 tokens
+      used:   7574 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   -901 tokens
+verdict: OVERFLOW by 901
+
+== C: 40 docs cut to top 10 + last 2 turns ==
+    system:    130 tokens
+     tools:     48 tokens
+   history:     36 tokens
+      docs:   1810 tokens
+  question:     47 tokens
+      used:   2071 tokens
+   reserve:    700 tokens (answer)
+    margin:    819 tokens (10% of 8192)
+      left:   4602 tokens
+verdict: FITS
+
+NOTE: counts are tiktoken encodings of the exact strings in this file;
+the window number 8192 belongs to the local small model, not to a hosted one.

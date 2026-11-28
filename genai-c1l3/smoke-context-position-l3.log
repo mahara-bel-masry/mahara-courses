@@ -1,0 +1,19 @@
+llama_cpp model: models/SmolLM2-135M-Instruct-Q8_0.gguf | llama_cpp 0.3.38 | greedy, max_tokens=16
+tiktoken 0.14.0 | python 3.12.16
+task: key=value pairs, ask value of one key (true value cairo-7391)
+
+control: no context    tiktoken=   14 model=   45 correct=no  answer='The value of k02 is 1.'
+n=5  k02 first         tiktoken=   69 model=  128 correct=no  answer='The value of k02 is 1000.'
+n=5  k02 middle        tiktoken=   69 model=  128 correct=no  answer='The value of k02 is 1021.'
+n=5  k02 last          tiktoken=   69 model=  128 correct=no  answer='The value of k02 is 1021.'
+
+n=10 k05 first         tiktoken=  109 model=  193 correct=no  answer='The value of k05 is 1030.'
+n=10 k05 middle        tiktoken=  109 model=  193 correct=no  answer='The value of k05 is 1049.'
+n=10 k05 last          tiktoken=  109 model=  193 correct=no  answer='The value of k05 is 1042.'
+
+n=20 k10 first         tiktoken=  189 model=  323 correct=no  answer='The value of k10 is 1000.'
+n=20 k10 middle        tiktoken=  189 model=  323 correct=no  answer='The value of k10 is 1112.'
+n=20 k10 last          tiktoken=  189 model=  323 correct=no  answer='The value of k10 is 1112.'
+
+summary: {"no context": false, "n5-first": false, "n5-middle": false, "n5-last": false, "n10-first": false, "n10-middle": false, "n10-last": false, "n20-first": false, "n20-middle": false, "n20-last": false}
+NOTE: 135M model = [L] stand-in. A capable hosted model needs its own run [W].
