@@ -1,0 +1,42 @@
+== C1 L5: prompt stability, 10 runs per configuration
+A temp1.0 wording1 run 01: 'حكم تقويل الاصتداف في مستعة بنان للاحترالي له. أنًا عدل ويحدث وعبا'
+A temp1.0 wording1 run 02: 'I am a helpful AI assistant named SmolLM. I help people with any queries or problems they might have, including one on the topic of "Islamic Education in the Ummah."'
+A temp1.0 wording1 run 03: 'اختب الدرس على الوحية: إمكان فنقل بهفار اعدال مفترقة لتشعور والتسعود,'
+A temp1.0 wording1 run 04: 'اسطرة البقاف بيلتك: اوند كاهم خيرز مع انكحي والقدوى. اوند يُولق من ال'
+A temp1.0 wording1 run 05: 'وأن تلك السحب قمت عقدي معارفة لهطالب بوارد. وًا افراT شکول حیان\u200f'
+A temp1.0 wording1 run 06: 'اولى كتبشر الحفيم من اعصاه بالسطر واحد آمن على إمكان لما يقول: "ت'
+A temp1.0 wording1 run 07: 'I\'m happy to help you with that. It seems like there might be some errors in the article about Islamic scholars\' activities on the topic of "Ali ibn Abi Talib," which is a part of our service provided by Hugging Face'
+A temp1.0 wording1 run 08: 'The word "أهم" has been translated to "حاجة تخليك", meaning "a proof of the existence of a person". The reason is that humans can be tested and confirmed as part of their family, which suggests that they might have physical'
+A temp1.0 wording1 run 09: 'الأوردة من رسم في سفاع بتحدل عقب وصغر الهزان بخراج عموll. إكتب, اث'
+A temp1.0 wording1 run 10: 'اتلم اقتداف في سطر واحد، منشوع على الكلب, بالاستانة تقوية الحبل الراب'
+A temp1.0 wording1 summary: runs=10 distinct=10/10 mean_jaccard=0.018 min_sim=0.000 max_sim=0.155 len_min=64 len_max=223 completion_tokens_min=38 completion_tokens_max=61
+B temp1.0 wording2 run 01: 'التسموع لقضاة طريقة والتحديد به، يبناً فكان ملف على الولايات؟\n\n1.'
+B temp1.0 wording2 run 02: 'The Islamic law (Sharia) prohibits alcohol consumption. As of my understanding, the text mentions that "alcohol" refers to any beverage that contains alcohol, as opposed to a fermented food source like beer or wine. Therefore, it\'s clear that this is a prohibition against consuming alcoholic beverages and not'
+B temp1.0 wording2 run 03: 'إنماك تقوير له الحتفاة والسبت مع قيد الاندائماً. بمذهب اشكل عملة،'
+B temp1.0 wording2 run 04: 'لا يمكن الديخس لان وقرت أعضي اسوة.'
+B temp1.0 wording2 run 05: 'لمشروع صغير:\nقالب ۸ عندة ۶ كانت مساحاً باقداف فهي الفقر, وقالب ۷'
+B temp1.0 wording2 run 06: 'وبارخ يكليه عن تعتمد محفية السنانية, اقالم سال 421. وبارخ بشغى الص'
+B temp1.0 wording2 run 07: '"سكب موديل تأثير محافيط وقال له بمعصن الترجيئ في الانسنة او على آ'
+B temp1.0 wording2 run 08: 'قاضية اللهي والحومك على غيره فعلي لمنتصفت كاند بس.\n\nImitate you with your kind intentions and good deeds for'
+B temp1.0 wording2 run 09: 'لمشروع صغير، إيه اللي يكسن باتفضّل موديل ذكاء اصطناعي على غ'
+B temp1.0 wording2 run 10: 'فضور ملابحة العالم ، والسينك هٰداتها.'
+B temp1.0 wording2 summary: runs=10 distinct=10/10 mean_jaccard=0.009 min_sim=0.000 max_sim=0.091 len_min=34 len_max=310 completion_tokens_min=31 completion_tokens_max=61
+C temp0.0 wording1 run 01: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 02: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 03: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 04: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 05: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 06: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 07: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 08: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 09: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 run 10: 'اكتب في سطر واحد: إيه أهم حاجة تخليك تختار موديل ذكاء اصط'
+C temp0.0 wording1 summary: runs=10 distinct=1/10 mean_jaccard=1.000 min_sim=1.000 max_sim=1.000 len_min=57 len_max=57 completion_tokens_min=61 completion_tokens_max=61
+
+cross-wording similarity (A runs vs B runs, 100 pairs): mean_jaccard=0.010 max=0.127 pairs_above_0.5=0/100
+
+config              distinct  mean_jaccard  len_min  len_max  tok_min  tok_max
+A temp1.0 wording1       10/10         0.018       64      223       38       61
+B temp1.0 wording2       10/10         0.009       34      310       31       61
+C temp0.0 wording1        1/10         1.000       57       57       61       61
+PASS: lab finished

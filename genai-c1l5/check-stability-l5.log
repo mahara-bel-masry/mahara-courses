@@ -1,0 +1,6 @@
+== C1 L5 checks: thresholds written before reading the log
+thresholds: min_distinct=8 len=20..400
+A distinct=10/10 echoes=0 dispersion=PASS echo=PASS length=PASS
+B distinct=10/10 echoes=0 dispersion=PASS echo=PASS length=PASS
+C distinct=1/10 echoes=10 dispersion=FAIL echo=FAIL length=PASS
+RESULT: 2 failed checks over 3 configs

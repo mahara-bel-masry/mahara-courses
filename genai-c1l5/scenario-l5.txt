@@ -1,0 +1,5 @@
+INVENTED EXAMPLE - numbers computed for illustration, not a real run
+candidate            distinct  mean_jaccard  len_min  len_max  quality_pass
+1 - short system          4/10         0.720      180      260         10/10
+2 - detailed system       9/10         0.080       90      410          7/10
+3 - no system            10/10         0.020       60      520          4/10
