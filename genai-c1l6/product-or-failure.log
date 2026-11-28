@@ -1,0 +1,7 @@
+== C1 L6 product_or_failure demo: 5 fixed inputs, expected price 850
+good            OK   name='شاحن سريع 65 واط' price=850.0
+prose           FAIL kind=parse reason=Expecting value at 0
+no_tags         FAIL kind=schema reason=tags missing
+empty_name      FAIL kind=schema reason=name string_too_short
+copied_example  FAIL kind=content reason=price 120.0 != 850
+PASS: demo finished

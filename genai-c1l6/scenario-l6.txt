@@ -1,0 +1,5 @@
+INVENTED EXAMPLE - numbers computed for illustration, not a real run
+candidate                    runs  valid  content_ok  model_calls
+1 - instruction only           20   6/20        5/20           38
+2 - json_object + schema       20  17/20       12/20           26
+3 - schema + example + repair  20  19/20       16/20           24

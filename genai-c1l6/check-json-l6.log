@@ -1,0 +1,6 @@
+== C1 L6 checks: thresholds written before reading the log
+thresholds: min_valid=8/10 min_content=8/10
+A valid=0/10 content=0/10 validity=FAIL content_check=FAIL
+B valid=3/10 content=0/10 validity=FAIL content_check=FAIL
+C valid=6/10 content=0/10 validity=FAIL content_check=FAIL
+RESULT: 6 failed checks over 3 configs

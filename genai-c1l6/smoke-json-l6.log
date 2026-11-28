@@ -1,0 +1,65 @@
+A run 01: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'Here is a JSON string with the values expected when reading an order from a se'
+A run 02: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'أمر الفاد زقة: [1] "سعره 850 جنيه مصري، متوفر في المخزن" أن لكثانی این ژوب محد'
+A run 03: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'حجمت على هي صساد معبره: انظاف المنتج والوقت. المخطأ: parse: Expecting value at'
+A run 04: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Extra data at 1
+    text: '1. المنتج (name): هي شاحن سريع 65 واط، سعره 850 جنيه موسيقًة, مكانگیسًہ نفتتل.'
+A run 05: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'صحيح 65 واط، سعره 850 جنيه مش يتمون بلد. البس القانس: parse: Expecting value a'
+A run 06: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'هوّل بيانات المنتج: name (سريع 65 واط), price (рقم أكبر من صفر), currency (EGP'
+A run 07: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'أن الحوّل عمى جديد: "name (65), price (80), currency (EGP), in_stock (true/fal'
+A run 08: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: 'براية تسجيل { "name": "حوّل بيانات المنتج", "price": "0.65", "currency": "EGP"'
+A run 09: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Unterminated string starting at a
+    text: '{ "name": "حوّل بيانات المنتج دي لـ JSON", "price": 65, "currency": "EGP", "in'
+A run 10: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Expecting value at 0
+    text: '```python import json print(json.dumps({"name": "Amy", "price": 65, "currency"'
+B run 01: parse=ok schema=ok tries=2 final=ok content=fail
+    text: '{ "id": 65, "name": "سريع-3", "price": "0.200", "currency": "EGP", "in_stock":'
+B run 02: parse=ok schema=fail tries=2 final=fail content=fail err=schema: name string_too_short
+    text: '{ "name": "", "price": 65.0, "currency": "EGP", "in_stock": true, "tags": [ { '
+B run 03: parse=ok schema=fail tries=2 final=fail content=fail err=schema: name string_type
+    text: '{ "name": { "price": 12345678, "currency": "EGP", "in_stock": false, "tags": ['
+B run 04: parse=ok schema=fail tries=2 final=fail content=fail err=schema: name string_too_short
+    text: '{ "name": "", "price": 850, "currency": "EGP", "in_stock": false }'
+B run 05: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Unterminated string starting at a
+    text: '{ "name": { "description": "دي لـ JSON بالمفاتیح", "price": 65, "currency": "E'
+B run 06: parse=ok schema=fail tries=2 final=fail content=fail err=schema: name string_too_short
+    text: '{ "name": "", "price": 0.1, "currency": "EGP", "in_stock": false }'
+B run 07: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{ "name": "انتظار دوبيان معنى", "price": 65, "currency": "EGP", "in_stock": tr'
+B run 08: parse=ok schema=fail tries=2 final=fail content=fail err=schema: in_stock missing
+    text: '{ "name": "Hawaat", "price": 65, "currency": "EGP" }'
+B run 09: parse=ok schema=fail tries=2 final=fail content=fail err=schema: in_stock missing
+    text: '{ "name": "منتج", "price": 65, "currency": "EGP" }'
+B run 10: parse=ok schema=ok tries=2 final=ok content=fail
+    text: '{ "name": "عزوب", "price": 65.0, "currency": "EGP", "in_stock": true, "tags": '
+C run 01: parse=fail schema=fail tries=2 final=fail content=fail err=parse: Unterminated string starting at a
+    text: '{ "name": "Kabul USB-C", "price": 120, "" :" حوّل بيانات المنتج دي لـ JSON بال'
+C run 02: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{"name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true, "tag'
+C run 03: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true, "ta'
+C run 04: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true, "ta'
+C run 05: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{ "name": "KBB-USB-C", "price": 120, "currency": "EGP", "in_stock": true, "tag'
+C run 06: parse=ok schema=ok tries=1 final=ok content=fail
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true, "ta'
+C run 07: parse=ok schema=fail tries=2 final=fail content=fail err=schema: tags missing
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true }'
+C run 08: parse=ok schema=fail tries=2 final=fail content=fail err=schema: tags missing
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true }'
+C run 09: parse=ok schema=ok tries=2 final=ok content=fail
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true, "ta'
+C run 10: parse=ok schema=fail tries=2 final=fail content=fail err=schema: tags missing
+    text: '{ "name": "كابل USB-C", "price": 120, "currency": "EGP", "in_stock": true }'
+A summary: runs=10 first_try=0 final=0 retried=10 content_ok=0
+B summary: runs=10 first_try=1 final=3 retried=9 content_ok=0
+C summary: runs=10 first_try=5 final=6 retried=5 content_ok=0
+RESULT: valid objects 9/30, content matches source 0/30
+PASS: lab finished
