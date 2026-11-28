@@ -1,0 +1,15 @@
+== lesson 2 code greeting measurement ==
+python: 3.12.16 | tiktoken: 0.14.0 | measured 2026-11-27
+
+-- cl100k_base
+code with greeting: 28 tokens
+code without greeting (empty string): 22 tokens
+greeting alone (أهلا بكم): 6 tokens -> ['أ', 'ه', 'لا', ' ب', 'ك', 'م']
+long EN word 'antidisestablishmentarianism': 6 tokens -> ['ant', 'idis', 'establish', 'ment', 'arian', 'ism']
+
+-- o200k_base
+code with greeting: 29 tokens
+code without greeting (empty string): 24 tokens
+greeting alone (أهلا بكم): 5 tokens -> ['أ', 'ه', 'لا', ' ب', 'كم']
+long EN word 'antidisestablishmentarianism': 6 tokens -> ['ant', 'idis', 'est', 'ablishment', 'arian', 'ism']
+

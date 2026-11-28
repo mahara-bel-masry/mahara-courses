@@ -1,0 +1,96 @@
+== lesson 2 token report ==
+python: 3.12.16 | platform: x86_64
+tiktoken: 0.14.0
+price basis: gpt-4o input $2.50 per 1M tokens (developers.openai.com/api/docs/models/gpt-4o opened 2026-11-27; gpt-4o listed Deprecated; price is a worked example of the arithmetic)
+vocab: cl100k_base n_vocab=100277 | o200k_base n_vocab=200019
+model map (tiktoken.encoding_name_for_model): gpt-4o -> o200k_base | gpt-4 -> cl100k_base
+
+== text: EN
+We use tokens to measure how much every prompt costs before we send it
+encoding: cl100k_base
+chars: 70
+words: 14
+tokens: 14
+chars_per_token: 5.00
+words_per_token: 1.00
+cost_usd: 3.5e-05
+
+== text: AR
+إحنا بنقيس تكلفة كل برومبت بالتوكنز قبل ما نبعته وده بيوفر فلوس
+encoding: cl100k_base
+chars: 63
+words: 12
+tokens: 49
+chars_per_token: 1.29
+words_per_token: 0.24
+cost_usd: 0.0001225
+
+== text: CODE
+import tiktoken
+enc = tiktoken.get_encoding("cl100k_base")
+print(len(enc.encode("أهلا بكم")))
+encoding: cl100k_base
+chars: 93
+words: 14
+tokens: 28
+chars_per_token: 3.32
+words_per_token: 0.50
+cost_usd: 7e-05
+
+== text: JSON
+{"product": "headphones", "السعر": 450, "الحالة": "في الطريق"}
+encoding: cl100k_base
+chars: 62
+words: 7
+tokens: 31
+chars_per_token: 2.00
+words_per_token: 0.23
+cost_usd: 7.75e-05
+
+== text: EN
+We use tokens to measure how much every prompt costs before we send it
+encoding: o200k_base
+chars: 70
+words: 14
+tokens: 14
+chars_per_token: 5.00
+words_per_token: 1.00
+cost_usd: 3.5e-05
+
+== text: AR
+إحنا بنقيس تكلفة كل برومبت بالتوكنز قبل ما نبعته وده بيوفر فلوس
+encoding: o200k_base
+chars: 63
+words: 12
+tokens: 27
+chars_per_token: 2.33
+words_per_token: 0.44
+cost_usd: 6.75e-05
+
+== text: CODE
+import tiktoken
+enc = tiktoken.get_encoding("cl100k_base")
+print(len(enc.encode("أهلا بكم")))
+encoding: o200k_base
+chars: 93
+words: 14
+tokens: 29
+chars_per_token: 3.21
+words_per_token: 0.48
+cost_usd: 7.25e-05
+
+== text: JSON
+{"product": "headphones", "السعر": 450, "الحالة": "في الطريق"}
+encoding: o200k_base
+chars: 62
+words: 7
+tokens: 22
+chars_per_token: 2.82
+words_per_token: 0.32
+cost_usd: 5.5e-05
+
+== messages per 1 USD at price basis ==
+1 USD buys 400,000 input tokens at $2.50 per 1M
+EN on cl100k_base (14 tokens): 28,571 messages per 1 USD
+AR on cl100k_base (49 tokens): 8,163 messages per 1 USD
+AR on o200k_base (27 tokens): 14,815 messages per 1 USD

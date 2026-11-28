@@ -1,0 +1,21 @@
+python: 3.12.16 | tiktoken: 0.14.0
+
+== EN on cl100k_base: 14 tokens
+We |  use |  tokens |  to |  measure |  how |  much |  every |
+prompt |  costs |  before |  we |  send |  it
+
+== AR on cl100k_base: 49 tokens
+إ | ح | ن | ا |  ب | ن | ق | ي | س |  ت | ك | ل | ف | ة |  ك | ل
+|  ب | رو | م | ب | ت |  ب | ال | ت | و | ك | ن | ز |  ق | ب | ل
+|  م | ا |  ن | ب | ع | ت | ه |  و | ده |  ب | ي | و | ف | ر |
+ف | ل | و | س
+
+== EN on o200k_base: 14 tokens
+We |  use |  tokens |  to |  measure |  how |  much |  every |
+prompt |  costs |  before |  we |  send |  it
+
+== AR on o200k_base: 27 tokens
+إ | ح | نا |  بن | ق | يس |  تكلفة |  كل |  بر | وم | بت |  بالت
+| و | كن | ز |  قبل |  ما |  ن | بع | ته |  و | ده |  ب | يو |
+فر |  فل | وس
+
