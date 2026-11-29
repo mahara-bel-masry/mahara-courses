@@ -1,0 +1,27 @@
+== versions ==
+python 3.12.16 | numpy 2.5.5 | sentence-transformers 6.3.0 | torch 2.15.0+cpu
+model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (384-dim embeddings)
+judge: cosine(candidate, reference) >= 0.8  (stand-in judge, not an LLM)
+
+== scores ==
+case | right score | right verdict | wrong score | wrong verdict
+  مدة الإرجاع | 0.684 | reject | 0.717 | reject
+  مدة الشحن | 0.752 | reject | 0.697 | reject
+  مدة الضمان | 0.698 | reject | 0.765 | reject
+  التقسيط | 0.725 | reject | 0.738 | reject
+  الشحن المجاني | 0.612 | reject | 0.923 | accept
+  المنتجات المستعملة | 0.178 | reject | 0.998 | accept
+  الأغذية | 0.853 | accept | 0.920 | accept
+  الدفع عند الاستلام | 0.441 | reject | 0.853 | accept
+
+right answers accepted: 1/8
+wrong answers accepted: 4/8
+
+== plain fact check (digits in candidate must equal digits in reference), only cases with digits in the reference ==
+  مدة الإرجاع | reference digits ['14'] | wrong answer digits ['30'] | caught: True
+  مدة الشحن | reference digits ['3', '5'] | wrong answer digits ['10', '12'] | caught: True
+  التقسيط | reference digits ['6'] | wrong answer digits ['24'] | caught: True
+  الشحن المجاني | reference digits ['500'] | wrong answer digits ['50'] | caught: True
+  الدفع عند الاستلام | reference digits ['10000'] | wrong answer digits ['10000'] | caught: False
+wrong answers caught by the digit check: 4/5
+note: the digit check cannot judge the yes/no flips.
