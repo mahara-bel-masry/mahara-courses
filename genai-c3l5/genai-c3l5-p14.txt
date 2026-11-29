@@ -1,0 +1,24 @@
+## القسم 14: موديل صغير بيلخّص
+
+الجزء [L] بنبدّل القاعدة بموديل: SmolLM2-135M-Instruct-Q8_0 بدرجة حرارة صفر. ده بديل صغير للتجربة، مش موديل إنتاج. ده الكود زي ما هو:
+
+```python
+    def llm_sum(old, folded):
+        conv = "\n".join(f"{r}: {t}" for r, t in folded)
+        prompt = ("Update the running summary of a support chat. Keep every order number, city and delivery time.\n"
+                  f"Old summary: {old or '(empty)'}\nNew messages:\n{conv}\nNew summary:")
+        r = llm.create_chat_completion(messages=[{"role": "user", "content": prompt}], temperature=0, max_tokens=SUMCAP)
+        s = r["choices"][0]["message"]["content"].strip()
+        ids = ENC.encode(s)
+        return ENC.decode(ids[:SUMCAP]) if len(ids) > SUMCAP else s
+```
+
+الـ prompt بيطلب من الموديل يحدّث الملخص ويحتفظ بكل رقم طلب ومدينة وميعاد توصيل. الإخراج بيتقص عند مية وخمسين token. ده سطرين اللوج بتوعه:
+
+```text
+[L] SmolLM2-135M-Instruct-Q8_0, temperature 0
+model: turn 10 398 | turn 20 485 | turn 40 494 | max 500 | calls 28 | facts 0 of 3
+summary starts: User: Can I change the colour before it ships?  assistant: Thanks for 
+```
+
+السقف اتحفظ، بس الحقائق صفر من تلاتة. وأول الملخص في اللوج هو سؤال ورد من المحادثة نفسها بنصه. يعني الموديل الصغير ده في الإعداد ده بدأ الملخص بنسخ من المحادثة، ومحافظش على أي حقيقة من التلاتة.

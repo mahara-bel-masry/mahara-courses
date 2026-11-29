@@ -1,0 +1,29 @@
+## القسم 11: الحلقة اللي بتطبّق التلات سياسات
+
+دالة run بتمشي الأربعين دور وبتطبّق سياسة من تلاتة: full، يعني التاريخ كله. trim، يعني قص لحد السقف. summary، يعني تلخيص. ده الكود زي ما هو:
+
+```python
+def run(policy, summarizer, log):
+    summary, recent, calls, hist = "", [], 0, []
+    maxc = 0; rows = []
+    for i, (u, a) in enumerate(script(), 1):
+        recent += [("user", u), ("assistant", a)]; hist += [("user", u), ("assistant", a)]
+        if policy == "full": text = ctx_text("", hist)
+        elif policy == "trim":
+            while tok(ctx_text("", recent)) > CAP and len(recent) > KEEP_MIN: recent.pop(0)
+            text = ctx_text("", recent)
+        else:
+            folded = []
+            while tok(ctx_text(summary, recent)) > CAP and len(recent) > KEEP_MIN:
+                folded.append(recent.pop(0))
+                if len(folded) >= 2 and tok(ctx_text(summary, recent)) <= CAP: break
+            if folded:
+                summary = summarizer(summary, folded); calls += 1
+                while tok(ctx_text(summary, recent)) > CAP and len(recent) > KEEP_MIN: recent.pop(0)
+            text = ctx_text(summary, recent)
+        n = tok(text); maxc = max(maxc, n)
+        if i in (1, 5, 10, 20, 30, 40): rows.append((i, n))
+    return text, maxc, rows, calls, summary
+```
+
+في سياسة full السياق هو التاريخ كله. في trim، طول ما العدّ فوق السقف بنشيل أقدم رسالة. في summary، طول ما العدّ فوق السقف بنشيل أقدم رسايل في قايمة folded، وبعدين بنادي الملخّص مرة واحدة بالملخص القديم والرسايل المشالة، ونزوّد العدّاد calls. ولو السياق لسه فوق السقف بعد الملخص، بنشيل رسايل زيادة من الأقدم من غير ما تتلخّص. وفي الآخر نحسب max، أكبر حجم شفناه.

@@ -1,0 +1,20 @@
+## القسم 8: المحادثة المتفبركة
+
+المحادثة بتتبني في دالة script. ده الكود زي ما هو:
+
+```python
+def script():
+    t = []
+    for i in range(1, 41):
+        if i == 2: u = "My order number is A-4417, please keep it in mind."
+        elif i == 5: u = "I live in Tanta, so deliver there."
+        elif i == 9: u = "Deliver only after 6 PM, I am at work before that."
+        else: u = FILL[(i * 3) % len(FILL)] + f" (question {i})"
+        a = f"Thanks for asking about turn {i}. A support agent will check this and answer you with the details soon."
+        t.append((u, a))
+    return t
+```
+
+الدالة بتلف على أربعين دور. في الدور التاني المستخدم بيقول رقم الطلب، وفي الخامس المدينة، وفي التاسع ميعاد التوصيل. باقي الأدوار أسئلة من قايمة FILL، ورد الدعم نفس الجملة بس برقم الدور.
+
+ده سيناريو مصنوع للقياس، مش محادثة حقيقية. بيبيّن الميكانيكا، وما بيقولش حاجة عن محادثات الناس الحقيقية.

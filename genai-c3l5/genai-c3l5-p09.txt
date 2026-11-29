@@ -1,0 +1,15 @@
+## القسم 9: السياق اللي بيتبعت
+
+السياق اللي بيروح للموديل بيتبني في دالة ctx_text، وبعدها دالة present بتشوف الحقائق. ده الكود زي ما هو:
+
+```python
+def ctx_text(summary, recent):
+    s = "SYSTEM: you are a support agent.\n"
+    if summary: s += "SUMMARY: " + summary + "\n"
+    return s + "\n".join(f"{r}: {t}" for r, t in recent)
+def present(text): return {k: (v in text) for k, v in FACTS.items()}
+```
+
+ctx_text بتبدأ بسطر system، وبعده سطر SUMMARY لو في ملخص، وبعده الرسايل الأخيرة سطر لكل رسالة. اللي بنعدّه بالـ tokens هو النص ده كله.
+
+present بتفحص بسيط: هل النص الحرفي لكل حقيقة موجود في السياق. يعني لو الملخص اتكتب بصياغة تانية، الفحص ده هيقول إن الحقيقة مش موجودة. ده حدّ في القياس بنقوله من الأول.

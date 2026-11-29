@@ -1,0 +1,22 @@
+## القسم 10: قاعدتين للتلخيص
+
+في الجزء [R] التلخيص بقاعدة مكتوبة في الكود، من غير موديل. القاعدة الأولى rule_sum، والتانية rule_pin. ده الكود زي ما هو:
+
+```python
+def rule_sum(old, folded):
+    add = " | ".join(" ".join(t.split()[:12]) for r, t in folded if r == "user")
+    s = (old + " | " + add) if old else add
+    ids = ENC.encode(s)
+    return ENC.decode(ids[-SUMCAP:]) if len(ids) > SUMCAP else s   # keep the newest tokens
+def rule_pin(old, folded):
+    add = " | ".join(t for r, t in folded if r == "user" and "?" not in t)   # keep user statements, drop questions
+    s = (old + " | " + add) if (old and add) else (old or add)
+    ids = ENC.encode(s)
+    return ENC.decode(ids[-SUMCAP:]) if len(ids) > SUMCAP else s
+```
+
+rule_sum بتاخد أول اتناشر كلمة من كل رسالة مستخدم اتشالت، وتضيفها للملخص القديم، ولو الملخص عدّى مية وخمسين token بتحتفظ بآخر مية وخمسين بس.
+
+rule_pin بتحتفظ برسايل المستخدم اللي مفيهاش علامة استفهام، يعني الجمل الخبرية، وبتسيب الأسئلة. وبرضه سقف الملخص مية وخمسين token.
+
+rule_pin قاعدة لعبة مصنوعة عشان الحقائق المزروعة جمل خبرية. مش حل جاهز لتطبيق حقيقي.
