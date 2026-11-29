@@ -1,0 +1,6 @@
+## Lighthouse SEO before/after (lighthouse 13.6.0, Google Chrome 157.0.8103.78 , node v26.13.1), one run each, tiny local pages
+[before] seo score: 0.8; failed audits: document-title, meta-description; requested: http://127.0.0.1:8125/
+[after] seo score: 1; failed audits: ; requested: http://127.0.0.1:8126/
+[after] sitemap.xml well-formed: yes
+[after] JSON-LD parses: True
+NOT measured by Lighthouse SEO: sitemap and structured data (checked only for well-formedness above).
