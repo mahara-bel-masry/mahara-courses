@@ -1,0 +1,6 @@
+Course 4 intro sources, opened 29 Nov 2026.
+[1] https://arxiv.org/abs/2005.11401 (Lewis et al., "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", arXiv v4, 12 Apr 2021). Introduction: pre-trained models "cannot easily expand or revise their memory, can't straightforwardly provide insight into their predictions, and may produce 'hallucinations'"; RAG = parametric memory (pre-trained seq2seq) plus non-parametric memory (dense vector index of Wikipedia) accessed with a retriever.
+[2] https://pypi.org/project/pytest/ (page shows pytest v9.2.0).
+[3] https://pypi.org/project/langchain/ (page shows langchain v1.5.2).
+[4] https://pypi.org/project/langgraph/ (page shows langgraph v1.2.24).
+Course content (lesson names, goals, labels) is from genai-diploma-outline-v3.md, Course 4 rows 21-27 (390 minutes planned, not stated in the video). Labels in the outline: L21 and L22 [L] small model plus [W] hosted; L23 [R] caching mechanics; L24 [R] pytest; L25 [R] local callbacks tracing plus [W] LangSmith hosted; L26 [R] redaction measurement; L27 no run. Nothing in the intro states a result of those lessons.
