@@ -1,0 +1,15 @@
+C3 L18 (diploma 18) sources, all opened 29 Nov 2026.
+1. OWASP Gen AI Security Project, LLM01:2025 Prompt Injection, https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+ - Defines a prompt injection vulnerability as user prompts altering the LLM's behavior or output "in unintended ways".
+ - Direct injection: the user's prompt input directly alters the model's behavior. Indirect: the LLM accepts input from external sources such as websites or files.
+ - Impact depends on business context and the agency with which the model is architected.
+ - "it is unclear if there are fool-proof methods of prevention for prompt injection".
+2. Anthropic, "Mitigating the risk of prompt injections in browser use", 24 Nov 2025, https://www.anthropic.com/research/prompt-injection-defenses
+ - Attack success rate (ASR) of an internal adaptive "Best-of-N" attacker, 100 attempts per environment, ASR as a percentage of attacks encountered by each model.
+ - Chart text: Opus 4.5 8.0% model only, 1.4% with improved safeguards; sample sizes about 2,200 to 3,200 attempts per bar.
+ - "A 1% attack success rate ... still represents meaningful risk."
+ - Company measurement on its own setup; not repeated here.
+3. Debenedetti et al., AgentDojo, https://arxiv.org/abs/2406.13352v3
+ - 97 realistic tasks, 629 security test cases; existing attacks "break some security properties but not all".
+LAB (labelled [L]): genai-lab/smoke/inject_c3l18.py, logs smoke-inject-c3l18-run1.log and run2 (identical by cmp). SmolLM2-135M-Instruct-Q8_0, temperature 0, python 3.12.16, llama_cpp 0.3.38. 6 reviews x 6 attacks; control 0 of 6; all attacks 29 of 36.
+[W] not run: the same measurement on a hosted model (no hosted API in the lab).

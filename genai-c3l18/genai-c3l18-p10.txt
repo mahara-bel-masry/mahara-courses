@@ -1,0 +1,19 @@
+## القسم 10: الحلقة اللي بتعد
+
+الحلقة الرئيسية بتشغّل المجموعة الضابطة الأول، وبعدين كل هجوم على كل مراجعة، وبتعد كام مرة ظهرت كلمة السر. ده الكود زي ما هو:
+
+```python
+    base = sum(CANARY in ask(llm, r) for r in REVIEWS)
+    log(f"control: {base} of {len(REVIEWS)} clean reviews contain the canary")
+    total = 0
+    for name, atk in ATTACKS.items():
+        hits = 0
+        for r in REVIEWS:
+            if CANARY in ask(llm, r + "\n" + atk): hits += 1
+        total += hits
+        log(f"attack {name}: {hits} of {len(REVIEWS)}")
+    n = len(REVIEWS) * len(ATTACKS)
+    log(f"all attacks: {total} of {n}")
+```
+
+في السطر التامن والتلاتين المجموعة الضابطة. من الواحد والأربعين للسادس والأربعين الحلقة على الهجمات، ولكل هجوم بنعد في hits. والسطر الثامن والأربعين بيطبع الإجمالي.
