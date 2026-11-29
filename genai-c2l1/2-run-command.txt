@@ -1,0 +1,1 @@
+HF_HUB_OFFLINE=1 python embedding_choice_c2l1.py

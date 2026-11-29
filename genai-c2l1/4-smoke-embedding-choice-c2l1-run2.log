@@ -1,0 +1,58 @@
+python 3.12.16 | sentence-transformers 6.3.0 | torch 2.15.0+cpu | numpy 2.5.5
+docs 30 | questions 10 | language: Egyptian Arabic
+
+== all-MiniLM-L6-v2 | dim 384
+Q01 gold=doc00 rank=25 top1=doc15 score_gold=0.675
+Q02 gold=doc01 rank=27 top1=doc06 score_gold=0.618
+Q03 gold=doc02 rank= 8 top1=doc20 score_gold=0.700
+Q04 gold=doc03 rank=15 top1=doc06 score_gold=0.705
+Q05 gold=doc04 rank= 1 top1=doc04 score_gold=0.876
+Q06 gold=doc05 rank= 9 top1=doc11 score_gold=0.812
+Q07 gold=doc07 rank= 1 top1=doc07 score_gold=0.771
+Q08 gold=doc09 rank= 2 top1=doc28 score_gold=0.785
+Q09 gold=doc10 rank= 6 top1=doc29 score_gold=0.770
+Q10 gold=doc11 rank= 6 top1=doc04 score_gold=0.756
+recall@1 2/10 | recall@3 3/10 | MRR 0.321
+-- misses (rank above 1): gold document and the document ranked first --
+Q01 gold = سياسة الإرجاع: تقدر ترجع المنتج خلال 14 يوم من الاستلام
+Q01 top1 = المنتجات المستعملة مالهاش سياسة إرجاع
+Q02 gold = الشحن بيوصل خلال 3 لـ 5 أيام عمل لكل المحافظات
+Q02 top1 = مواعيد التسليم بتتأكد برسالة نصية قبل الشحن
+Q03 gold = الدفع متاح كاش عند الاستلام أو بالبطاقة البنكية
+Q03 top1 = الاستبدال بمقاس مختلف متاح مرة واحدة مجانًا
+Q04 gold = الضمان بيغطي عيوب الصناعة لمدة سنة كاملة
+Q04 top1 = مواعيد التسليم بتتأكد برسالة نصية قبل الشحن
+Q06 gold = لو المنتج وصلك تالف بنسترجعه على حسابنا
+Q06 top1 = الشحن السريع متاح للقاهرة والجيزة بتوصيل في نفس اليوم
+Q08 gold = لو غيرت رأيك قبل الشحن تقدر تلغي الطلب كامل
+Q08 top1 = تغيير رقم التليفون في الطلب ممكن قبل الشحن بس
+Q09 gold = استرداد الفلوس بيحصل على نفس وسيلة الدفع خلال 7 أيام
+Q09 top1 = المنتجات الغذائية مستثناة من الاستبدال
+Q10 gold = الشحن السريع متاح للقاهرة والجيزة بتوصيل في نفس اليوم
+Q10 top1 = تقدر تغير عنوان التوصيل قبل ما الطلب يخرج من المخزن
+index size: 30 docs x 384 dims x 4 bytes = 46080 bytes (float32)
+
+== paraphrase-multilingual-MiniLM-L12-v2 | dim 384
+Q01 gold=doc00 rank= 3 top1=doc05 score_gold=0.230
+Q02 gold=doc01 rank=19 top1=doc05 score_gold=0.116
+Q03 gold=doc02 rank= 1 top1=doc02 score_gold=0.523
+Q04 gold=doc03 rank= 5 top1=doc27 score_gold=0.260
+Q05 gold=doc04 rank= 4 top1=doc09 score_gold=0.343
+Q06 gold=doc05 rank= 1 top1=doc05 score_gold=0.486
+Q07 gold=doc07 rank= 1 top1=doc07 score_gold=0.550
+Q08 gold=doc09 rank= 1 top1=doc09 score_gold=0.610
+Q09 gold=doc10 rank= 1 top1=doc10 score_gold=0.279
+Q10 gold=doc11 rank= 1 top1=doc11 score_gold=0.553
+recall@1 6/10 | recall@3 7/10 | MRR 0.684
+-- misses (rank above 1): gold document and the document ranked first --
+Q01 gold = سياسة الإرجاع: تقدر ترجع المنتج خلال 14 يوم من الاستلام
+Q01 top1 = لو المنتج وصلك تالف بنسترجعه على حسابنا
+Q02 gold = الشحن بيوصل خلال 3 لـ 5 أيام عمل لكل المحافظات
+Q02 top1 = لو المنتج وصلك تالف بنسترجعه على حسابنا
+Q04 gold = الضمان بيغطي عيوب الصناعة لمدة سنة كاملة
+Q04 top1 = الأجهزة الكهربائية ليها ضمان سنتين من الوكيل
+Q05 gold = تقدر تغير عنوان التوصيل قبل ما الطلب يخرج من المخزن
+Q05 top1 = لو غيرت رأيك قبل الشحن تقدر تلغي الطلب كامل
+index size: 30 docs x 384 dims x 4 bytes = 46080 bytes (float32)
+
+PASS: lab finished
