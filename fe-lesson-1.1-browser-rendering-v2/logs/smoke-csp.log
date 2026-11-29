@@ -1,0 +1,3 @@
+## csp
+text after load: safe
+console: Executing inline script violates the following Content Security Policy directive 'script-s
