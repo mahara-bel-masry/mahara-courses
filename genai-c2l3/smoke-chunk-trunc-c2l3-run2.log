@@ -1,0 +1,25 @@
+sentence-transformers 6.3.0 | max_seq_length 128 tokens
+
+token counts per chunk, by method (tokenizer of the model, special tokens included):
+method               chunks  min_tok  max_tok   over_limit
+fixed-100                36        8       40            0
+fixed-200                19       15       76            0
+fixed-400                12       29      136            3
+fixed-200+overlap50      25       12       72            0
+by-sentence              60       12       28            0
+3-sentence-groups        24       17       61            0
+
+fixed-400: for every question, the chunk that contains the answer sentence
+Q    doc        chunk_tok answer_inside_first_128
+Q01  returns          120                    yes
+Q02  returns            -      no chunk holds it
+Q03  shipping         128                    yes
+Q04  shipping         128                    yes
+Q05  warranty         121                    yes
+Q06  warranty          47                    yes
+Q07  payment          135                    yes
+Q08  payment            -      no chunk holds it
+Q09  privacy          136                    yes
+Q10  privacy            -      no chunk holds it
+Q11  support          131                    yes
+Q12  support            -      no chunk holds it

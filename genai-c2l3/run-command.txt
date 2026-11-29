@@ -1,0 +1,4 @@
+python chunk_compare_c2l3.py > smoke-chunk-compare-c2l3-runN.log
+python chunk_trunc_c2l3.py > smoke-chunk-trunc-c2l3-runN.log
+python chunk_show_c2l3.py > smoke-chunk-show-c2l3-runN.log
+(two runs each, N=1,2; CPU, python 3.12.16, faiss 1.16.0, sentence-transformers 6.3.0)

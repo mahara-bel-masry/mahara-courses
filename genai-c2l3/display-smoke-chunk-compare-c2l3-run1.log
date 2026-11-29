@@ -1,0 +1,46 @@
+python 3.12.16 | faiss 1.16.0 | sentence-transformers 6.3.0 | model
+    paraphrase-multilingual-MiniLM-L12-v2 | cpu
+max_seq_length 128 tokens | docs 6 | sentences 60 | questions 12
+
+method               chunks avg_chars  over_128 sent_not_whole     ans@1     ans@3     doc@1
+    doc@3    MRR index_bytes
+fixed-100                36     91.2         0           29       2/12       2/12       4/12
+    9/12  0.203      55296
+fixed-200                19    172.9         0           12       2/12       3/12       4/12
+    7/12  0.255      29184
+fixed-400                12    273.8         3            6       5/12       6/12       8/12
+    9/12  0.482      18432
+fixed-200+overlap50      25    167.8         0            0       2/12       4/12       6/12
+    10/12  0.329      38400
+by-sentence              60     53.9         0            0       2/12       4/12       5/12
+    8/12  0.319      92160
+3-sentence-groups        24    136.1         0            0       4/12       6/12       7/12
+    9/12  0.487      36864
+
+rank of the first chunk that contains the whole answer sentence ('-' = no chunk contains it):
+Q    fixed-100           fixed-200           fixed-400           fixed-200+overlap50 by-sentence
+    3-sentence-groups
+Q01  34                  16                  2                   5                   41
+    19
+Q02  -                   -                   -                   2                   9
+    1
+Q03  -                   9                   12                  14                  1
+    5
+Q04  10                  11                  1                   16                  2
+    8
+Q05  16                  10                  5                   17                  16
+    16
+Q06  1                   2                   1                   15                  3
+    1
+Q07  1                   1                   1                   1                   1
+    1
+Q08  -                   -                   -                   4                   9
+    5
+Q09  4                   1                   1                   3                   12
+    2
+Q10  -                   -                   -                   5                   5
+    5
+Q11  -                   5                   1                   5                   5
+    1
+Q12  -                   -                   -                   1                   5
+    2
