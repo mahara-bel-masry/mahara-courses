@@ -1,0 +1,31 @@
+$ pwd
+/tmp/mahara-demo/shop/src/css
+$ ls
+style.css
+$ cd ..
+$ pwd
+/tmp/mahara-demo/shop/src
+$ cd css
+$ cd ../../docs
+$ pwd
+/tmp/mahara-demo/shop/docs
+$ ls
+notes
+$ cd notes
+$ ls
+ideas.txt
+$ cd ../../public
+$ pwd
+/tmp/mahara-demo/shop/public
+$ ls
+logo.svg
+$ cd /tmp/mahara-demo/shop/src
+$ pwd
+/tmp/mahara-demo/shop/src
+$ cd /tmp/mahara-demo/shop/docs/notes
+$ pwd
+/tmp/mahara-demo/shop/docs/notes
+$ cat ../../public/logo.svg
+$ cd ~
+$ pwd
+/home/sandbox

@@ -1,0 +1,27 @@
+$ mkdir nile-shop
+$ cd nile-shop
+$ mkdir src
+$ mkdir public
+$ mkdir docs
+$ touch README.md
+$ touch src/index.html
+$ touch src/style.css
+$ touch src/app.js
+$ cp src/style.css public/style.css
+$ mv src/app.js src/main.js
+$ ls -R
+.:
+README.md
+docs
+public
+src
+
+./docs:
+
+./public:
+style.css
+
+./src:
+index.html
+main.js
+style.css

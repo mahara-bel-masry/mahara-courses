@@ -1,0 +1,20 @@
+$ mkdir a b
+$ touch a/one.txt
+$ cp a/one.txt b
+$ ls b
+one.txt
+$ ls a
+one.txt
+$ mv a/one.txt b/two.txt
+$ ls a
+$ ls b
+one.txt
+two.txt
+$ cp a/x.txt b/x.txt
+$ cat b/x.txt
+first
+$ mv a/y.txt b/y.txt
+$ cat b/y.txt
+third
+$ ls a
+x.txt
