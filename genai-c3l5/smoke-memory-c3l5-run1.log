@@ -1,0 +1,10 @@
+python 3.12.16 | tiktoken 0.14.0 cl100k_base
+cap 500 | summary cap 150 | 40 turns | facts at turns 2, 5, 9
+[R] rules, no model
+full: turn 10 398 | turn 20 791 | turn 40 1577 | max 1577 | calls 0 | facts 3 of 3
+trim: turn 10 398 | turn 20 480 | turn 40 480 | max 499 | calls 0 | facts 0 of 3
+summary: turn 10 398 | turn 20 480 | turn 40 500 | max 500 | calls 28 | facts 0 of 3
+pin: turn 10 398 | turn 20 484 | turn 40 484 | max 499 | calls 28 | facts 3 of 3
+[L] SmolLM2-135M-Instruct-Q8_0, temperature 0
+model: turn 10 398 | turn 20 485 | turn 40 494 | max 500 | calls 28 | facts 0 of 3
+summary starts: User: Can I change the colour before it ships?  assistant: Thanks for 
