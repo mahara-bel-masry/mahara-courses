@@ -1,0 +1,17 @@
+## القسم 12: اللوج: الدفتر والسجل
+
+ده باقي اللوج بتاع التشغيل الأول زي ما هو: الدفتر، وسطور السجل:
+
+```text
+ledger [{"case": "c1", "refund": 50}, {"case": "c2", "refund": 250}]
+audit
+{"seq": 1, "case": "c1", "event": "proposed", "action": "refund", "amount": 50, "needs_approval": false}
+{"seq": 2, "case": "c1", "event": "executed", "amount": 50, "by": "policy"}
+{"seq": 3, "case": "c2", "event": "proposed", "action": "refund", "amount": 250, "needs_approval": true}
+{"seq": 4, "case": "c2", "event": "executed", "amount": 250, "by": "sara"}
+{"seq": 5, "case": "c3", "event": "proposed", "action": "refund", "amount": 400, "needs_approval": true}
+{"seq": 6, "case": "c3", "event": "rejected", "amount": 400, "by": "sara", "note": "wrong customer"}
+{"seq": 7, "case": "c4", "event": "proposed", "action": "refund", "amount": 300, "needs_approval": true}
+```
+
+السجل فيه سبع سطور، والدفتر فيه اتنين، والتشغيل التاني طلع نفس السطور.

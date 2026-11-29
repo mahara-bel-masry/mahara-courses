@@ -1,0 +1,14 @@
+langgraph 1.2.24 limit 100
+c1: amount 50 paused=False ledger=1 outcome=EXECUTED
+c2: amount 250 paused=True ledger=1 after resume ledger=2 outcome=EXECUTED
+c3: amount 400 paused=True ledger=2 after resume ledger=2 outcome=BLOCKED
+c4: amount 300 paused=True ledger=2 outcome=BLOCKED (waiting for approval)
+ledger [{"case": "c1", "refund": 50}, {"case": "c2", "refund": 250}]
+audit
+{"seq": 1, "case": "c1", "event": "proposed", "action": "refund", "amount": 50, "needs_approval": false}
+{"seq": 2, "case": "c1", "event": "executed", "amount": 50, "by": "policy"}
+{"seq": 3, "case": "c2", "event": "proposed", "action": "refund", "amount": 250, "needs_approval": true}
+{"seq": 4, "case": "c2", "event": "executed", "amount": 250, "by": "sara"}
+{"seq": 5, "case": "c3", "event": "proposed", "action": "refund", "amount": 400, "needs_approval": true}
+{"seq": 6, "case": "c3", "event": "rejected", "amount": 400, "by": "sara", "note": "wrong customer"}
+{"seq": 7, "case": "c4", "event": "proposed", "action": "refund", "amount": 300, "needs_approval": true}

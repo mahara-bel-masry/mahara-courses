@@ -1,0 +1,28 @@
+## القسم 8: المعمل: السياسة والسجل
+
+السكربت اسمه approval_c3l20.py. السطر التامن حدّ الموافقة. والدفتر LEDGER هو الأثر الجانبي اللي بنعدّه، والسجل AUDIT. والدالة audit بتضيف سطر برقم متسلسل مش بوقت، علشان التشغيلتين يطلعوا متطابقين. ده الكود زي ما هو:
+
+```python
+LIMIT = 100
+LEDGER = []
+AUDIT = []
+
+
+def audit(case, event, **kw):
+    AUDIT.append({"seq": len(AUDIT) + 1, "case": case, "event": event, **kw})
+```
+
+والدالة propose بتحسب هل المبلغ فوق الحدّ، وبتسجّل المقترح في السجل قبل أي توقف. والدالة route بتختار مسار الموافقة أو التنفيذ. ده الكود زي ما هو:
+
+```python
+def propose(state: State) -> dict:
+    need = state["amount"] > LIMIT
+    audit(state["case"], "proposed", action="refund", amount=state["amount"], needs_approval=need)
+    return {"needs_approval": need}
+
+
+def route(state: State) -> str:
+    return "approval" if state["needs_approval"] else "execute"
+```
+
+القرار بيتاخد بمقارنة رقم بحدّ، مش بسؤال الموديل.

@@ -1,0 +1,28 @@
+## القسم 9: المعمل: نقطة الموافقة والتنفيذ
+
+الـ node اسمه approval فيه استدعاء interrupt واحد. وبعده دالة after بتختار التنفيذ لو الموافقة True بالظبط، وأي حاجة تانية بتروح للإلغاء. ده الكود زي ما هو:
+
+```python
+def approval(state: State) -> dict:
+    d = interrupt({"action": "refund", "amount": state["amount"], "question": "approve?"})
+    return {"decision": d}
+
+
+def after(state: State) -> str:
+    return "execute" if state["decision"].get("approved") is True else "cancel"
+
+
+def execute(state: State) -> dict:
+    LEDGER.append({"case": state["case"], "refund": state["amount"]})
+    by = state.get("decision", {}).get("by", "policy")
+    audit(state["case"], "executed", amount=state["amount"], by=by)
+    return {"outcome": "EXECUTED"}
+
+
+def cancel(state: State) -> dict:
+    d = state["decision"]
+    audit(state["case"], "rejected", amount=state["amount"], by=d.get("by"), note=d.get("note"))
+    return {"outcome": "BLOCKED"}
+```
+
+الدالة execute هي اللي بتكتب في الدفتر وفي السجل، واسم اللي وافق بييجي من قيمة الاستئناف، ولو مفيش موافقة بشرية الاسم policy. والدالة cancel بتسجّل الرفض واسم اللي رفض وملاحظته من نفس القيمة.

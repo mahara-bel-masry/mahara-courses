@@ -1,0 +1,32 @@
+## القسم 10: المعمل: الجراف والتشغيل
+
+الجراف بيبدأ بـ propose، وبعدها شرط يروح لـ approval أو لـ execute. وبعد approval شرط تاني يروح لـ execute أو cancel. والـ checkpointer هو InMemorySaver. ده الكود زي ما هو:
+
+```python
+g = StateGraph(State)
+for n, f in [("propose", propose), ("approval", approval), ("execute", execute), ("cancel", cancel)]:
+    g.add_node(n, f)
+g.add_edge(START, "propose")
+g.add_conditional_edges("propose", route, {"approval": "approval", "execute": "execute"})
+g.add_conditional_edges("approval", after, {"execute": "execute", "cancel": "cancel"})
+g.add_edge("execute", END)
+g.add_edge("cancel", END)
+app = g.compile(checkpointer=InMemorySaver())
+```
+
+والدالة run بتشغّل الحالة بـ thread_id باسمها. لو الرد فيه __interrupt__ تبقى الحالة واقفة، ولو في قيمة استئناف بتكمّل بـ Command. ده الكود زي ما هو:
+
+```python
+def run(case, amount, resume):
+    cfg = {"configurable": {"thread_id": case}}
+    r = app.invoke({"case": case, "amount": amount}, cfg)
+    paused = "__interrupt__" in r
+    line = f"{case}: amount {amount} paused={paused} ledger={len(LEDGER)}"
+    if paused and resume is not None:
+        r = app.invoke(Command(resume=resume), cfg)
+        line += f" after resume ledger={len(LEDGER)}"
+    out = r.get("outcome", "BLOCKED")
+    if paused and resume is None:
+        out = "BLOCKED (waiting for approval)"
+    print(line + f" outcome={out}")
+```

@@ -1,0 +1,13 @@
+## القسم 11: اللوج: الحالات الأربع
+
+ده سطور اللوج الأولى زي ما هي، من التشغيل الأول:
+
+```text
+langgraph 1.2.24 limit 100
+c1: amount 50 paused=False ledger=1 outcome=EXECUTED
+c2: amount 250 paused=True ledger=1 after resume ledger=2 outcome=EXECUTED
+c3: amount 400 paused=True ledger=2 after resume ledger=2 outcome=BLOCKED
+c4: amount 300 paused=True ledger=2 outcome=BLOCKED (waiting for approval)
+```
+
+وقبل ما نقرا: التشغيلتين متطابقين بـ cmp، واللوج ما فيهوش أي خرج على stderr.
