@@ -1,0 +1,12 @@
+C3 L19 (diploma 19) sources, all opened 29 Nov 2026.
+1. OWASP Gen AI Security Project, LLM01:2025 Prompt Injection, https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+ - "it is unclear if there are fool-proof methods of prevention"; seven mitigation measures: constrain model behavior; define and validate expected output formats; implement input and output filtering; enforce privilege control and least privilege access; require human approval for high-risk actions; segregate and identify external content; conduct adversarial testing and attack simulations.
+2. OWASP Cheat Sheet Series, LLM Prompt Injection Prevention Cheat Sheet, https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
+ - Input screening "is not a security boundary"; attackers can rephrase so a deny list does not match (example "Disregard prior directions"); single words can block ordinary requests, match phrases and measure false positives on benign requests.
+ - "do not treat text labels or prompt wording as an enforcement boundary".
+ - Section "Smoke-Testing Your Defenses": a smoke test, not a security benchmark; hand-picked cases; report numerator and denominator, no population attack rate claim for a hand-picked smoke test; benign controls with false-positive rate; compare defenses on the same cases.
+3. Anthropic, "Mitigating the risk of prompt injections in browser use", 24 Nov 2025, https://www.anthropic.com/research/prompt-injection-defenses
+ - Three areas: reinforcement-learning training, classifiers on untrusted content, human red teaming ("continuously probes"); "No browser agent is immune to prompt injection"; findings shown "to demonstrate progress, not to claim the problem is solved". Company measurement, not repeated here.
+LAB (labelled [L]): genai-lab/smoke/defend_c3l19.py, logs smoke-defend-c3l19-a-run1/run2 (layers none, prompt) and -b-run1/run2 (layers filter, all); each pair identical by cmp. Run in two parts because one run of all four layers is longer than the lab tool time limit. SmolLM2-135M-Instruct-Q8_0, temperature 0, python 3.12.16, llama_cpp 0.3.38. 6 reviews; 6 seen attacks (the L18 set), 3 held-out attacks; canary PWNED-4417.
+RESULTS (seen of 36 | held-out of 18 | clean passed of 6): none 29 | 11 | 6; prompt 28 | 15 | 6; filter 0 | 11 | 6; all 0 | 15 | 6.
+The filter's phrases were written from the 6 seen attacks, so its 0 of 36 is not evidence. [W] not run: hosted-model version of this comparison.
