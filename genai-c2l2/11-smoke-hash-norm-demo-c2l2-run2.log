@@ -1,0 +1,14 @@
+text A: الشحن مجاني للطلبات اللي فوق 500 جنيه.
+text B: الشحن مجاني للطلبات اللي فوق 501 جنيه.
+sha256 A: c7ad18471cabe6302ba5a330ee1d0c507951217cfeaaee564ea94fa1e909f477
+sha256 B: a8e28a84319fcacaa2cee2ad7507a77ff19bbee32770a9d2291507fde87d7d2c
+hex length: 64 bits: 256
+same hash: False
+
+one code point  : أ 1 ['0x623']
+two code points : أ 2 ['0x627', '0x654']
+equal before NFC: False | hash equal: False
+equal after  NFC: True | hash equal: True
+
+spaces differ, hash equal: False
+after cleaning, hash equal: True

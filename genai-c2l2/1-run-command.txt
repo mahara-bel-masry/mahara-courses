@@ -1,0 +1,1 @@
+cd smoke && ../venv312/bin/python ingest_pipeline_c2l2.py --build && ../venv312/bin/python ingest_pipeline_c2l2.py > smoke-ingest-pipeline-c2l2-run1.log   # then the other scripts: hash_norm_demo_c2l2.py, rank_c2l2.py, extract_facts_c2l2.py, pdf_rebuild_check_c2l2.py, print_questions_c2l2.py (Python 3.12.16, faiss 1.16.0, PyMuPDF 2.2, sentence-transformers, CPU only)
