@@ -1,0 +1,26 @@
+$ git switch -c menu
+Switched to a new branch 'menu'
+$ git commit -am Add menu list
+[menu a771248] Add menu list
+ 1 file changed, 1 insertion(+)
+$ git log --oneline
+a771248 Add menu list
+189a0e3 Add index page
+$ git switch main
+Switched to branch 'main'
+$ cat index.html
+<h1>Hello</h1>
+$ git merge menu
+Updating 189a0e3..a771248
+Fast-forward
+ index.html | 1 +
+ 1 file changed, 1 insertion(+)
+$ cat index.html
+<h1>Hello</h1>
+<ul><li>Bread</li></ul>
+$ git log --oneline
+a771248 Add menu list
+189a0e3 Add index page
+$ git branch
+* main
+  menu
