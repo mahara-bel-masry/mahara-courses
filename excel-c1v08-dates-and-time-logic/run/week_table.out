@@ -1,0 +1,24 @@
+date | WEEKDAY t1 | t2 | t16 | ddd | INTL7 workday(1/0) | default workday(1/0)
+2026-11-22 [1, 7, 2, 'Sun', 1, 0]
+2026-11-23 [2, 1, 3, 'Mon', 1, 1]
+2026-11-24 [3, 2, 4, 'Tue', 1, 1]
+2026-11-25 [4, 3, 5, 'Wed', 1, 1]
+2026-11-26 [5, 4, 6, 'Thu', 1, 1]
+2026-11-27 [6, 5, 7, 'Fri', 0, 1]
+2026-11-28 [7, 6, 1, 'Sat', 0, 0]
+NOW=TODAY                      =NOW()=TODAY()                                                                             -> False
+INT(NOW)=TODAY                 =INT(NOW())=TODAY()                                                                        -> True
+DATE(2027,2,30) day            =DAY(DATE(2027,2,30))                                                                      -> 2
+DATE(2027,2,30) month          =MONTH(DATE(2027,2,30))                                                                    -> 3
+hours between                  =(DATE(2026,11,29)+TIME(15,30,0)-(DATE(2026,11,28)+TIME(9,0,0)))*24                        -> 30.5000000000582
+days between w/ time           =DATE(2026,11,29)+TIME(15,30,0)-(DATE(2026,11,28)+TIME(9,0,0))                             -> 1.27083333333333
+NETWORKDAYS.INTL 11 Nov        =NETWORKDAYS.INTL(DATE(2026,11,1),DATE(2026,11,30),11)                                     -> 25
+NETWORKDAYS.INTL 1 Nov         =NETWORKDAYS.INTL(DATE(2026,11,1),DATE(2026,11,30),1)                                      -> 21
+NETWORKDAYS.INTL 1111111       =NETWORKDAYS.INTL(DATE(2026,11,1),DATE(2026,11,30),"1111111")                              -> 0
+WORKDAY neg                    =WORKDAY.INTL(DATE(2026,11,29),-3,7)-DATE(2026,11,29)                                      -> -5
+WORKDAY frac days 2.9          =WORKDAY.INTL(DATE(2026,11,29),2.9,7)-DATE(2026,11,29)                                     -> 2
+EOMONTH(A,0)+1 next start      =EOMONTH(DATE(2026,11,29),0)+1-DATE(2026,12,1)                                             -> 0
+last day of year               =EOMONTH(DATE(2026,1,1),11)-DATE(2026,12,31)                                               -> 0
+days in month by EOMONTH       =DAY(EOMONTH(DATE(2026,11,29),0))                                                          -> 30
+naive 90 days late boundary    =DATE(2026,11,29)-DATE(2026,8,31)                                                          -> 90
+TEXT with locale name          =TEXT(DATE(2026,11,29),"mmmm")                                                             -> 'November'

@@ -1,0 +1,29 @@
+INV-001 2026-07-29 45 due 2026-10-01 overdue 59 31-60 OK | due weekday Thu
+INV-002 2026-07-03 30 due 2026-08-13 overdue 108 91+ OK | due weekday Thu
+INV-003 2026-06-12 15 due 2026-07-02 overdue 150 91+ OK | due weekday Thu
+INV-004 2026-08-03 30 due 2026-09-14 overdue 76 61-90 OK | due weekday Mon
+INV-005 2026-11-12 15 due 2026-12-03 overdue 0 not due OK | due weekday Thu
+INV-006 2026-10-03 60 due 2026-12-28 overdue 0 not due OK | due weekday Mon
+INV-007 2026-10-05 30 due 2026-11-18 overdue 11 1-30 OK | due weekday Wed
+INV-008 2026-06-23 60 due 2026-09-15 overdue 75 61-90 OK | due weekday Tue
+INV-009 2026-06-06 45 due 2026-08-06 overdue 115 91+ OK | due weekday Thu
+INV-010 2026-09-13 60 due 2026-12-09 overdue 0 not due OK | due weekday Wed
+INV-011 2026-06-30 45 due 2026-09-01 overdue 89 61-90 OK | due weekday Tue
+INV-012 2026-06-17 60 due 2026-09-09 overdue 81 61-90 OK | due weekday Wed
+INV-013 2026-09-05 15 due 2026-09-27 overdue 63 61-90 OK | due weekday Sun
+INV-014 2026-06-15 45 due 2026-08-17 overdue 104 91+ OK | due weekday Mon
+INV-015 2026-06-23 60 due 2026-09-15 overdue 75 61-90 OK | due weekday Tue
+INV-016 2026-10-11 30 due 2026-11-24 overdue 5 1-30 OK | due weekday Tue
+INV-017 2026-07-07 15 due 2026-07-28 overdue 124 91+ OK | due weekday Tue
+INV-018 2026-06-10 60 due 2026-09-02 overdue 88 61-90 OK | due weekday Wed
+INV-019 2026-07-20 30 due 2026-08-31 overdue 90 61-90 OK | due weekday Mon
+INV-020 2026-09-25 60 due 2026-12-21 overdue 0 not due OK | due weekday Mon
+INV-021 2026-10-21 45 due 2026-12-24 overdue 0 not due OK | due weekday Thu
+INV-022 2026-07-05 30 due 2026-08-16 overdue 105 91+ OK | due weekday Sun
+INV-023 2026-06-25 45 due 2026-08-27 overdue 94 91+ OK | due weekday Thu
+INV-024 2026-08-31 60 due 2026-11-26 overdue 3 1-30 OK | due weekday Thu
+weekend_flag sum in sheet (Fri/Sat due dates): 0
+rows 24 mismatch LO vs independent python: 0
+counts by bucket (python): {'31-60': 1, '91+': 7, '61-90': 8, 'not due': 5, '1-30': 3} sum 24
+amount by bucket (python): {'31-60': 5800, '91+': 34620, '61-90': 30530, 'not due': 26300, '1-30': 24600} total 121850 sheet total 121850
+due on Fri/Sat with Egypt rule: 0 | default-weekend due dates that land on a Friday: 4 | default vs Egypt different due dates: 7

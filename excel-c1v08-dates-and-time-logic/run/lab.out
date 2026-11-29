@@ -1,0 +1,16 @@
+PO-01 2026-10-15 5 promise 2026-10-25 delivered 2026-10-26 late_workdays 1 py 1 OK
+PO-02 2026-10-11 5 promise 2026-10-18 delivered 2026-10-26 late_workdays 5 py 5 OK
+PO-03 2026-10-30 3 promise 2026-11-03 delivered 2026-11-04 late_workdays 1 py 1 OK
+PO-04 2026-10-23 3 promise 2026-10-27 delivered 2026-10-28 late_workdays 1 py 1 OK
+PO-05 2026-10-11 10 promise 2026-10-26 delivered 2026-10-26 late_workdays 0 py 0 OK
+PO-06 2026-09-28 5 promise 2026-10-05 delivered 2026-10-04 late_workdays 0 py 0 OK
+PO-07 2026-09-27 5 promise 2026-10-04 delivered 2026-10-05 late_workdays 1 py 1 OK
+PO-08 2026-10-28 5 promise 2026-11-04 delivered 2026-11-12 late_workdays 5 py 5 OK
+PO-09 2026-10-18 10 promise 2026-11-02 delivered 2026-11-01 late_workdays 0 py 0 OK
+PO-10 2026-10-10 10 promise 2026-10-25 delivered 2026-11-02 late_workdays 6 py 6 OK
+PO-11 2026-09-28 7 promise 2026-10-07 delivered 2026-10-12 late_workdays 3 py 3 OK
+PO-12 2026-09-30 3 promise 2026-10-05 delivered 2026-10-10 late_workdays 3 py 3 OK
+PO-13 2026-10-19 7 promise 2026-10-29 delivered 2026-11-06 late_workdays 5 py 5 OK
+PO-14 2026-09-23 5 promise 2026-09-30 delivered 2026-09-30 late_workdays 0 py 0 OK
+rows 14 mismatch: 0 | late POs: 10 | total late workdays: 31
+sheet late count (SUM of is_late via python read): 10
