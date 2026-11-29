@@ -1,0 +1,4 @@
+python 3.12.16 | faiss 1.16.0 | cpu, 1 thread | n 20000 | dim 384 | median of 5 runs of 200 queries
+Flat            0.699 ms/query
+IVF nprobe=8    0.042 ms/query
+HNSW ef=64      0.053 ms/query

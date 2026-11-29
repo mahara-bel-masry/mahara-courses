@@ -1,0 +1,26 @@
+python 3.12.16 | faiss 1.16.0 | dim 384 | n 20000 | queries 200 | k 10 | threads 1
+
+dataset: clustered (100 random centers + noise)
+index                        recall@10        bytes
+Flat (exact)                     1.000     30720045
+IVFFlat nlist=128 nprobe=1       0.938     31077771
+IVFFlat nlist=128 nprobe=8       1.000     31077771
+IVFFlat nlist=128 nprobe=32      1.000     31077771
+HNSW M=16 efSearch=16            0.906     33603834
+HNSW M=16 efSearch=64            1.000     33603834
+HNSW M=16 efSearch=256           1.000     33603834
+PQ m=48 8bit                     0.428      1353302
+
+dataset: uniform random unit vectors
+index                        recall@10        bytes
+Flat (exact)                     1.000     30720045
+IVFFlat nlist=128 nprobe=1       0.034     31077771
+IVFFlat nlist=128 nprobe=8       0.172     31077771
+IVFFlat nlist=128 nprobe=32      0.467     31077771
+HNSW M=16 efSearch=16            0.098     33603834
+HNSW M=16 efSearch=64            0.274     33603834
+HNSW M=16 efSearch=256           0.648     33603834
+PQ m=48 8bit                     0.281      1353302
+
+formula check (HNSW, faiss wiki: (d*4 + M*2*4) bytes per vector): n*(d*4+M*2*4) = 33280000 vs serialized 33603834
+formula check: Flat bytes = n*dim*4 = 30720000 (the serialized file adds a small header)

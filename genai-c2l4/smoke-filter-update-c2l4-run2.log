@@ -1,0 +1,21 @@
+python 3.12.16 | faiss 1.16.0 | model paraphrase-multilingual-MiniLM-L12-v2 | docs 6 | sentences 60 | questions 12
+
+== filtering: the user is allowed to see only ONE document; filter = gold doc of each question (best case for the filter) ==
+no filter: gold sentence in top-3 for 4/12
+post-filter (search k=3, then drop): average results kept 0.92 of 3, gold found 4/12
+post-filter questions where every result was dropped: 4/12
+pre-filter (IDSelector inside the search): average results 3.00 of 3, gold found 9/12
+allowed doc has 10 sentences, so a pre-filter can always fill k=3
+
+== updates ==
+Flat remove_ids([0])               -> removed 1, ntotal 59; the vector that had id 1 now comes back as id 0
+IDMap2(Flat) remove_ids([0])       -> removed 1, ntotal 59 (ids of the others stay)
+HNSW remove_ids([0])               -> error: Error in virtual size_t faiss::Index::remove_ids(const faiss::IDSelector&)
+IVFFlat remove_ids([0])            -> removed 1, ntotal 59
+
+== stale vector: sentence 6 of returns changes from 7 days to 14 days; text updated, vector not ==
+question: الفلوس هترجعلي بعد قد إيه من ما المخزن يستلم
+rank of the sentence's row before the edit: 9
+text updated in the store, vector NOT re-embedded: the index still holds the vector of the old text, so retrieval is unchanged (rank 9)
+cosine(old vector, new vector) = 0.8559
+after remove_ids + add_with_ids on IDMap2(Flat): rank of id 6 is 11, ntotal 60
