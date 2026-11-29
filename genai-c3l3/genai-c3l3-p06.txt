@@ -1,0 +1,21 @@
+## القسم 6: الـ edges والشرط
+
+الـ edges بتقول مين بعد مين. والـ conditional edges بتقول: بص على الحالة، وقرّر. ده بناء الـ graph كله، زي ما هو في السكربت:
+
+```python
+g = StateGraph(State)
+g.add_node("classify", classify)
+g.add_node("math", do_math)
+g.add_node("order", do_order)
+g.add_node("give_up", give_up)
+g.add_edge(START, "classify")
+g.add_conditional_edges("classify", pick, {"math": "math", "order": "order"})
+g.add_conditional_edges("math", check, {"done": END, "retry": "math", "give_up": "give_up"})
+g.add_conditional_edges("order", check, {"done": END, "retry": "order", "give_up": "give_up"})
+g.add_edge("give_up", END)
+app = g.compile()
+```
+
+أول edge من START لـ classify. بعد classify في conditional edge بتستدعي دالة pick، وتختار math أو order. وبعد كل مسار conditional edge بدالة check، وبتختار بين تلات حاجات: done ويروح لـ END، أو retry ويرجع لنفس الـ node، أو give_up ويروح لـ node اسمها give_up.
+
+وبعد give_up بيروح لـ END. وكل ده بيتجمّع في compile، وبيرجّع graph جاهز للتشغيل.

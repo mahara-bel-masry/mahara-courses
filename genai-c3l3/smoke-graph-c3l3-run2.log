@@ -1,0 +1,14 @@
+langgraph 1.2.24 | python 3.12.16
+Q: Add 17 and 25
+  update: {'classify': {'route': 'math', 'tries': 0}}
+  update: {'math': {'answer': '42', 'tries': 1}}
+  final: {'question': 'Add 17 and 25', 'route': 'math', 'tries': 1, 'answer': '42'}
+Q: Status of order A-1001
+  update: {'classify': {'route': 'order', 'tries': 0}}
+  update: {'order': {'answer': '', 'tries': 1}}
+  update: {'order': {'answer': '', 'tries': 2}}
+  update: {'order': {'answer': '', 'tries': 3}}
+  update: {'give_up': {'answer': 'stopped after 3 tries'}}
+  final: {'question': 'Status of order A-1001', 'route': 'order', 'tries': 3, 'answer': 'stopped after 3 tries'}
+Q: loop with no stop condition, recursion_limit 5
+  raised GraphRecursionError: Recursion limit of 5 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.

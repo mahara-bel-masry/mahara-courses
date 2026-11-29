@@ -1,0 +1,19 @@
+## القسم 10: السيناريو التاني
+
+السؤال: Status of order A-1001. ده اللوج، زي ما هو:
+
+```text
+Q: Status of order A-1001
+  update: {'classify': {'route': 'order', 'tries': 0}}
+  update: {'order': {'answer': '', 'tries': 1}}
+  update: {'order': {'answer': '', 'tries': 2}}
+  update: {'order': {'answer': '', 'tries': 3}}
+  update: {'give_up': {'answer': 'stopped after 3 tries'}}
+  final: {'question': 'Status of order A-1001', 'route': 'order', 'tries': 3, 'answer': 'stopped after 3 tries'}
+```
+
+classify اختارت المسار order. وnode الطلب اتشغّلت تلات مرات، المحاولات واحد وبعدين اتنين وبعدين تلاتة، والإجابة فاضية في كل مرة. بعد التالتة check شافت إن المحاولات وصلت السقف، فراحت لـ give_up.
+
+give_up كتبت الإجابة: stopped after 3 tries. والحالة النهائية فيها المحاولات تلاتة والإجابة دي.
+
+ده مسار بيحاول وبيوقف نفسه بشرط مكتوب في الـ graph.

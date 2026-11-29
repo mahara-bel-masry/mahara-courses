@@ -1,0 +1,6 @@
+C3 L3 sources, opened 29 Nov 2026.
+[1] https://pypi.org/project/langgraph/ (langgraph v1.2.24, MIT, Python >=3.10)
+[2] https://docs.langchain.com/oss/python/langgraph/overview (LangGraph overview: low-level orchestration framework and runtime for long-running, stateful agents; graphs of shared state, nodes, edges; mix deterministic and LLM-driven steps; does not prescribe prompts or agent architecture)
+[3] https://docs.langchain.com/oss/python/langgraph/graph-api-control-flow (control flow: conditional edges; recursion limit = number of super-steps allowed before LangGraph raises an error; "When a termination condition is not guaranteed, set the graph's recursion limit")
+Labels: [R] smoke/graph_c3l3.py -> logs/smoke-graph-c3l3-run1.log (run2 byte-identical, cmp), scripted nodes, no model; [W] a model choosing the route, persistence, human-in-the-loop: not run.
+Versions (from the log): langgraph 1.2.24, Python 3.12.16.

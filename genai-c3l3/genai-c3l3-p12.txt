@@ -1,0 +1,22 @@
+## القسم 12: السيناريو التالت
+
+دلوقتي graph من node واحدة بترجع لنفسها، من غير أي شرط توقف. ده بناؤها، من السكربت زي ما هو:
+
+```python
+h = StateGraph(State)
+h.add_node("order", do_order)
+h.add_edge(START, "order")
+h.add_edge("order", "order")
+loop = h.compile()
+```
+
+وبنشغّلها بحد recursion limit قيمته خمسة، ونمسك الخطأ. ده نتيجة اللوج:
+
+```text
+Q: loop with no stop condition, recursion_limit 5
+  raised GraphRecursionError: Recursion limit of 5 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+```
+
+الـ graph رمت GraphRecursionError. والرسالة بتقول إن الحد، خمسة، وصل من غير ما يوصل لشرط توقف، وإنك تقدر تزوّده بمفتاح recursion_limit في الإعدادات.
+
+يعني الحد ده فرامل خارجية. هو ما بيحلش مشكلة الشرط الناقص، هو بس بيمنع الحلقة من إنها تكمّل للأبد.

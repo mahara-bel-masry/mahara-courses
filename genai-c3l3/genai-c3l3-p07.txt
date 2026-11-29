@@ -1,0 +1,22 @@
+## القسم 7: دالتين الاختيار
+
+الدالتين اللي بتقرر المسار مكتوبين بأبسط شكل. دول من السكربت، زي ما هم:
+
+```python
+def pick(state: State) -> str:
+    return state["route"]
+
+
+def check(state: State) -> str:
+    if state["answer"]:
+        return "done"
+    if state["tries"] >= MAX_TRIES:
+        return "give_up"
+    return "retry"
+```
+
+pick بترجّع قيمة حقل المسار من الحالة. وcheck هي شرط التوقف: لو في إجابة، done. لو المحاولات وصلت السقف، give_up. غير كده retry.
+
+السقف هو MAX_TRIES، وقيمته تلاتة في السكربت. ده رقم اخترناه إحنا، مش رقم من المكتبة.
+
+الدالتين دول عاديين: تقدر تختبرهم لوحدهم من غير ما تشغّل الـ graph.
