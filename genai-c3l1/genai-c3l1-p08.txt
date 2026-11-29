@@ -1,0 +1,24 @@
+## القسم 8: الموقفين الأول والتاني
+
+الموقف الأول: طلب واحد وبعده رد. اللوج زي ما هو:
+
+```text
+S1 one call then answer: user: What is the status of order A-1001?
+  step 1: call get_order_status({"order_id": "A-1001"}) -> ok: {"order_id": "A-1001", "status": "shipped", "items": 2}
+  step 2: final answer: Order A-1001 has shipped and has 2 items.
+  result: final in 2 step(s), expected final: OK
+```
+
+الموديل طلب get_order_status بالرقم A-1001. السكربت شغّل الدالة ورجّع النتيجة. وفي الخطوة التانية الموديل رد. اتنين خطوات.
+
+الموقف التاني: استدعاءين ورا بعض.
+
+```text
+S2 two calls in a row: user: Add 17 and 25, then check order A-1002
+  step 1: call add_numbers({"a": 17, "b": 25}) -> ok: {"sum": 42}
+  step 2: call get_order_status({"order_id": "A-1002"}) -> ok: {"order_id": "A-1002", "status": "preparing", "items": 1}
+  step 3: final answer: The sum is 42, and order A-1002 is still being prepared.
+  result: final in 3 step(s), expected final: OK
+```
+
+هنا الحلقة لفّت مرتين قبل الرد النهائي: تلات خطوات.

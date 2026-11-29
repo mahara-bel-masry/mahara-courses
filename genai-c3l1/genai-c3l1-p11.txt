@@ -1,0 +1,23 @@
+## القسم 11: سقف الخطوات
+
+الموقف التامن: موديل مش بيوقف أبدًا. بيطلب add_numbers من غير رد نهائي.
+
+```text
+S8 model never stops calling: user: Add 1 and 1
+  step 1: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 2: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 3: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 4: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 5: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  stopped: step cap 5 reached without a final answer
+```
+
+بعد خمس خطوات الحلقة وقفت. من غير السقف ده، حلقة زي دي كانت هتفضل تلف من غير ما توقف. والرقم خمسة هنا اختيارنا لمعملنا، مش قاعدة من مصدر.
+
+السطر الأخير في اللوج:
+
+```text
+RESULT 8/8 scenarios behaved as expected
+```
+
+تمانية من تمانية اتصرفوا زي المتوقع. ده بيقول إن الحلقة بتعمل اللي كتبناه، مش إنها كافية لأي استخدام.

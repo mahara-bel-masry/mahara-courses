@@ -1,0 +1,42 @@
+## القسم 6: دالة run_tool
+
+الحلقة بتسلّم كل استدعاء لدالة run_tool. القاعدة فيها: ما ترميش خطأ يوقّف الحلقة. أي غلط يرجع للموديل كرسالة، والموديل يصلّح.
+
+```python
+def run_tool(tc):
+    """Return (content_for_model, ok, note). Never raises: errors go back to the model."""
+    name = tc["function"]["name"]
+    if name not in REGISTRY:
+        return json.dumps({"error": f"unknown tool {name}", "available": sorted(REGISTRY)}), False, "unknown_tool"
+    fn, schema = REGISTRY[name]
+```
+
+الأول بتشوف الاسم. لو الأداة مش موجودة، بترجّع الأدوات المتاحة.
+
+```python
+    try:
+        args = json.loads(tc["function"]["arguments"])
+    except json.JSONDecodeError as e:
+        return json.dumps({"error": f"arguments are not valid JSON: {e.msg}"}), False, "bad_json"
+```
+
+بعدين بتقرا المدخلات كـ JSON. لو مش JSON سليم، ده خطأ برضه بيرجع للموديل.
+
+```python
+    errs = sorted(Draft202012Validator(schema).iter_errors(args), key=lambda e: list(e.path))
+    if errs:
+        return json.dumps({"error": "arguments do not match schema",
+                           "details": [f"{'/'.join(map(str, e.path)) or '(root)'}: {e.message}" for e in errs]},
+                          ensure_ascii=False), False, "schema_error"
+```
+
+وبعدين بتتأكد إن المدخلات مطابقة للـ schema، بمكتبة jsonschema. ولو في غلط بترجّع مكانه بالظبط.
+
+```python
+    try:
+        return json.dumps(fn(**args), ensure_ascii=False), True, "ok"
+    except Exception as e:  # tool bug or bad input: report, do not crash the loop
+        return json.dumps({"error": f"{type(e).__name__}: {e}"}), False, "tool_exception"
+```
+
+وآخر حاجة بتشغّل الدالة. لو الدالة نفسها رمت خطأ، بيرجع للموديل برضه.

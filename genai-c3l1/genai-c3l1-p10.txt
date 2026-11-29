@@ -1,0 +1,23 @@
+## القسم 10: أخطاء من الدالة ومن النمط
+
+الموقف السادس: المدخلات سليمة، بس الطلب مش موجود.
+
+```text
+S6 tool raises (order does not exist): user: What is the status of order A-9999?
+  step 1: call get_order_status({"order_id": "A-9999"}) -> tool_exception: {"error": "KeyError: 'unknown order A-9999'"}
+  step 2: final answer: There is no order A-9999.
+  result: final in 2 step(s), expected final: OK
+```
+
+المدخلات عدّت الـ schema، فالدالة اتشغّلت ورمت KeyError. الحلقة مسكت الخطأ وبعتته للموديل. من غير الـ try، الحلقة كانت وقعت.
+
+الموقف السابع: الرقم من غير حرف A.
+
+```text
+S7 id fails the pattern: user: What is the status of order 1001?
+  step 1: call get_order_status({"order_id": "1001"}) -> schema_error: {"error": "arguments do not match schema", "details": ["order_id: '1001' does not match '^A-[0-9]{4}$'"]}
+  step 2: final answer: The order id must look like A- and four digits.
+  result: final in 2 step(s), expected final: OK
+```
+
+النمط في الـ schema رفض الطلب قبل ما الدالة تتشغّل. ده الفرق بين مدخلات سليمة شكلًا ومدخلات سليمة معنًى: الـ schema بيمسك الأول، والدالة بتمسك التاني.

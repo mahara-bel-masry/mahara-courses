@@ -1,0 +1,35 @@
+## القسم 9: مدخلات غلط
+
+الموقف التالت: الموديل بعت رقم كنص. a بقت تلاتة بين علامتين تنصيص.
+
+```text
+S3 wrong type, error fed back, model retries: user: Add 3 and 4
+  step 1: call add_numbers({"a": "3", "b": 4}) -> schema_error: {"error": "arguments do not match schema", "details": ["a: '3' is not of type 'integer'"]}
+  step 2: call add_numbers({"a": 3, "b": 4}) -> ok: {"sum": 7}
+  step 3: final answer: The sum is 7.
+  result: final in 3 step(s), expected final: OK
+```
+
+الـ schema رفض الطلب، ورجّع الرسالة "a مش من النوع integer". من غير ما الدالة تتشغّل. وفي الخطوة التانية الموديل صلّح. بس خد بالك: الموديل هنا مكتوب بإيدينا، فبيصلّح لأن السكربت قال له يصلّح. الدرس بيثبت إن الرسالة بترجع، مش إن موديل حقيقي هيفهمها.
+
+الموقف الرابع: اسم أداة مش موجود.
+
+```text
+S4 unknown tool name: user: What is the status of order A-1001?
+  step 1: call get_order({"order_id": "A-1001"}) -> unknown_tool: {"error": "unknown tool get_order", "available": ["add_numbers", "get_order_status"]}
+  step 2: call get_order_status({"order_id": "A-1001"}) -> ok: {"order_id": "A-1001", "status": "shipped", "items": 2}
+  step 3: final answer: Order A-1001 has shipped.
+  result: final in 3 step(s), expected final: OK
+```
+
+الموديل نادى get_order، والرد رجّع الأدوات المتاحة.
+
+الموقف الخامس: مدخلات مش JSON سليم، القوس مقفولش.
+
+```text
+S5 arguments are not valid JSON: user: Add 1 and 2
+  step 1: call add_numbers({"a": 1, "b": ) -> bad_json: {"error": "arguments are not valid JSON: Expecting value"}
+  step 2: call add_numbers({"a": 1, "b": 2}) -> ok: {"sum": 3}
+  step 3: final answer: The sum is 3.
+  result: final in 3 step(s), expected final: OK
+```

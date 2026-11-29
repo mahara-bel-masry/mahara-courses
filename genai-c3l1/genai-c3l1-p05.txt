@@ -1,0 +1,31 @@
+## القسم 5: الحلقة نفسها
+
+ده قلب الدرس. دالة loop في نفس السكربت، من سطر تلاتة وتمانين لسطر تمانية وتسعين، زي ما هي:
+
+```python
+def loop(model, user, log):
+    messages = [{"role": "system", "content": "Use the tools when needed."},
+                {"role": "user", "content": user}]
+    for step in range(1, MAX_STEPS + 1):
+        reply = model(messages, TOOLS)
+        messages.append(reply)
+        calls = reply.get("tool_calls") or []
+        if not calls:
+            log(f"  step {step}: final answer: {reply['content']}")
+            return "final", step
+```
+
+الحلقة بتبعت الرسايل والأدوات للموديل. لو الرد مفيهوش tool_calls، ده رد نهائي ونخرج. لو فيه، بنكمّل.
+
+```python
+        for tc in calls:
+            content, ok, note = run_tool(tc)
+            log(f"  step {step}: call {tc['function']['name']}({tc['function']['arguments']}) -> {note}: {content}")
+            messages.append({"role": "tool", "tool_call_id": tc["id"], "content": content})
+    log(f"  stopped: step cap {MAX_STEPS} reached without a final answer")
+    return "max_steps", MAX_STEPS
+```
+
+لكل استدعاء بنشغّل run_tool، وبنضيف رسالة بدور tool ومعاها tool_call_id، عشان الموديل يعرف النتيجة دي لأنهي استدعاء. والحلقة محدودة بخمس خطوات، ولو وصلنا للخمسة من غير رد نهائي بنوقف.
+
+حاجة مهمة عن الصيغة: السكربت بيستخدم صيغة Chat Completions، يعني tool_calls وtool_call_id، وهي اللي سيرفر llama.cpp المحلي بيتكلمها. صفحة OpenAI الحالية اللي فتحناها بتورّي صيغة تانية فيها call_id. الفكرة نفسها، والأسامي بتختلف حسب الواجهة.

@@ -1,0 +1,43 @@
+C3 L1 tool loop lab | python 3.12.16 | jsonschema 4.26.0 | MAX_STEPS=5
+model = scripted stand-in (canned replies), not a real model
+S1 one call then answer: user: What is the status of order A-1001?
+  step 1: call get_order_status({"order_id": "A-1001"}) -> ok: {"order_id": "A-1001", "status": "shipped", "items": 2}
+  step 2: final answer: Order A-1001 has shipped and has 2 items.
+  result: final in 2 step(s), expected final: OK
+S2 two calls in a row: user: Add 17 and 25, then check order A-1002
+  step 1: call add_numbers({"a": 17, "b": 25}) -> ok: {"sum": 42}
+  step 2: call get_order_status({"order_id": "A-1002"}) -> ok: {"order_id": "A-1002", "status": "preparing", "items": 1}
+  step 3: final answer: The sum is 42, and order A-1002 is still being prepared.
+  result: final in 3 step(s), expected final: OK
+S3 wrong type, error fed back, model retries: user: Add 3 and 4
+  step 1: call add_numbers({"a": "3", "b": 4}) -> schema_error: {"error": "arguments do not match schema", "details": ["a: '3' is not of type 'integer'"]}
+  step 2: call add_numbers({"a": 3, "b": 4}) -> ok: {"sum": 7}
+  step 3: final answer: The sum is 7.
+  result: final in 3 step(s), expected final: OK
+S4 unknown tool name: user: What is the status of order A-1001?
+  step 1: call get_order({"order_id": "A-1001"}) -> unknown_tool: {"error": "unknown tool get_order", "available": ["add_numbers", "get_order_status"]}
+  step 2: call get_order_status({"order_id": "A-1001"}) -> ok: {"order_id": "A-1001", "status": "shipped", "items": 2}
+  step 3: final answer: Order A-1001 has shipped.
+  result: final in 3 step(s), expected final: OK
+S5 arguments are not valid JSON: user: Add 1 and 2
+  step 1: call add_numbers({"a": 1, "b": ) -> bad_json: {"error": "arguments are not valid JSON: Expecting value"}
+  step 2: call add_numbers({"a": 1, "b": 2}) -> ok: {"sum": 3}
+  step 3: final answer: The sum is 3.
+  result: final in 3 step(s), expected final: OK
+S6 tool raises (order does not exist): user: What is the status of order A-9999?
+  step 1: call get_order_status({"order_id": "A-9999"}) -> tool_exception: {"error": "KeyError: 'unknown order A-9999'"}
+  step 2: final answer: There is no order A-9999.
+  result: final in 2 step(s), expected final: OK
+S7 id fails the pattern: user: What is the status of order 1001?
+  step 1: call get_order_status({"order_id": "1001"}) -> schema_error: {"error": "arguments do not match schema", "details": ["order_id: '1001' does not match '^A-[0-9]{4}$'"]}
+  step 2: final answer: The order id must look like A- and four digits.
+  result: final in 2 step(s), expected final: OK
+S8 model never stops calling: user: Add 1 and 1
+  step 1: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 2: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 3: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 4: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  step 5: call add_numbers({"a": 1, "b": 1}) -> ok: {"sum": 2}
+  stopped: step cap 5 reached without a final answer
+  result: max_steps in 5 step(s), expected max_steps: OK
+RESULT 8/8 scenarios behaved as expected

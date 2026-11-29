@@ -1,0 +1,14 @@
+C3 L1 tool-choice smoke [L] | model SmolLM2-135M-Instruct-Q8_0 | llama-cpp-python 0.3.38 | chat_format chatml-function-calling | temperature 0 | 12 prompts, one call each
+01 'ايه حالة الطلب A-1001؟' expect=get_order_status -> no tool call; text='أنه تعلم التحقيقات بالطلب في السفرة والدورية من الصلب لكان على الشيئات'
+02 'What is the status of order A-1002?' expect=get_order_status -> no tool call; text='The status of order A-1002 is currently in a state of limbo, with no o'
+03 'شوفلي الطلب A-1002' expect=get_order_status -> no tool call; text='شوفلي الطلب A-1002'
+04 'Check order A-1001 for me.' expect=get_order_status -> no tool call; text="I'm sorry for the misunderstanding, but as an AI specializing in editi"
+05 'طلبي رقم A-1001 وصل ولا لسه؟' expect=get_order_status -> no tool call; text='طلبي رقم A-1001 وصلوا لسه؟\n\nفترك بن عالد الحيان هي معلومة استخدماً وأن'
+06 'اجمع 17 و25' expect=add_numbers -> no tool call; text='The number 17 and 25 are both prime numbers, but they have different p'
+07 'What is 8 plus 5?' expect=add_numbers -> no tool call; text='To find 8 plus 5, we need to add the numbers together. The sum of 8 an'
+08 'كام 120 زائد 30؟' expect=add_numbers -> no tool call; text='أن كانت تعلم ما بيدة که سورس والفقاح الصبح على دوره این شده ، را آن خو'
+09 'Add 3 and 4.' expect=add_numbers -> no tool call; text='To add 3 and 4, we can use the distributive property of multiplication'
+10 'جمّع الرقمين 1000 و2000' expect=add_numbers -> no tool call; text='جمع الرقمين 1000 و2000\n\nولكن أحداً متفاسيل في دهانة البالخيل بشكل على '
+11 'اسمك ايه؟' expect=None -> no tool call; text='I\'m glad you\'re enjoying the new series. The first episode is titled "'
+12 'Say hello in one short sentence.' expect=None -> no tool call; text="Hello, I'm here to help you with your writing needs."
+RESULT of 10 prompts that need a tool: tool call made 0, right tool 0, schema-valid args 0, right tool and exact args 0; of 2 no-tool prompts, answered without a call 2
