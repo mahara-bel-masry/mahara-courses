@@ -1,0 +1,6 @@
+C3 L2 sources, opened 29 Nov 2026.
+[1] https://pypi.org/project/mcp/ (mcp v2.3.0, MIT, Python >=3.10)
+[2] README of the mcp 2.3.0 wheel (downloaded from PyPI): what MCP is, MCPServer example, Client example, transports stdio, Streamable HTTP, SSE.
+[3] https://py.sdk.modelcontextprotocol.io/client/ (Clients page): Client accepts a URL, StdioServerParameters, a transport or an MCPServer; "A raising tool is a result, not an exception."
+Labels: [R] smoke/smoke_mcp_c3l2.py with smoke/mcp_server_c3l2.py -> logs/smoke-mcp-c3l2-run1.log (run2 byte-identical, cmp); [W] a model using MCP tools, Streamable HTTP, SSE, auth, resources, prompts: not run.
+Versions (from the log): Python 3.12.16, mcp 2.3.0, protocol_version 2026-07-28.

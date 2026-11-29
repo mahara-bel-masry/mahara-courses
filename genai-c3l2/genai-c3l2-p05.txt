@@ -1,0 +1,29 @@
+## القسم 5: السيرفر
+
+ده السيرفر كله تقريبًا، من سكربت mcp_server_c3l2.py، زي ما هو. أول حاجة، إنشاء السيرفر باسم:
+
+```python
+mcp = MCPServer("OrderTools")
+```
+
+بعد كده الأداة الأولى، تجميع رقمين:
+
+```python
+@mcp.tool()
+def add_numbers(a: int, b: int) -> int:
+    """Add two integers."""
+    return a + b
+```
+
+الدالة عادية. الـ decorator اللي فوقها هو اللي بيسجّلها كأداة. والوصف هو الـ docstring بتاعها.
+
+والأداة التانية، حالة الطلب:
+
+```python
+@mcp.tool()
+def get_order_status(order_id: str) -> dict:
+    """Return the status of an order by id such as A-1001."""
+    return {"order_id": order_id, **ORDERS[order_id]}
+```
+
+لاحظ إن الدالة دي بتدوّر على الطلب في قاموس جوه السكربت. لو الطلب مش موجود هتحصل KeyError. هنشوف الموقف ده بعد شوية.

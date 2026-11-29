@@ -1,0 +1,19 @@
+## القسم 9: لما الأداة تقع واسم مش موجود
+
+الموقف التالت: طلب مش موجود، A-9999. ده سطر اللوج:
+
+```text
+get_order_status(A-9999): is_error=True structured=null text=['Error executing tool get_order_status']
+```
+
+الأداة رمت KeyError، والعميل ما أخدش استثناء. أخد نتيجة فيها is_error بـ True ونص عام. الجملة اللي في الـ docs بتاعت العميل بتقول: "A raising tool is a result, not an exception". والنتيجة دي بتتطابق معاها.
+
+ونص KeyError نفسه ما وصلش للعميل. هو في ملف stderr بتاع السيرفر، ومرفق مع الدرس. يعني الموديل، لو كان موصّل، كان هيستلم رسالة عامة، مش سبب الغلط.
+
+الموقف الرابع: أداة اسمها no_such_tool. ده سطر اللوج:
+
+```text
+no_such_tool: is_error=True structured=null text=['Unknown tool: no_such_tool']
+```
+
+برضه نتيجة فيها is_error بـ True، مش استثناء في العميل.

@@ -1,0 +1,141 @@
+[11/29/26 07:34:49] ERROR    Tool 'get_order_status' raised an     server.py:455
+                             unexpected exception                               
+                             ╭─ Traceback (most recent call last─╮              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/tools/base.py:179 in │              
+                             │ run                               │              
+                             │                                   │              
+                             │   176 │   │   │   │   │   return  │              
+                             │       else resolved               │              
+                             │   177 │   │   │   │   pass_direct │              
+                             │   178 │   │   │                   │              
+                             │ ❱ 179 │   │   │   result = await  │              
+                             │       pass_directly)              │              
+                             │   180 │   │   │                   │              
+                             │   181 │   │   │   # Registration  │              
+                             │   182 │   │   │   # a body that r │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/utilities/func_metad │              
+                             │ ata.py:164 in call_fn             │              
+                             │                                   │              
+                             │   161 │   │   kwargs = arguments  │              
+                             │   162 │   │   if fn_is_async:     │              
+                             │   163 │   │   │   return await fn │              
+                             │ ❱ 164 │   │   return await anyio. │              
+                             │   165 │                           │              
+                             │   166 │   @deprecated(            │              
+                             │   167 │   │   "FuncMetadata.call_ │              
+                             │       3.0; "                      │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/anyio/to │              
+                             │ _thread.py:65 in run_sync         │              
+                             │                                   │              
+                             │   62 │   │   │   stacklevel=2,    │              
+                             │   63 │   │   )                    │              
+                             │   64 │                            │              
+                             │ ❱ 65 │   return await get_async_b │              
+                             │   66 │   │   func, args, abandon_ │              
+                             │   67 │   )                        │              
+                             │   68                              │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/anyio/_b │              
+                             │ ackends/_asyncio.py:2779 in       │              
+                             │ run_sync_in_worker_thread         │              
+                             │                                   │              
+                             │   2776 │   │   │   │   │   worker │              
+                             │   2777 │   │   │   │              │              
+                             │   2778 │   │   │   │   worker.que │              
+                             │ ❱ 2779 │   │   │   │   return awa │              
+                             │   2780 │                          │              
+                             │   2781 │   @classmethod           │              
+                             │   2782 │   def check_cancelled(cl │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/anyio/_b │              
+                             │ ackends/_asyncio.py:1124 in run   │              
+                             │                                   │              
+                             │   1121 │   │   │   │   if not fut │              
+                             │   1122 │   │   │   │   │   thread │              
+                             │   1123 │   │   │   │   │   try:   │              
+                             │ ❱ 1124 │   │   │   │   │   │   re │              
+                             │   1125 │   │   │   │   │   except │              
+                             │   1126 │   │   │   │   │   │   ex │              
+                             │   1127 │   │   │   │   │   finall │              
+                             │                                   │              
+                             │ /downloads/genai-lab/smoke/mcp_se │              
+                             │ rver_c3l2.py:17 in                │              
+                             │ get_order_status                  │              
+                             │                                   │              
+                             │   14 @mcp.tool()                  │              
+                             │   15 def get_order_status(order_i │              
+                             │   16 │   """Return the status of  │              
+                             │ ❱ 17 │   return {"order_id": orde │              
+                             │   18                              │              
+                             │   19                              │              
+                             │   20 if __name__ == "__main__":   │              
+                             ╰───────────────────────────────────╯              
+                             KeyError: 'A-9999'                                 
+                                                                                
+                             The above exception was the direct                 
+                             cause of the following exception:                  
+                                                                                
+                             ╭─ Traceback (most recent call last─╮              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/server.py:442 in     │              
+                             │ _handle_call_tool                 │              
+                             │                                   │              
+                             │    439 │   ) -> CallToolResult |  │              
+                             │    440 │   │   context = Context( │              
+                             │        subscriptions=self._subscr │              
+                             │    441 │   │   try:               │              
+                             │ ❱  442 │   │   │   return await s │              
+                             │    443 │   │   except MCPError:   │              
+                             │    444 │   │   │   raise          │              
+                             │    445 │   │   except Exception a │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/server.py:548 in     │              
+                             │ call_tool                         │              
+                             │                                   │              
+                             │    545 │   │   """                │              
+                             │    546 │   │   if context is None │              
+                             │    547 │   │   │   context = Cont │              
+                             │ ❱  548 │   │   return await self. │              
+                             │        convert_result=True)       │              
+                             │    549 │                          │              
+                             │    550 │   async def list_resourc │              
+                             │    551 │   │   """List all availa │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/tools/tool_manager.p │              
+                             │ y:87 in call_tool                 │              
+                             │                                   │              
+                             │   84 │   │   if not tool:         │              
+                             │   85 │   │   │   raise ToolError( │              
+                             │   86 │   │                        │              
+                             │ ❱ 87 │   │   return await tool.ru │              
+                             │   88                              │              
+                             │                                   │              
+                             │ /downloads/genai-lab/venv312/lib/ │              
+                             │ python3.12/site-packages/mcp/serv │              
+                             │ er/mcpserver/tools/base.py:213 in │              
+                             │ run                               │              
+                             │                                   │              
+                             │   210 │   │   │   raise ToolError │              
+                             │   211 │   │   except Exception as │              
+                             │   212 │   │   │   # A crash: the  │              
+                             │ ❱ 213 │   │   │   raise Unexpecte │              
+                             │   214                             │              
+                             ╰───────────────────────────────────╯              
+                             UnexpectedToolError: Error executing               
+                             tool get_order_status                              
+                    INFO     Tool 'no_such_tool' failed: 'Unknown  server.py:453
+                             tool: no_such_tool'                                

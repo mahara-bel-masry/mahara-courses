@@ -1,0 +1,10 @@
+mcp 2.3.0
+server_info: OrderTools
+protocol_version: 2026-07-28
+tool: add_numbers | Add two integers. | {"properties": {"a": {"title": "A", "type": "integer"}, "b": {"title": "B", "type": "integer"}}, "required": ["a", "b"], "title": "add_numbersArguments", "type": "object"}
+tool: get_order_status | Return the status of an order by id such as A-1001. | {"properties": {"order_id": {"title": "Order Id", "type": "string"}}, "required": ["order_id"], "title": "get_order_statusArguments", "type": "object"}
+add_numbers(17, 25): is_error=False structured={"result": 42} text=['42']
+get_order_status(A-1001): is_error=False structured=null text=['{\n  "order_id": "A-1001",\n  "status": "shipped",\n  "items": 2\n}']
+get_order_status(A-9999): is_error=True structured=null text=['Error executing tool get_order_status']
+add_numbers('3', 4): is_error=False structured={"result": 7} text=['7']
+no_such_tool: is_error=True structured=null text=['Unknown tool: no_such_tool']
