@@ -1,0 +1,32 @@
+$ git push origin main
+fatal: 'origin' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+$ git remote add origin /tmp/mahara-g5/shop.git
+$ git push origin main
+To /tmp/mahara-g5/shop.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to '/tmp/mahara-g5/shop.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+$ git clone /tmp/mahara-g5/shop.git m2
+fatal: destination path 'm2' already exists and is not an empty directory.
+$ git clone /tmp/mahara-g5/nothing.git m3
+fatal: repository '/tmp/mahara-g5/nothing.git' does not exist
+$ git remote remove origin
+$ git remote -v
+$ git push
+fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+

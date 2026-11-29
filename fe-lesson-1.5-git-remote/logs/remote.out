@@ -1,0 +1,21 @@
+$ git init --bare -b main /tmp/mahara-g5/shop.git
+Initialized empty Git repository in /tmp/mahara-g5/shop.git/
+$ git remote -v
+$ git remote add origin /tmp/mahara-g5/shop.git
+$ git remote -v
+origin	/tmp/mahara-g5/shop.git (fetch)
+origin	/tmp/mahara-g5/shop.git (push)
+$ git push -u origin main
+To /tmp/mahara-g5/shop.git
+ * [new branch]      main -> main
+Branch 'main' set up to track remote branch 'main' from 'origin'.
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+$ git branch -vv
+* main a771248 [origin/main] Add menu list
+$ git ls-remote origin
+a771248acda5ea7b7fd85a15798b675f16d1b0a4	HEAD
+a771248acda5ea7b7fd85a15798b675f16d1b0a4	refs/heads/main

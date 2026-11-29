@@ -1,0 +1,43 @@
+$ git push
+To /tmp/mahara-g5/shop.git
+   b08f198..4c0a286  main -> main
+$ git push
+To /tmp/mahara-g5/shop.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to '/tmp/mahara-g5/shop.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+$ git pull --no-rebase
+From /tmp/mahara-g5/shop
+   b08f198..4c0a286  main       -> origin/main
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+$ git status --short
+UU index.html
+$ cat index.html
+<<<<<<< HEAD
+<h1>Hello from me</h1>
+=======
+<h1>Hello from Friend</h1>
+>>>>>>> 4c0a286979edbf6940077611b672af8e53407059
+<ul><li>Bread</li></ul>
+<p>Open daily</p>
+$ git add index.html
+$ git commit -m Merge the two titles
+[main 9a3eeeb] Merge the two titles
+$ git push
+To /tmp/mahara-g5/shop.git
+   4c0a286..9a3eeeb  main -> main
+$ git log --oneline --graph
+*   9a3eeeb Merge the two titles
+|\  
+| * 4c0a286 Change title (friend)
+* | 46c9025 Change title (me)
+|/  
+* b08f198 Add opening hours
+* a771248 Add menu list
+* 189a0e3 Add index page

@@ -1,0 +1,28 @@
+$ git switch -c offers
+Switched to a new branch 'offers'
+$ git commit -am Add offer
+[offers d11cb22] Add offer
+ 1 file changed, 1 insertion(+)
+$ git push -u origin offers
+To /tmp/mahara-g5/shop.git
+ * [new branch]      offers -> offers
+Branch 'offers' set up to track remote branch 'offers' from 'origin'.
+$ git branch -r
+  origin/main
+  origin/offers
+$ git branch -vv
+  main   9a3eeeb [origin/main] Merge the two titles
+* offers d11cb22 [origin/offers] Add offer
+$ git fetch
+From /tmp/mahara-g5/shop
+   4c0a286..9a3eeeb  main       -> origin/main
+ * [new branch]      offers     -> origin/offers
+$ git branch -r
+  origin/HEAD -> origin/main
+  origin/main
+  origin/offers
+$ git switch offers
+Switched to a new branch 'offers'
+Branch 'offers' set up to track remote branch 'offers' from 'origin'.
+$ git log --oneline -1
+d11cb22 Add offer

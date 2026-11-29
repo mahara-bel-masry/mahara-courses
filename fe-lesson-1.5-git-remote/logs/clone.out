@@ -1,0 +1,42 @@
+$ git clone /tmp/mahara-g5/shop.git friend
+Cloning into 'friend'...
+done.
+$ git log --oneline
+a771248 Add menu list
+189a0e3 Add index page
+$ git remote -v
+origin	/tmp/mahara-g5/shop.git (fetch)
+origin	/tmp/mahara-g5/shop.git (push)
+$ git commit -am Add opening hours
+[main b08f198] Add opening hours
+ 1 file changed, 1 insertion(+)
+$ git push
+To /tmp/mahara-g5/shop.git
+   a771248..b08f198  main -> main
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+$ git fetch
+From /tmp/mahara-g5/shop
+   a771248..b08f198  main       -> origin/main
+$ git status
+On branch main
+Your branch is behind 'origin/main' by 1 commit, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+
+nothing to commit, working tree clean
+$ git log --oneline origin/main
+b08f198 Add opening hours
+a771248 Add menu list
+189a0e3 Add index page
+$ git pull
+Updating a771248..b08f198
+Fast-forward
+ index.html | 1 +
+ 1 file changed, 1 insertion(+)
+$ git log --oneline
+b08f198 Add opening hours
+a771248 Add menu list
+189a0e3 Add index page
