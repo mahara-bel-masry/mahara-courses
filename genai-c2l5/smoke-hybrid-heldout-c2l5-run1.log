@@ -1,0 +1,54 @@
+== versions ==
+python 3.12.16 | numpy 2.5.5 | sentence-transformers 6.3.0 | torch 2.15.0+cpu
+model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (384-dim embeddings)
+
+== tuning code questions (used to pick the weight) (6 questions, weighted w_kw=0.7) ==
+  'فين طلب ORD-1007؟' gold=37 | vector 36 MISS | keyword 37 OK | weighted 37 OK | rrf 37 OK
+  'ORD-1003' gold=33 | vector 33 OK | keyword 33 OK | weighted 33 OK | rrf 33 OK
+  'عايز أعرف حالة ORD-1005' gold=35 | vector 15 MISS | keyword 35 OK | weighted 35 OK | rrf 35 OK
+  'طلبي ORD-1009 وصل؟' gold=39 | vector 38 MISS | keyword 1 MISS | weighted 39 OK | rrf 39 OK
+  'ORD-1001' gold=31 | vector 39 MISS | keyword 31 OK | weighted 31 OK | rrf 31 OK
+  'بتابع شحنة ORD-1004' gold=34 | vector 33 MISS | keyword 19 MISS | weighted 34 OK | rrf 34 OK
+  recall@1: vector 1/6 | keyword 4/6 | weighted 6/6 | rrf 6/6
+
+== held-out code questions (4 questions, weighted w_kw=0.7) ==
+  'ORD-1000 وصل ولا لسه؟' gold=30 | vector 30 OK | keyword 1 MISS | weighted 30 OK | rrf 30 OK
+  'عايز أتأكد من الطلب ORD-1002' gold=32 | vector 31 MISS | keyword 4 MISS | weighted 32 OK | rrf 32 OK
+  'حالة الأوردر ORD-1006 إيه؟' gold=36 | vector 36 OK | keyword 36 OK | weighted 36 OK | rrf 36 OK
+  'ORD-1008' gold=38 | vector 38 OK | keyword 38 OK | weighted 38 OK | rrf 38 OK
+  recall@1: vector 3/4 | keyword 2/4 | weighted 4/4 | rrf 4/4
+
+== held-out meaning questions (4 questions, weighted w_kw=0.7) ==
+  'الشحن بياخد كام يوم؟' gold=1 | vector 11 MISS | keyword 9 MISS | weighted 11 MISS | rrf 11 MISS
+  'الضمان بيغطي إيه؟' gold=3 | vector 8 MISS | keyword 3 OK | weighted 3 OK | rrf 8 MISS
+  'ينفع أدفع على أقساط؟' gold=7 | vector 2 MISS | keyword 5 MISS | weighted 10 MISS | rrf 10 MISS
+  'المنتج وصلني مكسور أعمل إيه؟' gold=5 | vector 5 OK | keyword 0 MISS | weighted 5 OK | rrf 0 MISS (rrf tie of 2)
+  recall@1: vector 1/4 | keyword 1/4 | weighted 2/4 | rrf 0/4
+
+== weight sweep on held-out code questions ==
+w_kw | recall@1 (of 4)
+  0.0 | 3/4
+  0.1 | 4/4
+  0.2 | 4/4
+  0.3 | 4/4
+  0.4 | 4/4
+  0.5 | 4/4
+  0.6 | 4/4
+  0.7 | 4/4
+  0.8 | 4/4
+  0.9 | 4/4
+  1.0 | 2/4
+
+== weight sweep on held-out meaning questions ==
+w_kw | recall@1 (of 4)
+  0.0 | 1/4
+  0.1 | 1/4
+  0.2 | 1/4
+  0.3 | 1/4
+  0.4 | 1/4
+  0.5 | 1/4
+  0.6 | 2/4
+  0.7 | 2/4
+  0.8 | 2/4
+  0.9 | 2/4
+  1.0 | 1/4

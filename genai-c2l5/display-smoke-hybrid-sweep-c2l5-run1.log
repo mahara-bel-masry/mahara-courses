@@ -1,0 +1,72 @@
+== versions ==
+python 3.12.16 | numpy 2.5.5 | sentence-transformers 6.3.0 | torch 2.15.0+cpu
+model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (384-dim embeddings)
+
+corpus: 40 docs (30 policy + 10 order codes ORD-1000..ORD-1009), all written at the top of this file
+queries: 6 exact-code + 2 semantic
+explanation: order-code docs are near-identical paraphrases of each
+  other, so vector similarity cannot separate ORD-1007 from ORD-1006;
+  the keyword channel carries the exact code token the vectors wash out.
+
+== weight sweep on exact-code queries ==
+w_kw | hybrid recall@1 (of 6) | notes
+  0.0 | 1/6
+  0.1 | 5/6
+  0.2 | 6/6
+  0.3 | 6/6
+  0.4 | 6/6
+  0.5 | 6/6
+  0.6 | 6/6
+  0.7 | 6/6
+  0.8 | 6/6
+  0.9 | 6/6
+  1.0 | 4/6
+
+== tracing the sweep losses ==
+-- w_kw=1.0 (vec=0.0): exact-code queries that still fail --
+'طلبي ORD-1009 وصل؟' gold=39 loses to doc 1: 'الشحن بيوصل
+    خلال 3 لـ 5 أيام عمل لكل المحافظات'
+    kw[gold]=0.33 kw[doc1]=0.33 | vec[gold]=0.684 vec[doc1]=0.047 | hyb[gold]=0.333 hyb[doc1]=0.333
+    why: keyword TIE at 0.33; argmax picks the earlier doc in the corpus
+'بتابع شحنة ORD-1004' gold=34 loses to doc 19: 'العنوان
+    المكتوب غلط بيعطل الشحنة لحد ما تتصحح'
+kw[gold]=0.33 kw[doc19]=0.33 | vec[gold]=0.585 vec[doc19]=0.218 | hyb[gold]=0.333 hyb[doc19]=0.333
+    why: keyword TIE at 0.33; argmax picks the earlier doc in the corpus
+-- w_kw=0.1 (vec=0.9): exact-code queries that still fail --
+'بتابع شحنة ORD-1004' gold=34 loses to doc 33: 'الطلب
+    ORD-1003 اتسجل يوم 4 في الشهر وحالته قيد التجهيز في المخزن'
+kw[gold]=0.33 kw[doc33]=0.00 | vec[gold]=0.585 vec[doc33]=0.628 | hyb[gold]=0.560 hyb[doc33]=0.565
+
+== exact-code queries (weights vec=0.3 kw=0.7) ==
+'فين طلب ORD-1007؟' gold=37 | vector top=36 MISS | hybrid
+    top=37 OK
+    vec[gold]=0.603 vec[top]=0.626 | kw[gold]=0.67 kw[top]=0.33 | hyb[gold]=0.648 hyb[top]=0.421
+    hybrid vs old vector top 36: STRICT WIN
+  'ORD-1003' gold=33 | vector top=33 OK | hybrid top=33 OK
+    vec[gold]=0.601 vec[top]=0.601 | kw[gold]=1.00 kw[top]=1.00 | hyb[gold]=0.880 hyb[top]=0.880
+'عايز أعرف حالة ORD-1005' gold=35 | vector top=15 MISS |
+    hybrid top=35 OK
+    vec[gold]=0.518 vec[top]=0.543 | kw[gold]=0.25 kw[top]=0.00 | hyb[gold]=0.330 hyb[top]=0.163
+    hybrid vs old vector top 15: STRICT WIN
+'طلبي ORD-1009 وصل؟' gold=39 | vector top=38 MISS | hybrid
+    top=39 OK
+    vec[gold]=0.684 vec[top]=0.691 | kw[gold]=0.33 kw[top]=0.00 | hyb[gold]=0.439 hyb[top]=0.207
+    hybrid vs old vector top 38: STRICT WIN
+  'ORD-1001' gold=31 | vector top=39 MISS | hybrid top=31 OK
+    vec[gold]=0.586 vec[top]=0.598 | kw[gold]=1.00 kw[top]=0.00 | hyb[gold]=0.876 hyb[top]=0.180
+    hybrid vs old vector top 39: STRICT WIN
+'بتابع شحنة ORD-1004' gold=34 | vector top=33 MISS | hybrid
+    top=34 OK
+    vec[gold]=0.585 vec[top]=0.628 | kw[gold]=0.33 kw[top]=0.00 | hyb[gold]=0.409 hyb[top]=0.188
+    hybrid vs old vector top 33: STRICT WIN
+  recall@1: vector 1/6 | hybrid 6/6
+
+== semantic queries (does hybrid hurt?) (weights vec=0.3 kw=0.7) ==
+'عايز أرجع المنتج' gold=0 | vector top=5 MISS | hybrid top=5
+    MISS
+    vec[gold]=0.572 vec[top]=0.745 | kw[gold]=0.33 kw[top]=0.33 | hyb[gold]=0.405 hyb[top]=0.457
+    hybrid vs old vector top 5: TIE/LOSS - not a measured improvement
+'الدفع متاح إزاي؟' gold=2 | vector top=2 OK | hybrid top=2
+    OK
+    vec[gold]=0.728 vec[top]=0.728 | kw[gold]=0.67 kw[top]=0.67 | hyb[gold]=0.685 hyb[top]=0.685
+  recall@1: vector 1/2 | hybrid 1/2
