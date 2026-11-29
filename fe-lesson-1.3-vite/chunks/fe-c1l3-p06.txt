@@ -1,0 +1,25 @@
+## القسم السادس: npm install
+
+دلوقتي نزّل الحزم. كتبت npm install جوه المجلد. الناتج الحقيقي: "added fifteen packages, and audited sixteen packages in three seconds". يعني اتضافت خمستاشر حزمة، واتفحصت ستاشر. وبعدها "eight packages are looking for funding"، وبعدها "found zero vulnerabilities".
+
+ليه خمستاشر وإحنا طلبنا حزمة واحدة؟ لأن Vite نفسه بيعتمد على حزم تانية، وهي كمان بتعتمد على حزم، فـ npm بينزّل الشجرة كلها.
+
+بعدها ls. دلوقتي ظهر جنب الملفات اللي كانت موجودة: node_modules، وpackage-lock.json. وعدّيت عناصر node_modules بـ ls وبعده wc وشرطة l: الناتج أربعتاشر. وده رقم هنرجع له.
+
+الملف الجديد package-lock.json. وثيقة npm بتقول: "automatically generated for any operations where npm modifies either the node_modules tree, or package.json. It describes the exact tree that was generated, such that subsequent installs are able to generate identical trees". يعني الملف ده تسجيل للشجرة اللي اتنزلت بالظبط. وبتقول إن الهدف إن الفريق كله "guaranteed to install exactly the same dependencies". والسطور الأولى في ملف الـ lock عندي بتبدأ باسم المشروع، والإصدار، وlockfileVersion بقيمة تلاتة.
+
+وأمر npm ls بيعرض شجرة الحزم. الناتج عندي: hello-vite وتحته vite وإصدار تمانية نقطة أربعة نقطة صفر. وملف package.json ما اتغيّرش بعد التنزيل، بنفس الشكل.
+
+يعني npm install بيعمل حاجتين: بينزّل الحزم في node_modules، وبيكتب package-lock.json. ومهم تعرف الفرق بين الملفين: package.json بتكتبه إنت أو الأداة، وبيقول المشروع عايز إيه. أما package-lock.json فبيسجّل اللي اتنزل فعلاً.
+
+وده بيسألنا سؤال: لو الملف بيضمن نفس الحزم، إيه اللي يحصل لو مسحنا node_modules ونزّلناه تاني؟ هنشوف ده في قسم npm ci، وهتشوف أرقام مش زي اللي هنا.
+
+دلوقتي نجرّب نضيف حزمة بنفسنا، وهنشوف إيه اللي بيتغيّر في الملف. كتبت npm install وبعده اسم حزمة صغيرة اسمها dayjs. الناتج الحقيقي: "added one package, and audited nineteen packages". يعني اتضافت حزمة واحدة، والإجمالي بقى تسعتاشر بدل تمنتاشر. وفتحت package.json بـ cat، فلقيت قسم جديد ظهر في الآخر اسمه dependencies، وفيه dayjs وإصدار بيبدأ بعلامة ^ وبعده واحد نقطة حداشر نقطة تلاتة وعشرين. وقسم devDependencies لسه فيه vite لوحده.
+
+بعدها كتبت npm install ومعاه flag اسمه save-dev وبعده حزمة اسمها picocolors. الناتج الحقيقي كان: "up to date, audited nineteen packages". يعني npm ما نزّلش حاجة جديدة. وفتحت الملف، فلقيت picocolors دخلت في قسم devDependencies جنب vite، بإصدار واحد نقطة واحد نقطة واحد. وأنا ما عنديش تفسير ليه npm قال up to date، وما تحققتش من السبب. اللي أقدر أقوله إن الملف اتغيّر زي ما شفت.
+
+وأمر npm ls عرض الشجرة: dayjs وpicocolors وvite، تلاتتهم تحت المشروع.
+
+وبكده ظهر الفرق على الملف نفسه: أمر npm install العادي بيحط الحزمة في dependencies، ومعاه flag بتاع save-dev بيحطها في devDependencies. والتعريف الرسمي لكل قسم ما نقلتوش هنا من وثيقة، فمتعتمدش على كلامي في معنى كل قسم بالتفصيل. اللي اتجرّب هو إن الحزمة بتروح للقسم حسب الأمر.
+
+وبعد كده شلّت الحزمتين بـ npm uninstall dayjs picocolors. الناتج: "removed one package, and audited eighteen packages". وفتحت الملف تاني، فرجع زي الأول: قسم devDependencies فيه vite بس، وقسم dependencies اختفى. يعني npm بيعدّل package.json لوحده في التنزيل والشيل، وإنت ما كتبتش فيه بإيدك.
