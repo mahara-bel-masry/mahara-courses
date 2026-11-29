@@ -1,0 +1,21 @@
+CAI sum                            LO=      1644 py=      1644 OK
+CAI rows                           LO=         7 py=         7 OK
+CAI avg                            LO=234.857142857143 py=234.85714285714286 OK
+GIZ sum                            LO=      1487 py=      1487 OK
+GIZ rows                           LO=         6 py=         6 OK
+GIZ avg                            LO=247.833333333333 py=247.83333333333334 OK
+ALX sum                            LO=       520 py=       520 OK
+ALX rows                           LO=         3 py=         3 OK
+ALX avg                            LO=173.333333333333 py=173.33333333333334 OK
+ASW sum                            LO=       740 py=       740 OK
+ASW rows                           LO=         4 py=         4 OK
+ASW avg                            LO=       185 py=     185.0 OK
+total regions                      LO=      4391 py=      4391 OK
+diff                               LO=         0 py=         0 OK
+october                            LO=      2520 py=      2520 OK
+returned                           LO=      3051 py=      3051 OK
+max stapler                        LO=       765 py=       765 OK
+min CAI                            LO=         5 py=         5 OK
+sumproduct                         LO=      4391 py=      4391 OK
+GIZ notebook not returned          LO=         2 py=         2 OK
+control 4391 rows 20 mismatch 0

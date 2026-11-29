@@ -1,0 +1,19 @@
+m1_overlap_buckets_sum                 229360
+m1_right_buckets_sum                   93690
+m2_gap_buckets_sum                     88990
+m3_shifted_range                       18325
+m3_right_range                         30565
+m4_trailing_space_legal_count          6
+m4_trailing_space_all_five_count       22
+m4_wildcard_fix_all_five               24
+m5_text_paid_in_C                      24880
+m5_sumproduct_paid_with_text           24880
+m5_count_numbers_in_C                  22
+m5_counta_in_C                         24
+m5_SUMIF_paid_by_VIP                   5925
+m6_averageif_nomatch                   '#DIV/0!'
+m6_maxifs_nomatch                      0
+m6_sumif_nomatch                       0
+m7_countif_gt_text                     5
+m8_criteria_without_quotes_equal       49040
+control total open amount: 93690; count of rows 24; text cells in C: C3, C7; trailing spaces: H4, H9

@@ -1,0 +1,45 @@
+SUMIF equal text                           =SUMIF(A2:A9,"A",C2:C9)                                                        -> 220
+SUMIF case a vs A                          =SUMIF(A2:A9,"a",C2:C9)                                                        -> 220
+SUMIF operator >100                        =SUMIF(C2:C9,">100")                                                           -> 550
+SUMIF sum_range omitted                    =SUMIF(C2:C9,">=100")                                                          -> 650
+SUMIF cell ref criteria                    =SUMIF(A2:A9,E2,C2:C9)                                                         -> 220
+SUMIF operator joined to cell              =SUMIF(C2:C9,">"&E3)                                                           -> 550
+SUMIF wildcard A*                          =SUMIF(A2:A9,"A*",C2:C9)                                                       -> 260
+SUMIF wildcard A?                          =SUMIF(A2:A9,"A?",C2:C9)                                                       -> 40
+SUMIF text number cell ignored?            =SUMIF(A2:A9,"A",C2:C9)-SUMIF(A2:A5,"A",C2:C5)                                 -> 70
+SUM of C (text 90 ignored)                 =SUM(C2:C9)                                                                    -> 810
+SUMIF not equal                            =SUMIF(A2:A9,"<>A",C2:C9)                                                      -> 590
+SUMIFS two criteria                        =SUMIFS(C2:C9,A2:A9,"A",B2:B9,"north")                                         -> 170
+SUMIFS size mismatch                       =SUMIFS(C2:C9,A2:A8,"A")                                                       -> '#VALUE!'
+SUMIF size mismatch (range vs sum_range)   =SUMIF(A2:A9,"A",C2:C8)                                                        -> 220
+SUMIFS date window                         =SUMIFS(G2:G3,F2:F3,">="&DATE(2026,11,1),F2:F3,"<"&DATE(2026,11,10))           -> 10
+COUNTIF A                                  =COUNTIF(A2:A9,"A")                                                            -> 4
+COUNTIF A*                                 =COUNTIF(A2:A9,"A*")                                                           -> 5
+COUNTIF blank count                        =COUNTIF(C2:C9,"")                                                             -> 1
+COUNTBLANK                                 =COUNTBLANK(C2:C9)                                                             -> 1
+COUNTIF <>blank style                      =COUNTIF(C2:C9,"<>")                                                           -> 7
+COUNTIF number 100                         =COUNTIF(C2:C9,100)                                                            -> 1
+COUNTIF text 90 as >50                     =COUNTIF(C2:C9,">50")                                                          -> 4
+COUNTIFS two criteria                      =COUNTIFS(A2:A9,"A",B2:B9,"north")                                             -> 3
+COUNTIFS between                           =COUNTIFS(C2:C9,">=50",C2:C9,"<=250")                                          -> 4
+COUNTIF empty cell as criteria             =COUNTIF(C2:C9,D2)                                                             -> 0
+AVERAGEIF A                                =AVERAGEIF(A2:A9,"A",C2:C9)                                                    -> 73.3333333333333
+AVERAGEIF no match                         =AVERAGEIF(A2:A9,"Z",C2:C9)                                                    -> '#DIV/0!'
+AVERAGEIF blank avg cell ignored           =AVERAGEIF(A2:A9,"B",C2:C9)                                                    -> 250
+AVERAGEIFS two                             =AVERAGEIFS(C2:C9,A2:A9,"A",B2:B9,"north")                                     -> 85
+AVERAGEIFS no match                        =AVERAGEIFS(C2:C9,A2:A9,"Z")                                                   -> '#DIV/0!'
+IFNA-free guard IFERROR avg                =IFERROR(AVERAGEIF(A2:A9,"Z",C2:C9),"none")                                    -> 'none'
+MAXIFS                                     =MAXIFS(C2:C9,A2:A9,"A")                                                       -> 100
+MAXIFS no match                            =MAXIFS(C2:C9,A2:A9,"Z")                                                       -> 0
+MINIFS                                     =MINIFS(C2:C9,B2:B9,"north")                                                   -> 70
+MINIFS no match                            =MINIFS(C2:C9,A2:A9,"Z")                                                       -> 0
+MAXIFS size mismatch                       =MAXIFS(C2:C9,A2:A7,"A")                                                       -> '#VALUE!'
+SUMPRODUCT basic                           =SUMPRODUCT(J2:J4,K2:K4)                                                       -> 140
+SUMPRODUCT text as zero                    =SUMPRODUCT(J2:J4,L2:L4)                                                       -> 100
+SUMPRODUCT size mismatch                   =SUMPRODUCT(J2:J4,K2:K3)                                                       -> '#VALUE!'
+SUMPRODUCT conditional --                  =SUMPRODUCT(--(A2:A9="A"),C2:C9)                                               -> 220
+SUMPRODUCT conditional * (text 90)         =SUMPRODUCT((A2:A9="A")*(B2:B9="north")*C2:C9)                                 -> 260
+SUMPRODUCT comma form with bool            =SUMPRODUCT((A2:A9="A")*1,C2:C9)                                               -> 220
+SUMPRODUCT count                           =SUMPRODUCT((A2:A9="A")*(B2:B9="north"))                                       -> 3
+OR via two SUMIFS                          =SUMIFS(C2:C9,B2:B9,"north")+SUMIFS(C2:C9,B2:B9,"south")                       -> 810
+OR via SUM of array                        =SUM(SUMIFS(C2:C9,A2:A9,{"A","B"}))                                            -> 470

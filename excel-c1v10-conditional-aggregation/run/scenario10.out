@@ -1,0 +1,38 @@
+legal sum                                        LO=       31790 py=     31790 OK
+legal count                                      LO=           7 py=         7 OK
+   avg 4541.42857142857 py 4541.428571428572
+legal max                                        LO=        9400 py=      9400 OK
+escalate sum                                     LO=       17250 py=     17250 OK
+escalate count                                   LO=           8 py=         8 OK
+   avg 2156.25 py 2156.25
+escalate max                                     LO=        4700 py=      4700 OK
+call sum                                         LO=        5800 py=      5800 OK
+call count                                       LO=           1 py=         1 OK
+   avg 5800 py 5800.0
+call max                                         LO=        5800 py=      5800 OK
+reminder sum                                     LO=       17000 py=     17000 OK
+reminder count                                   LO=           3 py=         3 OK
+   avg 5666.66666666667 py 5666.666666666667
+reminder max                                     LO=        9400 py=      9400 OK
+none sum                                         LO=       21850 py=     21850 OK
+none count                                       LO=           5 py=         5 OK
+   avg 4370 py 4370.0
+none max                                         LO=        5800 py=      5800 OK
+sum of buckets                                   LO=       93690 py=     93690 OK
+count of buckets                                 LO=          24 py=        24 OK
+diff to control total                            LO=           0 py=         0 OK
+tier VIP sum                                     LO=       24025 py=     24025 OK
+tier VIP count                                   LO=           5 py=         5 OK
+tier regular sum                                 LO=       35095 py=     35095 OK
+tier regular count                               LO=          10 py=        10 OK
+tier new sum                                     LO=       34570 py=     34570 OK
+tier new count                                   LO=           9 py=         9 OK
+tiers total                                      LO=       93690 py=     93690 OK
+late VIP                                         LO=       15325 py=     15325 OK
+31-90                                            LO=       23050 py=     23050 OK
+SUMPRODUCT 31-90                                 LO=       23050 py=     23050 OK
+sum amount                                       LO=      121850 py=    121850 OK
+disputes                                         LO=           4 py=         4 OK
+disputed open                                    LO=       13280 py=     13280 OK
+min escalate                                     LO=         380 py=       380 OK
+control total open 93690 | total amount 121850 | total paid 28160 | mismatches 0
