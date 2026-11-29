@@ -1,0 +1,26 @@
+$ mkdir my project
+$ ls
+my
+project
+$ mkdir my project 2
+$ ls
+my
+my project 2
+project
+$ cd my
+$ pwd
+/tmp/mahara-demo/my
+$ touch Index.html
+$ ls
+Index.html
+$ cat index.html
+cat: index.html: No such file or directory
+$ rm nothing.txt
+rm: cannot remove 'nothing.txt': No such file or directory
+$ cd ..
+$ cd project
+$ pwd
+/tmp/mahara-demo/project
+$ cd ..
+$ cd Project
+bash: cd: Project: No such file or directory

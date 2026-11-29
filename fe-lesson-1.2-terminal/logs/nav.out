@@ -1,0 +1,23 @@
+$ pwd
+/tmp/mahara-demo
+$ ls
+docs
+photos
+$ cd docs
+$ pwd
+/tmp/mahara-demo/docs
+$ cd notes
+$ pwd
+/tmp/mahara-demo/docs/notes
+$ cd ..
+$ pwd
+/tmp/mahara-demo/docs
+$ cd ../photos
+$ pwd
+/tmp/mahara-demo/photos
+$ cd /tmp/mahara-demo/docs/notes
+$ pwd
+/tmp/mahara-demo/docs/notes
+$ cd /home/sandbox
+$ pwd
+/home/sandbox

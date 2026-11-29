@@ -1,0 +1,18 @@
+$ mkdir notes
+$ touch notes/todo.txt
+$ ls notes
+todo.txt
+$ cat notes/todo.txt
+buy milk
+call mom
+$ cp notes/todo.txt notes/todo-backup.txt
+$ ls notes
+todo-backup.txt
+todo.txt
+$ mv notes/todo-backup.txt notes/old.txt
+$ ls notes
+old.txt
+todo.txt
+$ rm notes/old.txt
+$ ls notes
+todo.txt

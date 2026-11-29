@@ -1,0 +1,39 @@
+$ mkdir lab
+$ cd lab
+$ mkdir src
+$ mkdir docs
+$ touch README.md
+$ touch src/index.html
+$ touch src/style.css
+$ cp src/style.css docs/style-copy.css
+$ mv docs/style-copy.css docs/old.css
+$ rm docs/old.css
+$ cp -r src src-backup
+$ ls -R
+.:
+README.md
+docs
+src
+src-backup
+
+./docs:
+
+./src:
+index.html
+style.css
+
+./src-backup:
+index.html
+style.css
+$ rm -r src-backup
+$ ls -R
+.:
+README.md
+docs
+src
+
+./docs:
+
+./src:
+index.html
+style.css

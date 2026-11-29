@@ -1,0 +1,29 @@
+$ ls
+site
+$ ls -a
+.
+..
+.hidden-note
+site
+$ ls -l site
+total 4
+drwxr-xr-x 2 sandbox sandbox 4096 Nov 28 16:02 css
+-rw-r--r-- 1 sandbox sandbox    0 Nov 28 16:02 index.html
+$ ls -R site
+site:
+css
+index.html
+
+site/css:
+style.css
+$ cp site site-copy
+cp: -r not specified; omitting directory 'site'
+$ cp -r site site-copy
+$ ls site-copy
+css
+index.html
+$ rm site-copy
+rm: cannot remove 'site-copy': Is a directory
+$ rm -r site-copy
+$ ls
+site

@@ -1,0 +1,10 @@
+$ cp report.txt nodir/report.txt
+cp: cannot create regular file 'nodir/report.txt': No such file or directory
+$ mv report.txt nodir/report.txt
+mv: cannot move 'report.txt' to 'nodir/report.txt': No such file or directory
+$ ls
+report.txt
+$ cp missing.txt report-copy.txt
+cp: cannot stat 'missing.txt': No such file or directory
+$ ls
+report.txt
