@@ -1,0 +1,27 @@
+$ npm run build
+
+> hello-vite@0.0.0 build
+> vite build
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 9 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.45 kB │ gzip: 0.29 kB
+dist/assets/vite-BF8QNONU.svg    8.70 kB │ gzip: 1.60 kB
+dist/assets/hero-CLDdwZDr.png   13.05 kB
+dist/assets/index-CsUDhMuy.css   4.10 kB │ gzip: 1.46 kB
+dist/assets/index-CAoPt-vL.js    4.05 kB │ gzip: 1.77 kB
+
+✓ built in 60ms
+$ ls dist
+assets
+favicon.svg
+icons.svg
+index.html
+$ ls dist/assets
+hero-CLDdwZDr.png
+index-CAoPt-vL.js
+index-CsUDhMuy.css
+vite-BF8QNONU.svg

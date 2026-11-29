@@ -1,0 +1,17 @@
+$ rm -rf node_modules   (then npm install, with package-lock.json present)
+$ ls node_modules
+ls: cannot access 'node_modules': No such file or directory
+$ npm install
+
+added 17 packages, and audited 18 packages in 679ms
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+$ ls node_modules | wc -l
+15
+$ ls node_modules | grep lightningcss
+lightningcss
+lightningcss-linux-x64-gnu
+lightningcss-linux-x64-musl

@@ -1,0 +1,17 @@
+$ npm instal
+
+up to date, audited 18 packages in 293ms
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+$ npm install this-package-does-not-exist-mahara-xyz
+npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/this-package-does-not-exist-mahara-xyz - Not found
+npm error 404
+npm error 404  'this-package-does-not-exist-mahara-xyz@*' is not in this registry.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: /home/sandbox/.npm/_logs/2026-11-28T13_59_57_134Z-debug-0.log

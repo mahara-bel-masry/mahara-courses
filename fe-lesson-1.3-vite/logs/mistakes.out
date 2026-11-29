@@ -1,0 +1,28 @@
+$ npm run dev
+npm error code ENOENT
+npm error syscall open
+npm error path /tmp/mahara-vite/empty/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/tmp/mahara-vite/empty/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/sandbox/.npm/_logs/2026-11-28T13_59_51_228Z-debug-0.log
+$ npm run nothing
+npm error Missing script: "nothing"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: /home/sandbox/.npm/_logs/2026-11-28T13_59_51_316Z-debug-0.log
+$ rm -rf node_modules   (then npm install again restores it from package-lock.json)
+$ ls node_modules
+ls: cannot access 'node_modules': No such file or directory
+$ npm ci
+
+added 17 packages, and audited 18 packages in 694ms
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+$ ls node_modules | wc -l
+15

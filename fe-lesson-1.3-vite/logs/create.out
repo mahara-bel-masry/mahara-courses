@@ -1,0 +1,54 @@
+$ npm create vite@latest hello-vite -- --template vanilla --no-interactive
+
+> npx
+> cva hello-vite --template vanilla --no-interactive
+
+
+create-vite v9.4.0
+
+│
+◇  Scaffolding project in /tmp/mahara-vite/hello-vite...
+│
+└  Done. Now run:
+
+  cd hello-vite
+  npm install
+  npm run dev
+
+$ ls -a
+.
+..
+.gitignore
+index.html
+package.json
+public
+src
+$ cat package.json
+{
+  "name": "hello-vite",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
+$ cat index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hello-vite</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

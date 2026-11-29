@@ -1,0 +1,25 @@
+$ ls src
+assets
+counter.js
+main.js
+style.css
+$ ls public
+favicon.svg
+icons.svg
+$ head -n 3 src/main.js
+import './style.css'
+import heroImg from './assets/hero.png'
+import javascriptLogo from './assets/javascript.svg'
+$ head -n 12 .gitignore
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr

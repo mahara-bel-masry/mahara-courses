@@ -1,0 +1,21 @@
+$ npm run dev -- --port 5199 --strictPort   (in terminal 1)
+
+> hello-vite@0.0.0 dev
+> vite --port 5199 --strictPort
+
+
+  VITE v8.4.0  ready in 141 ms
+
+  ➜  Local:   http://localhost:5199/
+  ➜  Network: use --host to expose
+$ curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:5199/   (terminal 2)
+200
+$ curl -s http://127.0.0.1:5199/ | head -5
+<!doctype html>
+<html lang="en">
+  <head>
+    <script type="module" src="/@vite/client"></script>
+
+$ curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:5199/   (after stopping the server with kill, not Ctrl+C)
+000
+no server (curl exit 7)
