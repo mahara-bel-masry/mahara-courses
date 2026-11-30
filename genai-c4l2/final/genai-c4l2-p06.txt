@@ -1,0 +1,10 @@
+## القسم 6: المعمل: المحادثات
+
+السكربت اسمه rewrite_c4l2.py. فيه تمان محادثات قصيرة، كل واحدة سؤال وإجابة وسؤال متابع. ودي أول محادثتين زي ما هم، وكل صف فيه: السؤال الأول، والإجابة، والسؤال المتابع، وإعادة الصياغة المكتوبة بإيدينا، والفقرة اللي فيها الإجابة:
+
+```python
+ ("When does the Kelpie Bakery open?", "It opens at 6 AM.", "When does it close?", "When does the Kelpie Bakery close?", "P1"),
+ ("How many floors does the Zafir Library have?", "It has 3 floors.", "How many seats does it have?", "How many seats does the Zafir Library have?", "P2"),
+```
+
+والفقرات هي نفس الستة المتخيلين من الدرس اللي فات، والاسترجاع برضه بعدّ الكلمات المشتركة، مش embeddings.

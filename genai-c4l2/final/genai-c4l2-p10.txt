@@ -1,0 +1,23 @@
+## القسم 10: النتيجة
+
+شغّلنا السكربت مرتين، واللوجين طلعوا متطابقين بـ cmp، وملف الأخطاء فاضي في المرتين. ودي المحادثة الأولى من اللوج، في السطور من خمسة لعشرة، زي ما هي:
+
+```
+CONV 1 | answer is in P1
+  history: When does the Kelpie Bakery open? / It opens at 6 AM.
+  raw follow-up: When does it close? -> none MISS
+  history question + follow-up: When does the Kelpie Bakery open? When does it close? -> P1 HIT
+  [L] model rewrite: It closes at 6 AM. -> P1 HIT
+  hand-written rewrite: When does the Kelpie Bakery close? -> P1 HIT
+```
+
+والمحادثة دي لوحدها فيها الصورة كلها: السؤال الخام ما لقاش فقرة، والباقي لقوا الفقرة الصح. والملخص في آخر اللوج:
+
+```
+raw follow-up: retrieval hit 4 of 8
+history question + follow-up: retrieval hit 8 of 8
+[L] model rewrite: retrieval hit 8 of 8
+hand-written rewrite: retrieval hit 8 of 8
+```
+
+يعني السؤال المتابع الخام جاب الفقرة الصح في أربعة من تمانية، والتلات صيغ التانيين في تمانية من تمانية بالعدّاد.

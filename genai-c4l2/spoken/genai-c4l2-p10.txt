@@ -1,0 +1,23 @@
+## القسم 10: النتيجة
+
+شغّلنا السكربت مرتين، واللوجين طلعوا متطابقين بـ سي إم بي، وملف الأخطاء فاضي في المرتين. ودي المحادثة الأولى من اللوج، في السطور من خمسة لعشرة، زي ما هي:
+
+```
+كونف واحد بايب answer is in بي وان
+  history كولون When does the Kelpie Bakery open? سلاش It opens at ستة AM.
+  raw follow-up كولون When does it close? أرو none ميس
+  history question بلس follow-up كولون When does the Kelpie Bakery open? When does it close? أرو بي وان هيت
+  سكوير براكتس إل سكوير براكتس model rewrite كولون It closes at ستة AM. أرو بي وان هيت
+  hand-written rewrite كولون When does the Kelpie Bakery close? أرو بي وان هيت
+```
+
+والمحادثة دي لوحدها فيها الصورة كلها: السؤال الخام ما لقاش فقرة، والباقي لقوا الفقرة الصح. والملخص في آخر اللوج:
+
+```
+raw follow-up كولون retrieval hit أربعة of تمانية
+history question بلس follow-up كولون retrieval hit تمانية of تمانية
+سكوير براكتس إل سكوير براكتس model rewrite كولون retrieval hit تمانية of تمانية
+hand-written rewrite كولون retrieval hit تمانية of تمانية
+```
+
+يعني السؤال المتابع الخام جاب الفقرة الصح في أربعة من تمانية، والتلات صيغ التانيين في تمانية من تمانية بالعدّاد.

@@ -1,0 +1,57 @@
+python 3.12.16 | llama_cpp 0.3.38
+[L] SmolLM2-135M-Instruct-Q8_0, temperature 0, max_tokens 60, one run per question
+6 invented passages | 8 conversations, each with one follow-up question
+retrieval = word overlap top 1 (no embeddings); no overlap at all = none. hit = the retrieved passage is the one that holds the answer
+CONV 1 | answer is in P1
+  history: When does the Kelpie Bakery open? / It opens at 6 AM.
+  raw follow-up: When does it close? -> none MISS
+  history question + follow-up: When does the Kelpie Bakery open? When does it close? -> P1 HIT
+  [L] model rewrite: It closes at 6 AM. -> P1 HIT
+  hand-written rewrite: When does the Kelpie Bakery close? -> P1 HIT
+CONV 2 | answer is in P2
+  history: How many floors does the Zafir Library have? / It has 3 floors.
+  raw follow-up: How many seats does it have? -> P2 HIT
+  history question + follow-up: How many floors does the Zafir Library have? How many seats does it have? -> P2 HIT
+  [L] model rewrite: It has 3 floors. -> P2 HIT
+  hand-written rewrite: How many seats does the Zafir Library have? -> P2 HIT
+CONV 3 | answer is in P3
+  history: How often does the Orchid Line tram run? / Every 12 minutes.
+  raw follow-up: How much does it cost? -> none MISS
+  history question + follow-up: How often does the Orchid Line tram run? How much does it cost? -> P3 HIT
+  [L] model rewrite: User: It costs $10.00 per person. Last question: How much does it cost? -> P3 HIT
+  hand-written rewrite: How much does a ticket on the Orchid Line tram cost? -> P3 HIT
+CONV 4 | answer is in P4
+  history: When did the first snow fall at the Mount Teral station? / On 3 November.
+  raw follow-up: How strong was the wind there? -> P4 HIT
+  history question + follow-up: When did the first snow fall at the Mount Teral station? How strong was the wind there? -> P4 HIT
+  [L] model rewrite: The wind was strong at the Mount Teral station on 3 November. -> P4 HIT
+  hand-written rewrite: How strong was the wind at the Mount Teral station? -> P4 HIT
+CONV 5 | answer is in P5
+  history: How many kinds of apples does Brindle Farm grow? / It grows 5 kinds.
+  raw follow-up: Which one is the sweetest? -> P5 HIT
+  history question + follow-up: How many kinds of apples does Brindle Farm grow? Which one is the sweetest? -> P5 HIT
+  [L] model rewrite: The sweetest is the one that is sweetest. -> P5 HIT
+  hand-written rewrite: Which kind of apple at Brindle Farm is the sweetest? -> P5 HIT
+CONV 6 | answer is in P2
+  history: How many floors does the Zafir Library have? / It has 3 floors.
+  raw follow-up: How many kinds of rooms does it have? -> P5 MISS
+  history question + follow-up: How many floors does the Zafir Library have? How many kinds of rooms does it have? -> P2 HIT
+  [L] model rewrite: It has 3 floors. -> P2 HIT
+  hand-written rewrite: How many kinds of rooms does the Zafir Library have? -> P2 HIT
+CONV 7 | answer is in P3
+  history: How often does the Orchid Line tram run? / Every 12 minutes.
+  raw follow-up: When is it closed on weekends? -> P1 MISS
+  history question + follow-up: How often does the Orchid Line tram run? When is it closed on weekends? -> P3 HIT
+  [L] model rewrite: Chat: User: How often does the Orchid Line tram run? Assistant: Every 12 minutes. Last question: When is it closed on weekends? -> P3 HIT
+  hand-written rewrite: When is the Orchid Line tram closed on weekends? -> P3 HIT
+CONV 8 | answer is in P6
+  history: Who founded the Quill Museum? / Dana Reyes.
+  raw follow-up: Is it free to enter? -> P6 HIT
+  history question + follow-up: Who founded the Quill Museum? Is it free to enter? -> P6 HIT
+  [L] model rewrite: User: Dana Reyes. -> P6 HIT
+  hand-written rewrite: Is the Quill Museum free to enter? -> P6 HIT
+SUMMARY
+raw follow-up: retrieval hit 4 of 8
+history question + follow-up: retrieval hit 8 of 8
+[L] model rewrite: retrieval hit 8 of 8
+hand-written rewrite: retrieval hit 8 of 8

@@ -1,0 +1,12 @@
+## القسم 7: المعمل: الاسترجاع
+
+الاسترجاع زي ما هو في الدرس اللي فات، مع تغيير واحد: لو مفيش ولا كلمة مشتركة، الدالة بترجّع none بدل ما تختار فقرة. ودي الدالة زي ما هي:
+
+```python
+def retrieve(q):
+    qw = words(q)
+    scored = sorted(((len(qw & words(t)), -int(k[1:]), k) for k, t in PASSAGES.items()), reverse=True)
+    return scored[0][2] if scored[0][0] > 0 else "none"
+```
+
+فالسؤال «When does it close?» لوحده مفيش فيه كلمة مشتركة مع أي فقرة، وهنشوف إيه اللي بيحصل ليه.

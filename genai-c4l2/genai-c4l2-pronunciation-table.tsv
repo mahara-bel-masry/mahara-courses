@@ -1,0 +1,90 @@
+key	value
+create_history_aware_retriever	كرييت هيستوري أوير ريتريفر
+create_chat_completion	كرييت تشات كومبليشن
+rewrite_c4l2.py	ريرايت سي فور إل تو دوت بي واي
+chat_history	تشات هيستوري
+temperature	تمبرتشر
+max_tokens	ماكس توكنز
+- (unary)	ماينس
+enumerate	إنيوميريت
+PASSAGES	باسيجز
+messages	ميسيدجز
+retrieve	ريتريف
+(space)	سبيس
+choices	تشويسز
+content	كونتنت
+message	ميسيدج
+replace	ريبليس
+reverse	ريفرس
+return	ريترن
+scored	سكورد
+sorted	سورتد
+system	سيستم
+CONVS	كونفز
+SYS_R	سيس آر
+items	آيتمز
+model	موديل
+strip	ستريب
+words	وردز
+CONV	كونف
+MISS	ميس
+True	ترو
+else	إلس
+hand	هاند
+hits	هيتس
+role	رول
+user	يوزر
+HIT	هيت
+ask	آسك
+cmp	سي إم بي
+def	ديف
+for	فور
+int	إنت
+len	لين
+llm	إل إل إم
+pid	بي آي دي
++=	بلس إيكوال
+->	أرو
+60	ستين
+==	دابل إيكوال
+P1	بي وان
+P2	بي تو
+\n	باك سلاش إن
+if	إف
+in	إن
+qs	كيو إس
+qw	كيو دبليو
+rs	آر إس
+"	دابل كوت
+&	أمبرساند
+(	بارنثيسيس
+)	بارنثيسيس
++	بلس
+,	كوما
+.	دوت
+/	سلاش
+0	صفر
+1	واحد
+2	اتنين
+3	تلاتة
+4	أربعة
+6	ستة
+8	تمانية
+:	كولون
+=	إيكوال
+>	جريتر ذان
+L	إل
+[	سكوير براكتس
+\	باك سلاش
+]	سكوير براكتس
+a	إيه
+f	إف
+i	آي
+j	جيه
+k	كي
+n	إن
+q	كيو
+r	آر
+t	تي
+{	كيرلي بريسز
+}	كيرلي بريسز
