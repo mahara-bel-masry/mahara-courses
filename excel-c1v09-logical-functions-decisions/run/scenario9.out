@@ -1,0 +1,27 @@
+INV-001 new no Q 50000 0 od 59 call normal cheque 0 OK
+INV-002 regular yes Q 100000 380 od 108 legal review cheque 0.0038 OK
+INV-003 VIP no T 0 1225 od 150 legal review bank transfer no limit OK
+INV-004 new no X 100000 2900 od 76 escalate high unknown 0.029 OK
+INV-005 new no C 20000 0 od 0 none normal cash 0 OK
+INV-006 VIP no T 0 2900 od 0 none review bank transfer no limit OK
+INV-007 new yes Q 20000 2900 od 11 reminder review cheque 0.145 OK
+INV-008 regular no T 50000 0 od 75 escalate normal bank transfer 0 OK
+INV-009 new no Q 0 0 od 115 legal high cheque no limit OK
+INV-010 VIP no T 100000 0 od 0 none review bank transfer 0 OK
+INV-011 regular yes C 100000 600 od 89 escalate review cash 0.006 OK
+INV-012 VIP no T 0 4700 od 81 escalate high bank transfer no limit OK
+INV-013 regular no Q 0 0 od 63 escalate normal cheque no limit OK
+INV-014 regular no T 0 1225 od 104 legal normal bank transfer no limit OK
+INV-015 new no C 100000 0 od 75 escalate normal cash 0 OK
+INV-016 new no X 0 4700 od 5 reminder normal unknown no limit OK
+INV-017 regular no T 0 0 od 124 legal high bank transfer no limit OK
+INV-018 regular no X 20000 380 od 88 escalate normal unknown 0.019 OK
+INV-019 regular no T 0 4700 od 90 escalate high bank transfer no limit OK
+INV-020 new no C 0 1550 od 0 none normal cash no limit OK
+INV-021 regular no T 0 0 od 0 none normal bank transfer no limit OK
+INV-022 VIP no Q 100000 0 od 105 legal high cheque 0 OK
+INV-023 new no T 0 0 od 94 legal normal bank transfer no limit OK
+INV-024 regular yes T 0 0 od 3 reminder review bank transfer no limit OK
+rows 24 mismatch LO vs independent python: 0
+actions: {'call': 1, 'legal': 7, 'escalate': 8, 'none': 5, 'reminder': 3} | priority: {'normal': 11, 'review': 7, 'high': 6} | pay labels: {'cheque': 6, 'bank transfer': 11, 'unknown': 3, 'cash': 4} | rows with limit 0 (IFERROR text): 13
+same-column TRUE count in sheet: 24

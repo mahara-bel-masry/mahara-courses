@@ -1,0 +1,55 @@
+IF true                          =IF(A1>3,"big","small")                                 -> 'big'
+IF no false arg, cond false      =IF(A1>30,"big")                                        -> False
+IF no false arg, cond true       =IF(A1>3,"big")                                         -> 'big'
+IF false arg empty ,)            =IF(A1>30,"big",)                                       -> 0
+IF unused branch error           =IF(TRUE,1,1/0)                                         -> 1
+IF used branch error             =IF(FALSE,1,1/0)                                        -> '#DIV/0!'
+AND evaluates all args           =AND(FALSE,1/0=1)                                       -> '#DIV/0!'
+OR evaluates all args            =OR(TRUE,1/0=1)                                         -> '#DIV/0!'
+AND true                         =AND(A1>1,A1<100)                                       -> True
+AND false                        =AND(A1>1,A1<3)                                         -> False
+OR true                          =OR(A1>100,A1<10)                                       -> True
+NOT                              =NOT(A1>100)                                            -> True
+AND over range w text/blank      =AND(A1:A3>0)                                           -> '#VALUE!'
+AND range with text only         =AND(A2:A2)                                             -> '#VALUE!'
+AND range numbers                =AND(A1,A4)                                             -> True
+AND with 0                       =AND(A1,B1)                                             -> False
+OR with 0 and number             =OR(B1,A1)                                              -> True
+text vs number equal             =A4=A5                                                  -> False
+text number > number             =A5>A1                                                  -> True
+blank = 0                        =A3=0                                                   -> True
+blank = empty text               =A3=""                                                  -> True
+formula empty text = blank?      =ISBLANK(B2)                                            -> False
+ISBLANK true                     =ISBLANK(A3)                                            -> True
+case a=A                         =A2="X"                                                 -> True
+EXACT x X                        =EXACT(A2,"X")                                          -> False
+trailing space abc               =A6="abc"                                               -> False
+TRIM trailing                    =TRIM(A6)="abc"                                         -> True
+case ABC=abc                     =A7="abc"                                               -> True
+0.1+0.2=0.3                      =(0.1+0.2)=0.3                                          -> True
+ROUND 0.1+0.2                    =ROUND(0.1+0.2,2)=0.3                                   -> True
+IFS first true                   =IFS(A1>3,"a",A1>1,"b",TRUE,"c")                        -> 'a'
+IFS order wrong                  =IFS(A1>1,"b",A1>3,"a",TRUE,"c")                        -> 'b'
+IFS none true                    =IFS(A1>30,"a",A1>10,"b")                               -> '#N/A'
+IFS default TRUE                 =IFS(A1>30,"a",TRUE,"default")                          -> 'default'
+IFS non-logical test             =IFS("x","a",TRUE,"b")                                  -> '#VALUE!'
+SWITCH match                     =SWITCH(2,1,"one",2,"two",3,"three")                    -> 'two'
+SWITCH default                   =SWITCH(9,1,"one",2,"two","none")                       -> 'none'
+SWITCH no match no default       =SWITCH(9,1,"one",2,"two")                              -> '#N/A'
+SWITCH text case                 =SWITCH("a","A","upper","a","lower")                    -> 'upper'
+SWITCH on WEEKDAY t16 Fri        =SWITCH(WEEKDAY(DATE(2026,11,27),16),1,"Sat",7,"Fri","other") -> 'Fri'
+IFERROR ok                       =IFERROR(210/35,"err")                                  -> 6
+IFERROR div0                     =IFERROR(55/0,"err")                                    -> 'err'
+IFERROR blank/num                =IFERROR(A3/23,"err")                                   -> 0
+IFERROR hides NAME               =IFERROR(NOSUCHFUNC(1),"err")                           -> 'err'
+IFERROR hides REF                =IFERROR(#REF!,"err")                                   -> 'err'
+IFERROR hides NA                 =IFERROR(NA(),"err")                                    -> 'err'
+IFNA NA                          =IFNA(NA(),"not found")                                 -> 'not found'
+IFNA div0 passes                 =IFNA(1/0,"not found")                                  -> '#DIV/0!'
+IFNA NAME passes                 =IFNA(NOSUCHFUNC(1),"not found")                        -> '#NAME?'
+nested IF 3 levels               =IF(A1>30,"a",IF(A1>3,"b",IF(A1>1,"c","d")))            -> 'b'
+IF returns number or text mix    =IF(A1>3,1,"none")+1                                    -> 2
+IF text true cond                =IF("yes","a","b")                                      -> '#VALUE!'
+IF number cond 0                 =IF(0,"a","b")                                          -> 'b'
+IF number cond 2                 =IF(2,"a","b")                                          -> 'a'
+IF text number cond              =IF("1","a","b")                                        -> 'a'

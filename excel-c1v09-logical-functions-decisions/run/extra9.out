@@ -1,0 +1,7 @@
+mix number branch +1 (A1=5)                =IF(A1>3,1,"none")+1                               -> 2
+mix text branch +1 (A1=5, test false)      =IF(A1>30,1,"none")+1                              -> '#VALUE!'
+SUM over two cells (B1 text none, B2 number 1) =SUM(B1:B2)                                        -> 1
+SUM direct of two IF results               =SUM(IF(A1>30,1,"none"),IF(A1>3,1,"none"))         -> '#VALUE!'
+boundary 90 with >90                       =IF(A2>90,"legal","escalate")                      -> 'escalate'
+boundary 90 with >=90                      =IF(A2>=90,"legal","escalate")                     -> 'legal'
+boundary 91 with >90                       =IF(A3>90,"legal","escalate")                      -> 'legal'

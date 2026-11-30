@@ -1,0 +1,12 @@
+wrong-order nested IF labels: {'reminder': 19, 'none': 5}
+right-order labels: {'call': 1, 'legal': 7, 'escalate': 8, 'none': 5, 'reminder': 3}
+rows where wrong order differs from right: 16 | IFS wrong order differs: 16
+IFERROR masked text divisor: distinct results {'no limit'} | raw error cell sample #DIV/0!
+J1 =IF(H1>H2,"later","not later") -> later
+J2 =IF(H3=H4,"equal","not equal") -> not equal
+J3 =IF(VALUE(H3)=H4,"equal","not equal") -> equal
+J4 =IF(--H3=H4,"equal","not equal") -> equal
+J5 =IF(H3>H4,"text bigger","not bigger") -> text bigger
+J6 =IF(DATEVALUE(H1)>H2,"later","not later") -> later
+J7 =IF(H5>H2,"later","not later") -> later
+J8 =IF(DATEVALUE(H5)>H2,"later","not later") -> not later
