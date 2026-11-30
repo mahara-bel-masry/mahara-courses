@@ -1,0 +1,123 @@
+INV-001 name                                   LO=  'Hana Trading' py=  'Hana Trading' OK
+INV-001 region                                 LO=           'CAI' py=           'CAI' OK
+INV-001 limit                                  LO=           50000 py=           50000 OK
+INV-001 rate vlookup                           LO=            0.02 py=            0.02 OK
+INV-001 rate xlookup                           LO=            0.02 py=            0.02 OK
+INV-002 name                                   LO=    'Nour Steel' py=    'Nour Steel' OK
+INV-002 region                                 LO=           'CAI' py=           'CAI' OK
+INV-002 limit                                  LO=           30000 py=           30000 OK
+INV-002 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-002 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-003 name                                   LO=   'Karim Tools' py=   'Karim Tools' OK
+INV-003 region                                 LO=           'ALX' py=           'ALX' OK
+INV-003 limit                                  LO=           60000 py=           60000 OK
+INV-003 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-003 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-004 name                                   LO=    'Omar Foods' py=    'Omar Foods' OK
+INV-004 region                                 LO=           'GIZ' py=           'GIZ' OK
+INV-004 limit                                  LO=           20000 py=           20000 OK
+INV-004 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-004 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-005 bad key: E='#N/A' F='#N/A' G='missing' K='Adel Paper'
+INV-005 clean name                             LO=    'Adel Paper' py=    'Adel Paper' OK
+INV-005 rate vlookup                           LO=               0 py=             0.0 OK
+INV-005 rate xlookup                           LO=               0 py=             0.0 OK
+INV-006 name                                   LO=    'Dina Dairy' py=    'Dina Dairy' OK
+INV-006 region                                 LO=           'CAI' py=           'CAI' OK
+INV-006 limit                                  LO=           15000 py=           15000 OK
+INV-006 rate vlookup                           LO=               0 py=             0.0 OK
+INV-006 rate xlookup                           LO=               0 py=             0.0 OK
+INV-007 name                                   LO=   'Sara Pharma' py=   'Sara Pharma' OK
+INV-007 region                                 LO=           'ALX' py=           'ALX' OK
+INV-007 limit                                  LO=           80000 py=           80000 OK
+INV-007 rate vlookup                           LO=            0.01 py=            0.01 OK
+INV-007 rate xlookup                           LO=            0.01 py=            0.01 OK
+INV-008 name                                   LO=   'Mona Cables' py=   'Mona Cables' OK
+INV-008 region                                 LO=           'ASW' py=           'ASW' OK
+INV-008 limit                                  LO=           25000 py=           25000 OK
+INV-008 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-008 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-009 name                                   LO=  'Hana Trading' py=  'Hana Trading' OK
+INV-009 region                                 LO=           'CAI' py=           'CAI' OK
+INV-009 limit                                  LO=           50000 py=           50000 OK
+INV-009 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-009 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-010 name                                   LO=    'Nour Steel' py=    'Nour Steel' OK
+INV-010 region                                 LO=           'CAI' py=           'CAI' OK
+INV-010 limit                                  LO=           30000 py=           30000 OK
+INV-010 rate vlookup                           LO=               0 py=             0.0 OK
+INV-010 rate xlookup                           LO=               0 py=             0.0 OK
+INV-011 name                                   LO=   'Karim Tools' py=   'Karim Tools' OK
+INV-011 region                                 LO=           'ALX' py=           'ALX' OK
+INV-011 limit                                  LO=           60000 py=           60000 OK
+INV-011 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-011 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-012 bad key: E='#N/A' F='#N/A' G='missing' K='Omar Foods'
+INV-012 clean name                             LO=    'Omar Foods' py=    'Omar Foods' OK
+INV-012 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-012 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-013 name                                   LO=    'Adel Paper' py=    'Adel Paper' OK
+INV-013 region                                 LO=           'GIZ' py=           'GIZ' OK
+INV-013 limit                                  LO=           45000 py=           45000 OK
+INV-013 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-013 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-014 name                                   LO=    'Dina Dairy' py=    'Dina Dairy' OK
+INV-014 region                                 LO=           'CAI' py=           'CAI' OK
+INV-014 limit                                  LO=           15000 py=           15000 OK
+INV-014 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-014 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-015 name                                   LO=   'Sara Pharma' py=   'Sara Pharma' OK
+INV-015 region                                 LO=           'ALX' py=           'ALX' OK
+INV-015 limit                                  LO=           80000 py=           80000 OK
+INV-015 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-015 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-016 name                                   LO=   'Mona Cables' py=   'Mona Cables' OK
+INV-016 region                                 LO=           'ASW' py=           'ASW' OK
+INV-016 limit                                  LO=           25000 py=           25000 OK
+INV-016 rate vlookup                           LO=            0.01 py=            0.01 OK
+INV-016 rate xlookup                           LO=            0.01 py=            0.01 OK
+INV-017 name                                   LO=  'Hana Trading' py=  'Hana Trading' OK
+INV-017 region                                 LO=           'CAI' py=           'CAI' OK
+INV-017 limit                                  LO=           50000 py=           50000 OK
+INV-017 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-017 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-018 name                                   LO=    'Nour Steel' py=    'Nour Steel' OK
+INV-018 region                                 LO=           'CAI' py=           'CAI' OK
+INV-018 limit                                  LO=           30000 py=           30000 OK
+INV-018 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-018 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-019 bad key: E='#N/A' F='#N/A' G='missing' K='Karim Tools'
+INV-019 clean name                             LO=   'Karim Tools' py=   'Karim Tools' OK
+INV-019 rate vlookup                           LO=            0.03 py=            0.03 OK
+INV-019 rate xlookup                           LO=            0.03 py=            0.03 OK
+INV-020 name                                   LO=    'Omar Foods' py=    'Omar Foods' OK
+INV-020 region                                 LO=           'GIZ' py=           'GIZ' OK
+INV-020 limit                                  LO=           20000 py=           20000 OK
+INV-020 rate vlookup                           LO=               0 py=             0.0 OK
+INV-020 rate xlookup                           LO=               0 py=             0.0 OK
+INV-021 name                                   LO=    'Adel Paper' py=    'Adel Paper' OK
+INV-021 region                                 LO=           'GIZ' py=           'GIZ' OK
+INV-021 limit                                  LO=           45000 py=           45000 OK
+INV-021 rate vlookup                           LO=               0 py=             0.0 OK
+INV-021 rate xlookup                           LO=               0 py=             0.0 OK
+INV-022 name                                   LO=    'Dina Dairy' py=    'Dina Dairy' OK
+INV-022 region                                 LO=           'CAI' py=           'CAI' OK
+INV-022 limit                                  LO=           15000 py=           15000 OK
+INV-022 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-022 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-023 name                                   LO=   'Sara Pharma' py=   'Sara Pharma' OK
+INV-023 region                                 LO=           'ALX' py=           'ALX' OK
+INV-023 limit                                  LO=           80000 py=           80000 OK
+INV-023 rate vlookup                           LO=            0.05 py=            0.05 OK
+INV-023 rate xlookup                           LO=            0.05 py=            0.05 OK
+INV-024 name                                   LO=   'Mona Cables' py=   'Mona Cables' OK
+INV-024 region                                 LO=           'ASW' py=           'ASW' OK
+INV-024 limit                                  LO=           25000 py=           25000 OK
+INV-024 rate vlookup                           LO=            0.01 py=            0.01 OK
+INV-024 rate xlookup                           LO=            0.01 py=            0.01 OK
+total fee                                      LO=            2393 py=          2393.0 OK
+errors in E                                    LO=               3 py=               3 OK
+errors in K                                    LO=               0 py=               0 OK
+missing in G                                   LO=               3 py=               3 OK
+fee clean xlookup                              LO=            2393 py=          2393.0 OK
+rows 24 total open 93690 total fee 2393.0 DIFFS 0
