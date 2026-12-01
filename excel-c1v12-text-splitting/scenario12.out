@@ -1,0 +1,44 @@
+lines 25 rows 25 cols 5 header ['inv_no', 'customer', 'region', 'invoice_date', 'amount']
+rows with a difference (id text, name, region, amount number): 0
+id column types: ['str'] date column types: ['datetime'] amount types: ['int']
+sum amount from import: 148890 python: 148890
+quoted amounts (4 digits or more): 22 naive comma split rows with 6 cells: 22
+General id column: types ['int'] first 1 ids that differ from the 5-digit text: 24
+region totals LibreOffice: [('CAI', 68650), ('GIZ', 34690), ('ALX', 31650), ('ASW', 13900)] python: {'CAI': 68650, 'GIZ': 34690, 'ALX': 31650, 'ASW': 13900}
+grand total 148890 sum of regions 148890 equal: True
+ROW 1 00001 Hana Trading CAI 2026-01-03 5800
+ROW 2 00002 Omar Foods GIZ 2026-01-04 4700
+ROW 3 00003 Sara Pharma ALX 2026-01-05 3200
+ROW 4 00004 Nour Steel CAI 2026-01-06 12500
+ROW 5 00005 Adel Paper GIZ 2026-01-07 1250
+ROW 6 00006 Mona Cables ASW 2026-01-08 9800
+ROW 7 00007 Karim Tools ALX 2026-01-09 7400
+ROW 8 00008 Dina Dairy CAI 2026-01-10 2650
+ROW 9 00009 Hana Trading CAI 2026-02-11 15000
+ROW 10 00010 Omar Foods GIZ 2026-02-12 880
+ROW 11 00011 Sara Pharma ALX 2026-02-13 6100
+ROW 12 00012 Nour Steel CAI 2026-02-14 4700
+ROW 13 00013 Adel Paper GIZ 2026-02-15 23000
+ROW 14 00014 Mona Cables ASW 2026-02-16 1900
+ROW 15 00015 Karim Tools ALX 2026-02-17 3350
+ROW 16 00016 Dina Dairy CAI 2026-02-18 8200
+ROW 17 00017 Hana Trading CAI 2026-03-19 5600
+ROW 18 00018 Omar Foods GIZ 2026-03-20 4100
+ROW 19 00019 Sara Pharma ALX 2026-03-21 4700
+ROW 20 00020 Nour Steel CAI 2026-03-22 10250
+ROW 21 00021 Adel Paper GIZ 2026-03-23 760
+ROW 22 00022 Mona Cables ASW 2026-03-24 2200
+ROW 23 00023 Karim Tools ALX 2026-03-25 6900
+ROW 24 00024 Dina Dairy CAI 2026-03-26 3950
+CUST Hana Trading LibreOffice 26400 python 26400
+CUST Omar Foods LibreOffice 9680 python 9680
+CUST Sara Pharma LibreOffice 14000 python 14000
+CUST Nour Steel LibreOffice 27450 python 27450
+CUST Adel Paper LibreOffice 25010 python 25010
+CUST Mona Cables LibreOffice 13900 python 13900
+CUST Karim Tools LibreOffice 17650 python 17650
+CUST Dina Dairy LibreOffice 14800 python 14800
+MONTH 1 LibreOffice total 47300 rows 8 python 47300
+MONTH 2 LibreOffice total 63130 rows 8 python 63130
+MONTH 3 LibreOffice total 38460 rows 8 python 38460
+FORMULA region: =SUMIF(A1:A24,D1,B1:B24) | customer: =SUMIF(A1:A24,E1,B1:B24) | month: =SUMIF(C1:C24,H1,B1:B24) | total: =SUM(B1:B24)

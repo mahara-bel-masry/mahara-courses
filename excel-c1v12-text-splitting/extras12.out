@@ -1,0 +1,8 @@
+D1 semicolon, UTF-8: [['P1', 'هنا علي', 'القاهرة', '1.250,50'], ['P2', 'عمر سعيد', 'الجيزة', 300]]
+D2 same file, comma as the separator: [['P1;هنا علي;القاهرة;"1.250', '50"'], ['P2;عمر سعيد;الجيزة;300', None]]
+D3 same file, Latin-1 charset id 8: ['┘ç┘å╪º ╪╣┘ä┘è', '╪º┘ä┘é╪º┘ç╪▒╪⌐']
+D4 same file, system charset id 1: ['Ù‡Ù†Ø§ Ø¹Ù„ÙŠ', 'Ø§Ù„Ù‚Ø§Ù‡Ø±Ø©']
+D5 amount '1.250,50' type: str | 300 type: int
+D6 tab separator: [['a', 'b c', 'd'], [1, '2  3', 4]]
+D7 space separator, no merge: [['Hana', None, 'Ali', None, 'Cairo'], ['Omar', 'Said', 'Giza', None, None]]
+D8 space separator, merge delimiters: [['Hana', 'Ali', 'Cairo'], ['Omar', 'Said', 'Giza']]

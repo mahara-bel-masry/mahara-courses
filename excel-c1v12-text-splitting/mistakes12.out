@@ -1,0 +1,14 @@
+1 MID start 5 instead of 6 -> '3Hana Ali   ' | start 6 -> 'Hana Ali    ' LEN 12 after TRIM 8
+2 amount from MID: text? True | SUM(B2,1) = 1 | SUM over the text cell = 0 | VALUE(TRIM)+1 = 5001
+3 FIND a -> 2 | FIND A -> 6 | SEARCH A -> 2
+4 FIND comma in 'Ali, Hana' -> 4 | FIND pipe -> #VALUE!
+5 LEFT/FIND with no space in 'Hana' -> #VALUE!
+6 date 05/03/2026: ISNUMBER False | DATEVALUE -> 46145 | month 5 day 3
+7 '1,250' ISNUMBER False | VALUE -> 1250 | after SUBSTITUTE -> 1250
+8 VALUE('00123') -> 123 | TEXT(,'00000') -> '00123' | LEN -> 3
+9 first name -> 'Hana' | last name -> 'Ali'
+10 one-word name: IFERROR '' -> None | IFERROR original -> 'Mona'
+11 'Omar  Said' two spaces: last name from MID -> ' Said' LEN 5 | with TRIM on the whole cell -> 'Said' LEN of trimmed whole 9
+12 three-word name 'Omar Abdel Said': first -> 'Omar' | rest after first space -> 'Abdel Said' | last word only -> 'Said'
+13 fixed LEFT 5 on 'P-12/Ali' -> 'P-12/' | LEFT up to the slash -> 'P-12'
+14 source cell cleared, formula still points at it -> #VALUE!

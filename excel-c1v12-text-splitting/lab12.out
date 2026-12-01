@@ -1,0 +1,23 @@
+lab lines 20 format: code/last, first/city/amount
+1 'P-001/Ali, Hana/Cairo/100' -> ['P-001', 'Ali', 'Hana', 'Cairo', 100, 'Hana Ali']
+2 'P-002/Said, Omar/Giza/137' -> ['P-002', 'Said', 'Omar', 'Giza', 137, 'Omar Said']
+3 'P-003/Nabil, Sara/Alex/174' -> ['P-003', 'Nabil', 'Sara', 'Alex', 174, 'Sara Nabil']
+4 'P-004/Hassan, Nour/Aswan/211' -> ['P-004', 'Hassan', 'Nour', 'Aswan', 211, 'Nour Hassan']
+5 'P-005/Fathy, Adel/Cairo/248' -> ['P-005', 'Fathy', 'Adel', 'Cairo', 248, 'Adel Fathy']
+6 'P-006/Samir, Mona/Giza/285' -> ['P-006', 'Samir', 'Mona', 'Giza', 285, 'Mona Samir']
+7 'P-007/Adel, Karim/Alex/322 ' -> ['P-007', 'Adel', 'Karim', 'Alex', 322, 'Karim Adel']
+8 'P-008/Magdy, Dina/Aswan/359' -> ['P-008', 'Magdy', 'Dina', 'Aswan', 359, 'Dina Magdy']
+9 'P-009/Ali, Yara/Cairo/396' -> ['P-009', 'Ali', 'Yara', 'Cairo', 396, 'Yara Ali']
+10 'P-010/Said, Tamer/Giza/433' -> ['P-010', 'Said', 'Tamer', 'Giza', 433, 'Tamer Said']
+11 'P-011/Nabil, Hana/Alex/470' -> ['P-011', 'Nabil', 'Hana', 'Alex', 470, 'Hana Nabil']
+12 'P-012/Hassan, Omar/Aswan/507' -> ['P-012', 'Hassan', 'Omar', 'Aswan', 507, 'Omar Hassan']
+13 'P-013/Fathy, Sara/Cairo/544' -> ['P-013', 'Fathy', 'Sara', 'Cairo', 544, 'Sara Fathy']
+14 'P-014/Samir,  Nour/Giza/581' -> ['P-014', 'Samir', 'Nour', 'Giza', 581, 'Nour Samir']
+15 'P-015/Adel, Adel/Alex/618' -> ['P-015', 'Adel', 'Adel', 'Alex', 618, 'Adel Adel']
+16 'P-016/Magdy, Mona/Aswan/655' -> ['P-016', 'Magdy', 'Mona', 'Aswan', 655, 'Mona Magdy']
+17 'P-017/Ali, Karim/Cairo/692' -> ['P-017', 'Ali', 'Karim', 'Cairo', 692, 'Karim Ali']
+18 'P-018/Said, Dina/Giza/729' -> ['P-018', 'Said', 'Dina', 'Giza', 729, 'Dina Said']
+19 'P-019/Nabil, Yara/Alex/766' -> ['P-019', 'Nabil', 'Yara', 'Alex', 766, 'Yara Nabil']
+20 'P-020/Hassan, Tamer/Aswan/803' -> ['P-020', 'Hassan', 'Tamer', 'Aswan', 803, 'Tamer Hassan']
+DIFFS 0 of 20 rows
+control: sum amount 9030 python 9030 | rows in Cairo 5 python 5 | max 803 python 803 | lines with extra spaces 2

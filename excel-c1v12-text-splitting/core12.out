@@ -1,0 +1,24 @@
+== A comma export, Python csv reader: [['00123', 'Hana Ali', 'Cairo', '5000'], ['00456', 'Omar Said', 'Giza', '1,250'], ['00789', 'Sara Nabil', 'Alex', '3000'], ['01010', 'Nour Hassan', 'Aswan', '750']]
+A import General cols: [('int', 123), ('str', 'Hana Ali'), ('str', 'Cairo'), ('int', 5000)]
+A import General: id as number, leading zeros lost: True quoted 1,250 -> 1250
+A import col1 Text: ['00123', '00456', '00789', '01010'] all kept: True
+A rows 4 cols 4
+A naive split cell counts per row: [4, 5, 4, 4] csv reader counts: [4, 4, 4, 4]
+== B fixed width lines: ['00123Hana Ali    Cairo      5000', '00456Omar Said   Giza       1250', '00789Sara Nabil  Alex       3000', '01010Nour Hassan Aswan       750']
+B Python slice: [['00123', 'Hana Ali', 'Cairo', '5000'], ['00456', 'Omar Said', 'Giza', '1250'], ['00789', 'Sara Nabil', 'Alex', '3000'], ['01010', 'Nour Hassan', 'Aswan', '750']] equals source: True
+== B formulas LEFT/MID/TRIM/VALUE:
+['00123', 'Hana Ali', 'Cairo', 5000] python: ['00123', 'Hana Ali', 'Cairo', 5000]
+['00456', 'Omar Said', 'Giza', 1250] python: ['00456', 'Omar Said', 'Giza', 1250]
+['00789', 'Sara Nabil', 'Alex', 3000] python: ['00789', 'Sara Nabil', 'Alex', 3000]
+['01010', 'Nour Hassan', 'Aswan', 750] python: ['01010', 'Nour Hassan', 'Aswan', 750]
+B formulas equal Python: True (id from LEFT is text: str )
+== C mixed delimiters formulas:
+['Ali', 'Hana', 'Cairo', 5000, 'Hana Ali']
+['Said', 'Omar', 'Giza', 1250, 'Omar Said']
+['Nabil', 'Sara', 'Alex', 3000, 'Sara Nabil']
+['Hassan', 'Nour', 'Aswan', 750, 'Nour Hassan']
+C formulas equal expected: True
+== messy: double space + trailing space LEN, then TRIM LEN: 10 8
+nbsp: FIND(space) -> #VALUE! FIND(UNICHAR(160)) -> 5 SUBSTITUTE -> 'Hana Ali' FIND after SUBSTITUTE -> 5 UNICODE of the gap -> 160
+== date text: ISNUMBER(text) False DATEVALUE number True year 2026 DATE() -> 2026-03-05 00:00:00 TEXT -> 2026-03-05
+== C line 1: 'Ali, Hana | Cairo ; 5000' | FIND comma 4 | FIND pipe 11 | FIND semicolon 19 | LEN 24
