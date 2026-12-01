@@ -1,0 +1,1 @@
+templates: Histogram -> HistogramChartType, chart rendered empty (template_histogram_empty.png); BoxWhisker -> BoxWhiskerChartType, chart shows message that the type is unsupported in this LibreOffice version (template_boxwhisker_unsupported.png)
