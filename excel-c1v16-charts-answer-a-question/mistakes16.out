@@ -1,0 +1,7 @@
+MONTH {'2026-01': 6810, '2026-02': 6315, '2026-03': 3975}
+M1 truncated axis: bar ratio Jan/Mar axis0 1.713, axis from 3000 3.908
+M2 pie of months: shares sum 99.9 of 100.0 after rounding to one decimal
+M4 one scale: Jan amount/price ratio 94.0 ; price column height on 0-8000 axis 0.91 pct of axis
+M3 dual axis: Pearson 0.972 from only 3 points; Jan to Mar amount change -41.6 pct, price change -34.7 pct
+M5 categories: regions 3, months 3, products 3
+M1b ratio of ratios 2.28

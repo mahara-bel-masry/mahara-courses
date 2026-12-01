@@ -1,0 +1,19 @@
+python 3.10.12 rows 30
+REGION {'East': 6195, 'North': 6300, 'West': 4605} total 17100
+MONTH {'2026-01': 6810, '2026-02': 6315, '2026-03': 3975}
+AVG_PRICE {'2026-01': 72.45, '2026-02': 62.52, '2026-03': 47.32}
+RATIO axis0 1.713 RATIO axis3000 3.908
+PEARSON sales vs avg_price 0.972 over 3 points
+SHARES {'2026-01': 39.8, '2026-02': 36.9, '2026-03': 23.2}
+PIE slices 3; region shares {'East': 36.2, 'North': 36.8, 'West': 26.9}
+DROP Jan to Mar pct 41.6
+M1 truncated axis: bar ratio Jan/Mar axis0 1.713, axis from 3000 3.908
+M2 pie of months: shares sum 99.9 of 100.0 after rounding to one decimal
+M4 one scale: Jan amount/price ratio 94.0 ; price column height on 0-8000 axis 0.91 pct of axis
+M3 dual axis: Pearson 0.972 from only 3 points; Jan to Mar amount change -41.6 pct, price change -34.7 pct
+M5 categories: regions 3, months 3, products 3
+M1b ratio of ratios 2.28
+S1 changes: Jan->Feb -495 (-7.3 pct), Feb->Mar -2340 (-37.1 pct), Jan->Mar -2835 (-41.6 pct)
+S2 qty by month {'2026-01': 94, '2026-02': 101, '2026-03': 84} total qty 279
+S3 region by month {'East 2026-01': 1905, 'East 2026-02': 3060, 'East 2026-03': 1230, 'North 2026-01': 3585, 'North 2026-02': 2715, 'West 2026-01': 1320, 'West 2026-02': 540, 'West 2026-03': 2745}
+S4 product totals {'Ink': 7200, 'Paper': 8820, 'Pens': 1080} shares {'Ink': 42.1, 'Paper': 51.6, 'Pens': 6.3} rows per region {'West': 9, 'East': 9, 'North': 12} rows per product {'Ink': 8, 'Pens': 9, 'Paper': 13}
