@@ -1,0 +1,163 @@
+{
+ "FILTER": [
+  "Ali",
+  "Nabil",
+  "Samir",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "FILTER|single": [
+  "Ali",
+  0,
+  "=FILTER(B1:B6;A1:A6=\"Cairo\")"
+ ],
+ "FILTER_nm": [
+  "none",
+  "none",
+  "none",
+  "none",
+  "none",
+  0
+ ],
+ "FILTER_nm|single": [
+  "none",
+  0,
+  "=FILTER(B1:B6;A1:A6=\"Zed\";\"none\")"
+ ],
+ "SORT": [
+  "600",
+  "450",
+  "300",
+  "150",
+  "120",
+  0
+ ],
+ "SORT|single": [
+  "600",
+  0,
+  "=SORT(C1:C6;1;-1)"
+ ],
+ "SORTBY": [
+  "Yara",
+  "Nabil",
+  "Ali",
+  "Samir",
+  "Said",
+  0
+ ],
+ "SORTBY|single": [
+  "Yara",
+  0,
+  "=SORTBY(B1:B6;C1:C6;-1)"
+ ],
+ "UNIQUE": [
+  "Cairo",
+  "Giza",
+  "Aswan",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "UNIQUE|single": [
+  "Cairo",
+  0,
+  "=UNIQUE(A1:A6)"
+ ],
+ "UNIQUE_once": [
+  "Aswan",
+  "Aswan",
+  "Aswan",
+  "Aswan",
+  "Aswan",
+  0
+ ],
+ "UNIQUE_once|single": [
+  "Aswan",
+  0,
+  "=UNIQUE(A1:A6;FALSE();TRUE())"
+ ],
+ "SEQUENCE": [
+  "1",
+  "2",
+  "3",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "SEQUENCE|single": [
+  "1",
+  0,
+  "=SEQUENCE(3)"
+ ],
+ "RANDARRAY": [
+  "10",
+  "4",
+  "9",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "RANDARRAY|single": [
+  "4",
+  0,
+  "=RANDARRAY(3;1;1;10;TRUE())"
+ ],
+ "LET": [
+  "11",
+  "11",
+  "11",
+  "11",
+  "11",
+  0
+ ],
+ "LET|single": [
+  "11",
+  0,
+  "=LET(x;5;y;x*2;y+1)"
+ ],
+ "XLOOKUP": [
+  "120",
+  "120",
+  "120",
+  "120",
+  "120",
+  0
+ ],
+ "XLOOKUP|single": [
+  "120",
+  0,
+  "=XLOOKUP(\"Giza\";A1:A6;C1:C6)"
+ ],
+ "TAKE": [
+  "300",
+  "120",
+  "#N/A",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "TAKE|single": [
+  "300",
+  0,
+  "=TAKE(C1:C6;2)"
+ ],
+ "HSTACK": [
+  "Cairo",
+  "Giza",
+  "#N/A",
+  "#N/A",
+  "#N/A",
+  0
+ ],
+ "HSTACK|single": [
+  "Cairo",
+  0,
+  "=HSTACK(A1:A2;C1:C2)"
+ ],
+ "prefixed": [
+  "#NAME?",
+  525,
+  "=_xlfn._xlws.filter(B1:B6;A1:A6=\"Cairo\")"
+ ]
+}

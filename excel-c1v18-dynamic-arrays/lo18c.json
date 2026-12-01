@@ -1,0 +1,76 @@
+{
+ "python_region_totals": {
+  "West": 4605,
+  "East": 6195,
+  "North": 6300
+ },
+ "S1_east_total": {
+  "formula": "=LET(r;\"East\";SUM(FILTER(E2:E31;B2:B31=r)))",
+  "result": 6195.0,
+  "python": 6195.0,
+  "match": true
+ },
+ "S2_west_total": {
+  "formula": "=LET(r;\"West\";SUM(FILTER(E2:E31;B2:B31=r)))",
+  "result": 4605.0,
+  "python": 4605.0,
+  "match": true
+ },
+ "S3_all_total": {
+  "formula": "=SUM(E2:E31)",
+  "result": 17100.0,
+  "python": 17100.0,
+  "match": true
+ },
+ "S4_north_ink_total": {
+  "formula": "=SUM(FILTER(E2:E31;(B2:B31=\"North\")*(C2:C31=\"Ink\")))",
+  "result": 2880.0,
+  "python": 2880.0,
+  "match": true
+ },
+ "S5_count_over_500": {
+  "formula": "=ROWS(FILTER(E2:E31;E2:E31>500))",
+  "result": 17.0,
+  "python": 17.0,
+  "match": true
+ },
+ "S6_east_share": {
+  "formula": "=LET(t;SUM(E2:E31);e;SUM(FILTER(E2:E31;B2:B31=\"East\"));ROUND(e/t*100;2))",
+  "result": 36.23,
+  "python": 36.23,
+  "match": true
+ },
+ "S7_filter_or_count": {
+  "formula": "=ROWS(FILTER(A2:E31;(B2:B31=\"East\")+(C2:C31=\"Ink\")))",
+  "result": 15.0,
+  "python": 15.0,
+  "match": true
+ },
+ "S8_regions_by_total": {
+  "result": [
+   "North",
+   "East",
+   "West"
+  ],
+  "python": [
+   "North",
+   "East",
+   "West"
+  ],
+  "match": true
+ },
+ "S9_totals_next_to_regions": {
+  "result": [
+   6300.0,
+   6195.0,
+   4605.0
+  ],
+  "python": [
+   6300,
+   6195,
+   4605
+  ],
+  "match": true
+ },
+ "DIFFS": []
+}

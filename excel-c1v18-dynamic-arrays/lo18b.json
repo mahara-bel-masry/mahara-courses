@@ -1,0 +1,31 @@
+{
+ "once_list": [
+  "Nabil",
+  "Hassan"
+ ],
+ "distinct_list": [
+  "Ali",
+  "Said",
+  "Nabil",
+  "Hassan"
+ ],
+ "none_once": {
+  "error": 32767,
+  "string": "#N/A"
+ },
+ "sort_by_col": [
+  10.0,
+  20.0,
+  30.0
+ ],
+ "spill_ref_hash": {
+  "error": 508,
+  "string": "Err:508",
+  "formula": "=SUM(E1#))"
+ },
+ "at_operator": {
+  "error": 0,
+  "string": "Said",
+  "formula": "=@A1:A6"
+ }
+}

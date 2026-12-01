@@ -1,0 +1,129 @@
+{
+ "product_counts_python": {
+  "Ink": 8,
+  "Pens": 9,
+  "Paper": 13
+ },
+ "E1_ink_count": {
+  "formula": "=COUNTIFS(C2:C31;\"Ink\")",
+  "result": 8.0,
+  "python": 8.0,
+  "match": true
+ },
+ "E2_paper_ge600_rows": {
+  "formula": "=ROWS(FILTER(A2:E31;(C2:C31=\"Paper\")*(E2:E31>=600)))",
+  "result": 9.0,
+  "python": 9.0,
+  "match": true
+ },
+ "E3_between_300_900_rows": {
+  "formula": "=ROWS(FILTER(A2:E31;(E2:E31>=300)*(E2:E31<=900)))",
+  "result": 11.0,
+  "python": 11.0,
+  "match": true
+ },
+ "E4_qty_over_10_rows": {
+  "formula": "=ROWS(FILTER(A2:E31;D2:D31>10))",
+  "result": 10.0,
+  "python": 10.0,
+  "match": true
+ },
+ "E5_ink_over_500_sum": {
+  "formula": "=LET(f;FILTER(E2:E31;(C2:C31=\"Ink\")*(E2:E31>500));SUM(f))",
+  "result": 6960.0,
+  "python": 6960.0,
+  "match": true
+ },
+ "E6_ink_over_500_rows": {
+  "formula": "=LET(f;FILTER(E2:E31;(C2:C31=\"Ink\")*(E2:E31>500));ROWS(f))",
+  "result": 7.0,
+  "python": 7.0,
+  "match": true
+ },
+ "E7_unique_joined": {
+  "formula": "=COUNTA(UNIQUE(B2:B31&\" \"&C2:C31))",
+  "result": 9.0,
+  "python": 9.0,
+  "match": true
+ },
+ "E7b_same_formula_normal_cell": {
+  "result": 1.0
+ },
+ "E8_countifs_east": {
+  "formula": "=COUNTIFS(B2:B31;\"East\")",
+  "result": 9.0,
+  "python": 9.0,
+  "match": true
+ },
+ "E9_sort_text": {
+  "first": "Ink",
+  "last": "Pens",
+  "python_first": "Ink",
+  "python_last": "Pens",
+  "counts_in_order": [
+   8,
+   13,
+   9
+  ],
+  "sorted_match": true
+ },
+ "E10_unique_product": {
+  "result": [
+   "Ink",
+   "Pens",
+   "Paper"
+  ],
+  "python": [
+   "Ink",
+   "Pens",
+   "Paper"
+  ],
+  "match": true
+ },
+ "E11_shuffle": {
+  "first": [
+   4.0,
+   1.0,
+   10.0,
+   5.0,
+   3.0,
+   8.0,
+   6.0,
+   9.0,
+   7.0,
+   2.0
+  ],
+  "is_permutation_of_1_to_10": true,
+  "after_recalc": [
+   4.0,
+   2.0,
+   7.0,
+   3.0,
+   10.0,
+   6.0,
+   5.0,
+   1.0,
+   9.0,
+   8.0
+  ],
+  "still_permutation": true,
+  "order_changed": true
+ },
+ "E12_sample_amounts": {
+  "count": 30,
+  "min": 51.0,
+  "max": 1475.0,
+  "all_whole": true,
+  "in_range": true
+ },
+ "E13_text_number": {
+  "sum": 16500.0,
+  "count_numbers": 29.0,
+  "filter_rows_over_500": 17.0,
+  "filter_sum_over_500": 14460.0,
+  "python_sum_without_that_row": 16500.0,
+  "python_rows_over_500_all": 17,
+  "python_sum_over_500_without_that_row": 14460.0
+ },
+ "DIFFS": []
+}
