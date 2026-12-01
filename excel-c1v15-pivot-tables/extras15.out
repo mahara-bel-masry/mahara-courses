@@ -1,0 +1,42 @@
+--- 8 nested rows: region then product
+East Ink | pivot 2400 | Python 2400
+East Paper | pivot 3660 | Python 3660
+East Pens | pivot 135 | Python 135
+North Ink | pivot 2880 | Python 2880
+North Paper | pivot 2940 | Python 2940
+North Pens | pivot 480 | Python 480
+West Ink | pivot 1920 | Python 1920
+West Paper | pivot 2220 | Python 2220
+West Pens | pivot 465 | Python 465
+rows in the nested table: 9 detail rows and 1 Total Result row, the region name shows only on the first row of each region
+--- 9 percent of row total
+row share East Ink (percent) | pivot 38.74 | Python 38.74
+row share East Paper (percent) | pivot 59.08 | Python 59.08
+row share East Pens (percent) | pivot 2.18 | Python 2.18
+row share North Ink (percent) | pivot 45.71 | Python 45.71
+row share North Paper (percent) | pivot 46.67 | Python 46.67
+row share North Pens (percent) | pivot 7.62 | Python 7.62
+row share West Ink (percent) | pivot 41.69 | Python 41.69
+row share West Paper (percent) | pivot 48.21 | Python 48.21
+row share West Pens (percent) | pivot 10.1 | Python 10.1
+all regions share Ink (percent) | pivot 42.11 | Python 42.11
+all regions share Paper (percent) | pivot 51.58 | Python 51.58
+all regions share Pens (percent) | pivot 6.32 | Python 6.32
+--- 10 percent of column total
+column share East Ink (percent) | pivot 33.33 | Python 33.33
+column share East Paper (percent) | pivot 41.5 | Python 41.5
+column share East Pens (percent) | pivot 12.5 | Python 12.5
+column share North Ink (percent) | pivot 40 | Python 40
+column share North Paper (percent) | pivot 33.33 | Python 33.33
+column share North Pens (percent) | pivot 44.44 | Python 44.44
+column share West Ink (percent) | pivot 26.67 | Python 26.67
+column share West Paper (percent) | pivot 25.17 | Python 25.17
+column share West Pens (percent) | pivot 43.06 | Python 43.06
+--- 11 running total and difference from the previous month
+running total Jan | pivot 6810 | Python 6810
+running total Feb | pivot 13125 | Python 13125
+running total Mar | pivot 17100 | Python 17100
+Jan difference cell is empty: ''
+difference Feb minus Jan | pivot -495 | Python -495
+difference Mar minus Feb | pivot -2340 | Python -2340
+DIFFS: 0

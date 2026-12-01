@@ -1,0 +1,10 @@
+1 no refresh: changed cell (region, old, new) ['West', 240.0, 1240.0] | West before refresh 4605 | West after refresh 5605 | grand total before 17100 after 18100
+2 number stored as text (East row, value 105.0 ) | East sum 6090 vs Python 6195 | East count 9 | East count of numbers 8 | grand sum 16995 vs Python 17100 | count grand 30 count numbers grand 29
+3 blank region cell (row date 2026-01-08 amount 720.0 ) | rows shown ['(empty)', 'East', 'North', 'Total Result', 'West', 'region'] | (empty) sum 720 | North sum now 5580 vs 6300 before
+4 one date stored as text ( 2026-01-31 ) | Jan sum 6510 vs Python 6810 | grand total 16800 vs Python 17100 | lost amount 300.0 | Python amount of that date 300
+5 ratio amount/qty East | ratio of sums 68.8333 | mean of row ratios 63.3333
+5 ratio amount/qty North | ratio of sums 60.0 | mean of row ratios 56.25
+5 ratio amount/qty West | ratio of sums 54.8214 | mean of row ratios 70.0
+5 overall | ratio of sums 61.2903 | mean of row ratios 62.5
+6 average of region averages 575.0 | pivot grand average 570
+7 East rows 9 North rows 12 West rows 9

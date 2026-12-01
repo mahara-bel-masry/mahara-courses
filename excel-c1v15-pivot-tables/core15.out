@@ -1,0 +1,63 @@
+rows 30 | total amount 17100 | total qty 279
+--- 1 sum by region
+region East | pivot 6195 | Python 6195
+region North | pivot 6300 | Python 6300
+region West | pivot 4605 | Python 4605
+grand total | pivot 17100 | Python 17100
+--- 2 region by product
+East Ink | pivot 2400 | Python 2400
+East Paper | pivot 3660 | Python 3660
+East Pens | pivot 135 | Python 135
+North Ink | pivot 2880 | Python 2880
+North Paper | pivot 2940 | Python 2940
+North Pens | pivot 480 | Python 480
+West Ink | pivot 1920 | Python 1920
+West Paper | pivot 2220 | Python 2220
+West Pens | pivot 465 | Python 465
+--- 3 summary functions by region
+count East | pivot 9 | Python 9
+count North | pivot 12 | Python 12
+count West | pivot 9 | Python 9
+count grand total | pivot 30 | Python 30
+avg East | pivot 688.333 | Python 688.333
+avg North | pivot 525 | Python 525
+avg West | pivot 511.667 | Python 511.667
+avg grand total | pivot 570 | Python 570
+max East | pivot 1200 | Python 1200
+max North | pivot 1320 | Python 1320
+max West | pivot 840 | Python 840
+max grand total | pivot 1320 | Python 1320
+min East | pivot 30 | Python 30
+min North | pivot 60 | Python 60
+min West | pivot 225 | Python 225
+min grand total | pivot 30 | Python 30
+average of the three region averages 575.0 | pivot grand average 570.0
+--- 4 filter East only (two regions hidden)
+rows shown [('region', 'product', 'Sum - amount'), ('East', 'Ink', '2400'), ('', 'Paper', '3660'), ('', 'Pens', '135'), ('Total Result', '', '6195')]
+East total with the filter | pivot 6195 | Python 6195
+--- 5 percent of grand total
+share East (percent) | pivot 36.23 | Python 36.23
+share North (percent) | pivot 36.84 | Python 36.84
+share West (percent) | pivot 26.93 | Python 26.93
+shares add up to 100.00%
+--- 6 group dates by month
+month Jan | pivot 6810 | Python 6810
+month Feb | pivot 6315 | Python 6315
+month Mar | pivot 3975 | Python 3975
+grand total | pivot 17100 | Python 17100
+rows per month {'Jan': 12, 'Feb': 10, 'Mar': 8}
+--- 7 lab: product by month
+Ink Jan | pivot 4320 | Python 4320
+Ink Feb | pivot 2040 | Python 2040
+Ink Mar | pivot 840 | Python 840
+Paper Jan | pivot 2160 | Python 2160
+Paper Feb | pivot 4020 | Python 4020
+Paper Mar | pivot 2640 | Python 2640
+Pens Jan | pivot 330 | Python 330
+Pens Feb | pivot 255 | Python 255
+Pens Mar | pivot 495 | Python 495
+qty Ink | pivot 60 | Python 60
+qty Paper | pivot 147 | Python 147
+qty Pens | pivot 72 | Python 72
+share of Paper in total amount 0.5158 | average price per unit overall (amount / qty) 61.2903
+DIFFS: 0

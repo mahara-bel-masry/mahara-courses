@@ -1,0 +1,4 @@
+python 3.10.12 (checks and data)
+openpyxl 3.1.5
+LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b
+UNO driver: the python 3.13 bundled with LibreOffice (step2_uno.py), runs in about 1.5 s
