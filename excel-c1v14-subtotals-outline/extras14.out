@@ -1,0 +1,10 @@
+first 6 rows after sorting by region then month: [('East', 'Feb', 3350), ('East', 'Feb', 3100), ('East', 'Feb', 4100), ('East', 'Mar', 8800), ('East', 'Mar', 6700), ('North', 'Jan', 600)]
+first 6 rows as received: [('East', 'Mar', 8800), ('West', 'Jan', 3950), ('West', 'Feb', 4200), ('West', 'Jan', 8900), ('North', 'Feb', 6450), ('West', 'Feb', 5500)]
+region East | SUMIF 26050 | Python 26050 | share 0.223
+region North | SUMIF 37500 | Python 37500 | share 0.3211
+region West | SUMIF 53250 | Python 53250 | share 0.4559
+month Jan | SUMIF 18050 | Python 18050 | share 0.1545
+month Feb | SUMIF 50550 | Python 50550 | share 0.4328
+month Mar | SUMIF 48200 | Python 48200 | share 0.4127
+grand 116800 | Python 116800 | West in March 22450 | East in January rows 0 | DIFFS 0
+largest single row ('West', 'Mar', 8950) | smallest ('North', 'Jan', 600) | rows per region {'East': 5, 'North': 7, 'West': 12}

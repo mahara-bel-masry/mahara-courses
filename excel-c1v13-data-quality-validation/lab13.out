@@ -1,0 +1,7 @@
+0 as received | rows 24 | total violations 17 | key repeated 4; whole row repeated 2; amount not a number above zero 3; date not a date in Q1 2; status outside list 2; name with outer spaces 1; name differs only by case 3
+1 trim and title-case names | rows 24 | total violations 13 | key repeated 4; whole row repeated 2; amount not a number above zero 3; date not a date in Q1 2; status outside list 2; name with outer spaces 0; name differs only by case 0
+2 text amounts and text date converted | rows 24 | total violations 10 | key repeated 4; whole row repeated 2; amount not a number above zero 1; date not a date in Q1 1; status outside list 2; name with outer spaces 0; name differs only by case 0
+3 status trimmed and capitalised | rows 24 | total violations 9 | key repeated 4; whole row repeated 2; amount not a number above zero 1; date not a date in Q1 1; status outside list 1; name with outer spaces 0; name differs only by case 0
+4 whole-row duplicate removed | rows 23 | total violations 5 | key repeated 2; whole row repeated 0; amount not a number above zero 1; date not a date in Q1 1; status outside list 1; name with outer spaces 0; name differs only by case 0
+left for a human to decide: [('INV-003', -3200, '2026-01-05'), ('INV-004', 12500, '2026-01-06'), ('INV-004', 6100, '2026-02-13'), ('INV-021', 760, '2026-04-02')]
+total amount after cleaning: 135090.0

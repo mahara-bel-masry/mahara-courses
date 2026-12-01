@@ -1,0 +1,13 @@
+rows 24 columns 6
+LOG key repeated | violations 4 | ['INV-004@5', 'INV-006@7', 'INV-006@8', 'INV-004@12']
+LOG whole row repeated | violations 2 | ['INV-006@7', 'INV-006@8']
+LOG amount | violations 3 | ['INV-003@4', 'INV-014@15', 'INV-019@20']
+LOG date in Q1 | violations 2 | ['INV-015@16', 'INV-021@22']
+LOG status | violations 2 | ['INV-017@18', 'INV-023@24']
+LOG region | violations 0 | []
+LOG spaces in name | violations 1 | ['INV-009@10']
+LOG name case only | violations 3 | ['INV-001@2', 'INV-009@10', 'INV-017@18']
+DIFFS between the log formulas and Python: 0
+sum of numeric amounts before cleaning: 138290 | text amounts: ['INV-014', 'INV-019']
+whole-row remove (first copy kept): rows 24 -> 23 | removed INV-006 | sum after: 128490 | removed amount: 9800
+ids still repeated after the whole-row removal: ['INV-004']

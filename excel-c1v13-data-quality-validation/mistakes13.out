@@ -1,0 +1,8 @@
+1 SUM over 5800, '1900', '4,700', 100 -> 5900 | COUNT numbers -> 2 | COUNTA cells -> 4 | ISNUMBER('4,700') -> False | sum after VALUE on each -> 12500
+2 date text '2026-02-17': ISNUMBER False | >= DATE(2026,1,1) True | <= DATE(2026,3,31) False | DATEVALUE <= DATE(2026,3,31) True
+3 status 'PAID' in the list by MATCH: True | 'paid ' by MATCH: False | exact for 'PAID': False | exact for 'paid ': False | exact for 'Paid': True
+4 empty cell: ISNUMBER False | ISBLANK True | rule that skips blank -> 0 | COUNTIF empty text over 3 cells -> 3
+5 0.1+0.2=0.3 -> True | ROUND both sides -> True | 0.1+0.2-0.3 -> 0
+6 key '004', 4, '4': COUNTIF(,4) -> 1 | COUNTIF(,'4') -> 2 | COUNTIF(,'004') -> 2 | =4 compare -> 1 | EXACT '004' -> 1
+7 A-1, a-1, A-1*: COUNTIF 'A-1' -> 2 | COUNTIF 'A-1*' (wildcard) -> 3 | EXACT 'A-1' -> 1
+8 unique count of Hana, Hana, Omar -> 2 | with an empty fourth cell in the range -> #DIV/0!

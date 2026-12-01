@@ -1,0 +1,11 @@
+rows 15 | sum by Python 105730
+1 groups at each change: as received 15 | after sort by Region 3 | distinct regions 3
+2 subtotal East rows 2 to 7 | SUBTOTAL 9: 30650 | Python: 30650 | SUM of the same cells: 30650
+2 subtotal North rows 9 to 13 | SUBTOTAL 9: 42380 | Python: 42380 | SUM of the same cells: 42380
+2 subtotal West rows 15 to 18 | SUBTOTAL 9: 32700 | Python: 32700 | SUM of the same cells: 32700
+2 grand total SUBTOTAL 9: 105730 | Python 105730 | SUM over the whole column: 211460 | SUM minus SUBTOTAL (the double count): 105730 | sum of the subtotal rows: 105730
+DIFFS 0 means formulas equal Python; DIFFS: 0
+2 grand average from SUBTOTAL 1 over detail: 7048.66666666667 | AVERAGE of the whole column: 11747.7778 | Python mean of details: 7048.6667 | mean of the 3 subtotal averages: 7253.1111
+2 SUBTOTAL 2 count over the column: 15 | COUNT: 18
+3 row 2 (value 20) hidden by hand: SUBTOTAL 9 150 | 109 130 | SUM 150 | SUBTOTAL 2 5 | 102 4
+4 outline level per row after a LibreOffice round trip: 111111011111011110 | rows at level 1: 15 | rows at level 0: 3 | summaryBelow: True

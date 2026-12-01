@@ -1,0 +1,6 @@
+1 text amount and an empty cell inside the range: SUBTOTAL 9 10600 | SUM 10600 | SUBTOTAL 2 (count of numbers) 3 | SUBTOTAL 3 (count of non-empty) 4 | SUBTOTAL 1 average 3533.33333333333 | Python sum of the numbers 10600
+2 region labels ['East', 'East', 'East ', 'East', 'West', 'West', 'north', 'North'] | groups at each change: 6 | after strip and title-case: 3
+3 a blank row inside the sorted list: groups at each change 4 | without the blank row 2
+4 sort again after the subtotal rows are in: order is ['East', 'East', 'East Total', 'Grand Total', 'West', 'West', 'West Total']
+5 range 100,200,300 and a SUBTOTAL cell under it: SUBTOTAL over the range with that cell 600 | SUM of the same range 1200 | adding the subtotal cell by hand 1200
+6 row 1 (value 10) hidden by hand: SUBTOTAL 1 25 | 101 30 | MAX 4 40 | MIN 5 10 | 104 40 | 9 divided by 2 25

@@ -1,0 +1,7 @@
+rows 20 | distinct regions 4 | total by Python 53575
+lab Alex | sum, count, average, max by formula: (13525, 5, 2705, 5750) | Python: (13525, 5, 2705.0, 5750) | share of total 0.2524
+lab Aswan | sum, count, average, max by formula: (3425, 3, 1141.67, 1275) | Python: (3425, 3, 1141.67, 1275) | share of total 0.0639
+lab Cairo | sum, count, average, max by formula: (25550, 8, 3193.75, 5950) | Python: (25550, 8, 3193.75, 5950) | share of total 0.4769
+lab Giza | sum, count, average, max by formula: (11075, 4, 2768.75, 6750) | Python: (11075, 4, 2768.75, 6750) | share of total 0.2067
+lab grand | formulas: (53575, 20, 2678.75, 6750) | Python: (53575, 20, 2678.75, 6750) | shares add to 1 | DIFFS: 0
+grand average equals average of the region averages? 2678.75 vs 2452.2917

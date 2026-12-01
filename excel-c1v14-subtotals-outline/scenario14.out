@@ -1,0 +1,16 @@
+rows 24 | total by Python 116800
+month subtotal East Feb rows 3 | formula 10550 | Python 10550
+month subtotal East Mar rows 2 | formula 15500 | Python 15500
+month subtotal North Jan rows 1 | formula 600 | Python 600
+month subtotal North Feb rows 4 | formula 26650 | Python 26650
+month subtotal North Mar rows 2 | formula 10250 | Python 10250
+month subtotal West Jan rows 4 | formula 17450 | Python 17450
+month subtotal West Feb rows 4 | formula 13350 | Python 13350
+month subtotal West Mar rows 4 | formula 22450 | Python 22450
+region subtotal East rows 5 | SUBTOTAL 9 over the whole block: 26050 | Python 26050 | SUM over the same block: 52100 | sum of its month subtotal cells: 26050
+region subtotal North rows 7 | SUBTOTAL 9 over the whole block: 37500 | Python 37500 | SUM over the same block: 75000 | sum of its month subtotal cells: 37500
+region subtotal West rows 12 | SUBTOTAL 9 over the whole block: 53250 | Python 53250 | SUM over the same block: 106500 | sum of its month subtotal cells: 53250
+grand total SUBTOTAL 9: 116800 | Python 116800 | DIFFS: 0
+subtotal rows added: 12 | sheet rows now 37 | outline levels used: detail 2, month subtotal 1, region and grand total 0
+detail rows hidden by hand: SUBTOTAL 9 116800 | SUBTOTAL 109 0 | Python total of the month subtotals: 116800
+hidden rows: 24
