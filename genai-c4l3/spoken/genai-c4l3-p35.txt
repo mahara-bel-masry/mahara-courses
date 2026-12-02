@@ -5,7 +5,7 @@
 ```text
 one hundred sixty three tokens pipe cold median eight hundred eighteen ms open paren n equals four close paren pipe warm median seventy five ms open paren n equals five close paren
 five hundred eighty nine tokens pipe cold median four thousand two hundred ninety two ms open paren n equals four close paren pipe warm median ninety six ms open paren n equals five close paren
-change at colon middle pipe median two thousand one hundred five ms pipe min nineteen ninety seven pipe max two thousand one hundred twenty five pipe n equals five
+change at colon middle pipe median two thousand one hundred five milliseconds pipe min one thousand nine hundred ninety seven pipe max two thousand one hundred twenty five pipe n equals five
 change at colon start pipe median four thousand three hundred twelve ms pipe min four thousand one hundred forty seven pipe max four thousand five hundred sixty six pipe n equals five
 ```
 

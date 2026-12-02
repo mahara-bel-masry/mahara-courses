@@ -1,6 +1,5 @@
-human-ear-list.txt | genai-c4l3 | spots that need a human ear before publish (no machine check can clear them)
+human-ear-list.txt | genai-c4l3 | fourth version (r4) | spots that need a human ear before publish
 time = place in the master video (minutes:seconds)
-1. 39_02 | master 57:27.64 | English phrase «two bursts» near the end; STT hears «two» but not «bursts» and not the final Arabic word.
-2. 28_01 | master 36:53.68 | English formula line; STT hears it only at 0.65x speed (passes there).
-3. Long log numbers read as plain numbers, not as years (one thousand nine hundred ninety two, one thousand nine hundred seventy eight, two thousand two). Check by ear; change nothing unless a listener hears confusion.
-(07_08 was on this list in the first version; the re-voiced take is cleared by STT at three speeds.)
+1. 39_02 | master 57:26.00 | English phrase «two bursts» near the end. Re-voiced by Mohsen; STT (whisper small, en) hears the whole sentence including «two bursts in the log». The voice says it with an Egyptian pronunciation (Sadaltager cannot do clean English inside an Arabic sentence). Clear enough for a learner to follow; the strict reviewer decides whether to ask for an Arabic wording instead.
+Cleared by Mohsen's own listening (his report via Main, Dec 2): 28_01 (master 36:53.68, no change), 34_04 and 35_03 (re-recorded because the numbers sounded like years; now spoken as milliseconds and full numbers).
+(07_08: cleared by STT at three speeds in the earlier version, unchanged.)

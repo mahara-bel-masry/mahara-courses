@@ -6,7 +6,7 @@
 part two colon where the change sits, prompt of about five hundred ninety tokens
 change at colon only the question pipe median one hundred nineteen ms pipe min ninety six pipe max one hundred forty nine pipe n equals five
 change at colon before the question pipe median one hundred twenty six ms pipe min one hundred thirteen pipe max one hundred forty six pipe n equals five
-change at colon middle pipe median nineteen ninety two ms pipe min nineteen seventy eight pipe max two thousand two pipe n equals five
+change at colon middle pipe median one thousand nine hundred ninety two milliseconds pipe min one thousand nine hundred seventy eight pipe max two thousand and two pipe n equals five
 change at colon start pipe median four thousand two hundred twelve ms pipe min four thousand one hundred pipe max four thousand three hundred fifty five pipe n equals five
 ```
 
