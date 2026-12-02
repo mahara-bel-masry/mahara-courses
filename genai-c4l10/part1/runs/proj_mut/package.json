@@ -1,0 +1,11 @@
+{
+  "name": "proj-mut",
+  "version": "1.0.0",
+  "private": true,
+  "description": "small pricing library measured by a hand-rolled mutation runner",
+  "main": "src/pricing.js",
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}
