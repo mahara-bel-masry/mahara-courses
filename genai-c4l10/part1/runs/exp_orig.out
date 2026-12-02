@@ -1,0 +1,10 @@
+buggy runner over three mutants:
+mutant m1 free shipping boundary survived
+mutant m3 sum flips to subtraction survived
+mutant m9 division flips to multiplication survived
+failing the runner tested the original file so every mutant survived
+same mutants after fixing the order:
+mutant m1 free shipping boundary killed
+mutant m3 sum flips to subtraction killed
+mutant m9 division flips to multiplication killed
+exit 0
