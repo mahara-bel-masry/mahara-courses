@@ -1,0 +1,12 @@
+# الكورس 1 - الدرس 19: Power Query (Data Analysis & BI، Excel)
+
+- الجزء 1: https://youtu.be/aoDMeAqMSqQ
+- الجزء 2: https://youtu.be/2npf6VY-mwQ
+
+## الملفات
+- `l19-code-and-data.zip`: كود Python (pandas) اللي طلّع الأرقام (`gen_and_check.py`، بيشتغل من فولدره بمسارات نسبية ويكتب `pandas19.json` و`pandas19_extra.json` و`run_log_kv.txt` جنبه)، وملفات CSV المتخيلة اللي اتشغل عليها (`raw/`).
+- `run_log_kv.txt` و `pandas19.json`: سجل التشغيل والأرقام اللي ظهرت في الدرس.
+- `l19-script.zip`: نص الجزءين.
+
+## الصدق
+الأرقام في الدرس من تشغيل حقيقي بـ Python وpandas، مش من باور كويري. السيناريوهات والبيانات متخيلة. كلام الدرس عن شاشات باور كويري وأوامره مصدره صفحات مايكروسوفت، وما اتجربش.
