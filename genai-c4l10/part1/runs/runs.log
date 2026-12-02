@@ -1,0 +1,15 @@
+regen 2026-12-02T18:53:14Z
+node v26.13.1
+vitest 5.1.2
+platform linux x64
+tz Africa/Cairo
+mt_list same
+mt_run same
+mt_score same
+mt_show same
+dm_gap same
+dm_equiv same
+ex_kill same
+exp_orig same
+exp_broken same
+exp_score same
