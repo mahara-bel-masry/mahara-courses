@@ -1,0 +1,4 @@
+pricing only: mutants 9 killed 9 score 100
+failing the score looked healthy while a whole file had no mutants at all
+whole project: mutants 11 killed 10 survived 1 score 91
+exit 0
