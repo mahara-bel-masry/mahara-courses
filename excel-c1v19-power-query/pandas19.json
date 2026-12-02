@@ -1,0 +1,137 @@
+{
+ "files": [
+  "sales_2026-01.csv",
+  "sales_2026-02.csv",
+  "sales_2026-03.csv"
+ ],
+ "rows_per_file": [
+  8,
+  10,
+  7
+ ],
+ "columns_per_file": [
+  [
+   "OrderID",
+   "CustomerID",
+   "Product",
+   "Qty",
+   "Price"
+  ],
+  [
+   "OrderID",
+   "CustomerID",
+   "Product",
+   "Qty",
+   "Price"
+  ],
+  [
+   "Price",
+   "Qty",
+   "Product",
+   "CustomerID",
+   "OrderID"
+  ]
+ ],
+ "append_rows": 25,
+ "append_columns": [
+  "OrderID",
+  "CustomerID",
+  "Product",
+  "Qty",
+  "Price"
+ ],
+ "total_amount": 10500,
+ "total_qty": 163,
+ "amount_per_file": [
+  3420,
+  5130,
+  1950
+ ],
+ "wrong_positional_append_example_first_row_of_file3": {
+  "Price": 60,
+  "Qty": 3,
+  "Product": "Paper",
+  "CustomerID": "C2",
+  "OrderID": 1201
+ },
+ "wrong_positional_example_after_mapping": {
+  "OrderID": 60,
+  "CustomerID": 3,
+  "Product": "Paper",
+  "Qty": "C2",
+  "Price": 1201
+ },
+ "renamed_col_append": {
+  "columns": [
+   "OrderID",
+   "CustomerID",
+   "Product",
+   "Qty",
+   "Price",
+   "Quantity"
+  ],
+  "rows": 18,
+  "Qty_null": 10,
+  "Quantity_null": 8
+ },
+ "inner_rows": 23,
+ "left_rows": 25,
+ "left_rows_without_name": 2,
+ "left_anti_rows": 2,
+ "left_anti_ids": [
+  "C9"
+ ],
+ "right_anti_customers": [
+  "Samir"
+ ],
+ "full_outer_rows": 26,
+ "right_outer_rows": 24,
+ "cross_rows": 150,
+ "dup_key_left_rows": 28,
+ "dup_key_extra_rows": 3,
+ "dup_key_total_amount": 11880,
+ "dup_key_overcount": 1380,
+ "amount_by_city": {
+  "Aswan": 3390,
+  "Cairo": 4155,
+  "Giza": 2580
+ },
+ "amount_unknown_customer": 375,
+ "space_key_unmatched_rows": 5,
+ "space_key_unmatched_C2_rows": 3,
+ "after_refresh_files": 4,
+ "after_refresh_rows": 30,
+ "after_refresh_amount": 12135,
+ "april_rows": 5,
+ "april_amount": 1635,
+ "all_csv_in_folder_including_customers": 5,
+ "extra_file_rows_if_included": 36,
+ "extra_file_columns_if_included": [
+  "CustomerID",
+  "Name",
+  "City",
+  "OrderID",
+  "Product",
+  "Qty",
+  "Price"
+ ],
+ "recipe_qty_ge_5_by_product": [
+  {
+   "Product": "Ink",
+   "rows": 4,
+   "qty": 33
+  },
+  {
+   "Product": "Paper",
+   "rows": 10,
+   "qty": 91
+  },
+  {
+   "Product": "Pens",
+   "rows": 5,
+   "qty": 41
+  }
+ ],
+ "recipe_rows_qty_ge_5": 19,
+ "pandas_version": "2.3.3"
+}
