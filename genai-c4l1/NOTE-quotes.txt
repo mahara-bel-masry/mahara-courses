@@ -1,0 +1,13 @@
+ملاحظة عن الاقتباسات في الدرس 21 (C4L1 v2):
+
+1. أسطر الاقتباس من الصفحات (assets/page-quotes-c4l1.txt): 11 سطر، كل واحد اتأكد آليًا إنه نص حرفي موجود جوه واحد من ملفات الفetch الأربعة في src/ (genai-c4l1-fetch1-owasp.txt, genai-c4l1-fetch2-claude.txt, genai-c4l1-fetch3-ragas.txt, genai-c4l1-fetch4-rag.txt). الفetches اتعملت 1 ديسمبر 2026.
+
+2. أسطر اللوج المعروضة (assets/display-smoke-abstain-c4l1-run1-excerpt*.log): كلها نصوص حرفية من assets/smoke-abstain-c4l1-run1.log، والتشغيلتان run1 وrun2 متطابقتان (cmp).
+
+3. مقاطع الكود المعروضة (assets/display-abstain_c4l1-excerpt*.py): كلها نصوص حرفية من assets/abstain_c4l1.py.
+
+4. الاستثناء الوحيد: الردود في assets/exercise-responses-c4l1.txt (خمس ردود) متخيلة ومكتوبة من عندنا لقسمين 38 و44، ومعلنة كده في نص الدرس نفسه.
+
+5. genai-c4l1v2-card-timing.log فيه كل قص مشهد في الفيديو (337 قصة): 334 بطاقة + قصة الانترو + قصتين ضوضاء كي-فريم متأكد منهم بصريًا. كل البطاقات بتوافق بداية الجملة بفارق ≤ 0.5 ثانية.
+
+6. genai-c4l1v2-chapters-final.txt هو ملف الشباتر، وقائمة «المحتوى» في genai-c4l1v2-description.txt نسخة حرفية منه.

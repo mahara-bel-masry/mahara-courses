@@ -1,0 +1,1 @@
+On which day is the Kelpie Bakery closed?

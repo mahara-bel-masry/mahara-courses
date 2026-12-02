@@ -1,0 +1,13 @@
+Misinformation occurs when LLMs produce false or misleading information that appears credible.
+One of the major causes of misinformation is hallucination
+Overreliance occurs when users place excessive trust in LLM-generated content, failing to verify its
+    accuracy.
+This helps mitigate the risk of hallucinations and misinformation.
+Allow Claude to say
+Use direct quotes for factual grounding
+Verify with citations
+Always validate critical information, especially for high-stakes decisions.
+a framework for reference-free evaluation of Retrieval Augmented Generation (RAG) pipelines
+the ability of the LLM to exploit such passages in a faithful way
+providing provenance for their decisions and updating their world knowledge remain open research
+    problems

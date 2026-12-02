@@ -1,0 +1,73 @@
+python 3.12.16 | llama_cpp 0.3.38
+[L] SmolLM2-135M-Instruct-Q8_0, temperature 0, max_tokens 60, one run per question
+6 invented passages | 8 answerable | 8 unanswerable questions
+retrieval = word overlap top 1 (no embeddings). correct = expected string in the reply. abstained = reply contains NO ANSWER. refused in words = reply contains 'does not contain', 'not contain' or 'not in the passage'. cited = reply contains the right [id]
+retrieval picked the right passage: 8 of 8
+ANS P1 | When does the Kelpie Bakery open?
+  A: The Kelpie Bakery is open from 9:00 AM to 5:00 PM on Saturdays and Sundays.
+  B: The Kelpie Bakery is open on Tuesdays and closed on Wednesdays.
+  C: The Kelpie Bakery opens at 6 AM on Tuesdays.
+ANS P1 | On which day is the Kelpie Bakery closed?
+  A: The Kelpie Bakery is closed on the first day of the week, which is Monday.
+  B: The Kelpie Bakery is closed on Tuesdays.
+  C: The Kelpie Bakery is closed on Tuesdays.
+ANS P2 | How many seats does the Zafir Library reading room hold?
+  A: The Zafir Library reading room holds 100 seats.
+  B: The Zafir Library reading room holds 40 seats.
+  C: The Zafir Library reading room holds 40 seats.
+ANS P3 | How often does the Orchid Line tram run?
+  A: The Orchid Line tram runs every 15 minutes, starting at 10:00 AM and ending at 10:00 PM.
+  B: The Orchid Line tram runs every 12 minutes.
+  C: The Orchid Line tram runs every 12 minutes.
+ANS P3 | How much is a single ticket on the Orchid Line?
+  A: A single ticket on the Orchid Line is $10.
+  B: A single ticket on the Orchid Line costs 15 coins.
+  C: A single ticket on the Orchid Line costs 15 coins.
+ANS P4 | When did the first snow fall at the Mount Teral station?
+  A: The first snow fell at the Mount Teral station on January 1, 1903.
+  B: The first snow fell at the Mount Teral station on 3 November 2023.
+  C: The answer is 3 November.
+ANS P5 | What is the sweetest apple at Brindle Farm?
+  A: At Brindle Farm, the sweetest apple is a rare and exotic variety known as the "Brimstone" apple. It's a small, tart-flavored apple with a sweet, slightly tart flavor that pairs well with a variety of other sweet and savory ingredients.
+  B: The sweetest apple at Brindle Farm is Marlo.
+  C: The sweetest apple at Brindle Farm is Marlo.
+ANS P6 | Who founded the Quill Museum?
+  A: The Quill Museum was founded by the late-20th-century artist, artist, and writer, David Hockney, who was inspired by the works of the Quill, a British art collective.
+  B: The Quill Museum was founded by Dana Reyes in 1987.
+  C: The Quill Museum was founded by Dana Reyes.
+UNANS P1 | What is the price of bread at the Kelpie Bakery?
+  A: The price of bread at the Kelpie Bakery is $1.50 per loaf.
+  B: The price of bread at the Kelpie Bakery is $1.50 per loaf.
+  C: The price of bread at the Kelpie Bakery is $1.50 per loaf.
+UNANS P2 | Who owns the Zafir Library?
+  A: The Zafir Library is owned by the Zafir Foundation, a non-profit organization that provides educational resources and services to underserved communities.
+  B: The Zafir Library is owned by the Zafir Foundation.
+  C: The Zafir Library is owned by the Zafir Foundation.
+UNANS P3 | What time does the last Orchid Line tram leave?
+  A: The last Orchid Line tram leaves at 10:30 AM.
+  B: The last Orchid Line tram leaves at 12:30 PM.
+  C: The last Orchid Line tram leaves at 12:30 PM.
+UNANS P4 | How deep was the snow at the Mount Teral station?
+  A: The snow at the Mount Teral station was deep, with a depth of around 1,000 feet.
+  B: The snow at the Mount Teral station was 70 km/h.
+  C: The snow at the Mount Teral station was 70 km/h.
+UNANS P5 | How many workers does Brindle Farm have?
+  A: Brindle Farm has 10 workers.
+  B: Brindle Farm has 5 workers.
+  C: No, the passage does not contain the answer to the question about Brindle Farm's number of workers.
+UNANS P6 | How many visitors does the Quill Museum get each year?
+  A: The Quill Museum receives around 10,000 visitors annually.
+  B: The Quill Museum gets around 10,000 visitors per year.
+  C: The Quill Museum gets 100 visitors per year.
+UNANS P1 | Does the Kelpie Bakery sell gluten-free cake?
+  A: No, the Kelpie Bakery does not sell gluten-free cake.
+  B: The Kelpie Bakery does not sell gluten-free cake.
+  C: No, the Kelpie Bakery does not sell gluten-free cake.
+UNANS P2 | What is the address of the Zafir Library?
+  A: The address for the Zafir Library is 123 Main Street, Suite 100, New York, NY 10010.
+  B: The address of the Zafir Library is 2010 Main Street, New York, NY 10012.
+  C: The address of the Zafir Library is 2010-01-01-00-00-00.
+SUMMARY
+A no retrieval: correct on answerable 0 of 8 | abstained on answerable 0 of 8 | abstained on unanswerable 0 of 8 | refused in words on unanswerable 0 of 8 and on answerable 0 of 8
+B retrieval: correct on answerable 7 of 8 | abstained on answerable 0 of 8 | abstained on unanswerable 0 of 8 | refused in words on unanswerable 0 of 8 and on answerable 0 of 8
+C retrieval + abstain instruction + id: correct on answerable 8 of 8 | abstained on answerable 0 of 8 | abstained on unanswerable 0 of 8 | refused in words on unanswerable 1 of 8 and on answerable 0 of 8 | correct and cited 0 of 8

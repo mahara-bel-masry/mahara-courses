@@ -1,0 +1,1 @@
+When did the first snow fall at the Mount Teral station?

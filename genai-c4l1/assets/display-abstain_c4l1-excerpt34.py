@@ -1,0 +1,1 @@
+How deep was the snow at the Mount Teral station?

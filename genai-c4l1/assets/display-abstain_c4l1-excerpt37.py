@@ -1,0 +1,1 @@
+How many workers does Brindle Farm have?

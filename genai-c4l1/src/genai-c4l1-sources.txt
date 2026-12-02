@@ -1,0 +1,7 @@
+C4 L1 (diploma 21) sources, all four fetched and read on 1 December 2026 (the fetch files are in this zip). The quote blocks are exact substrings of these fetches, of the log, or of the script; the only exceptions are the invented replies in sections 38 and 44, labeled invented in the text.
+1. OWASP Gen AI Security Project, LLM09:2025 Misinformation, https://genai.owasp.org/llmrisk/llm092025-misinformation/ (genai-c4l1-fetch1-owasp.txt). The Air Canada and legal-case claims are the page's own, with external links we did not open.
+2. Claude Docs, Reduce hallucinations, https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations (genai-c4l1-fetch2-claude.txt). Vendor guidance, not a measurement we repeat.
+3. Ragas, arXiv 2309.15217, abstract only (genai-c4l1-fetch3-ragas.txt). Used for one abstract sentence; the rest of the paper is not cited.
+4. Lewis et al., RAG paper, arXiv 2005.11401v4, abstract only (genai-c4l1-fetch4-rag.txt).
+SMOKE (abstain_c4l1.py, runs 1 and 2 cmp identical, stderr empty, python 3.12.16, llama_cpp 0.3.38, [L] SmolLM2-135M-Instruct-Q8_0, temperature 0): retrieval picked the right passage 8 of 8; A no retrieval correct 0 of 8; B retrieval correct 7 of 8; C retrieval + abstain instruction + id correct 8 of 8, cited 0 of 8; abstained (NO ANSWER) on unanswerable 0 of 8 in A, B and C; refused in words on unanswerable: C 1 of 8. [W] hosted model abstention not run.
+Our own work, not from a source: the sample-size arithmetic in section 43 and the written gate in section 42.

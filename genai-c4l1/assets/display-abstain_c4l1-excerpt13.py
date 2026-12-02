@@ -1,0 +1,1 @@
+The Orchid Line tram runs every 12 minutes.
