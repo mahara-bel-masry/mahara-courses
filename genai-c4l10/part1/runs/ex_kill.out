@@ -1,0 +1,4 @@
+mutant m5 discount cap removed killed
+mutant m6 quantity clamp slides up killed
+both gaps closed by two boundary tests
+exit 0
