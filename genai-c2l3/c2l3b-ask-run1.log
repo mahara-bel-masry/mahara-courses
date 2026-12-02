@@ -1,0 +1,52 @@
+metric rules: file hit = the gold file's doc (matched by identical text, dedup keeps visa-copy/cancel-old-site) appears in results; line hit = a returned chunk CONTAINS the full gold line text (declared rule for chunks that span or merge lines); rank = position in the full result list; rank 0 = the gold line never appears in the results. waste = repeated chunk texts inside top-3.
+Q: أجهز إيه علشان أسافر بره | top1 insure.pdf c2 (0.710) | file MISS | gold line rank 13 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 visa-copy.pdf c0 (0.483) | file HIT@3 | gold line rank 0 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 bags.pdf c0 (0.980) | file HIT@1 | gold line rank 0 | waste 0
+Q: هدخل الأوضة إمتى | top1 bags.pdf c2 (0.537) | file HIT@3 | gold line rank 17 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 insure.pdf c0 (0.503) | file HIT@1 | gold line rank 0 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 bags.pdf c2 (0.489) | file HIT@3 | gold line rank 8 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf c2 (0.412) | file HIT@1 | gold line rank 11 | waste 0
+Q: الفطار محسوب في السعر | top1 contact.html c2 (0.467) | file MISS | gold line rank 0 | waste 0
+fixed-60: chunks 18 cuts(mid-word/mid-sentence) 12 | file recall@1 3/8 recall@3 6/8 | line recall@1 0/8 recall@3 0/8 | same-text slots in top-3: 0
+
+Q: أجهز إيه علشان أسافر بره | top1 insure.pdf c1 (0.710) | file MISS | gold line rank 6 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 insure.pdf c1 (0.417) | file HIT@3 | gold line rank 2 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 bags.pdf c0 (0.965) | file HIT@1 | gold line rank 0 | waste 0
+Q: هدخل الأوضة إمتى | top1 bags.pdf c1 (0.537) | file HIT@3 | gold line rank 8 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 bags.pdf c1 (0.437) | file HIT@3 | gold line rank 2 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 bags.pdf c1 (0.489) | file MISS | gold line rank 5 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf c1 (0.412) | file HIT@1 | gold line rank 5 | waste 0
+Q: الفطار محسوب في السعر | top1 contact.html c1 (0.467) | file HIT@3 | gold line rank 0 | waste 0
+fixed-120: chunks 12 cuts(mid-word/mid-sentence) 6 | file recall@1 2/8 recall@3 6/8 | line recall@1 0/8 recall@3 2/8 | same-text slots in top-3: 0
+
+Q: أجهز إيه علشان أسافر بره | top1 contact.html c1 (0.413) | file HIT@3 | gold line rank 5 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 contact.html c1 (0.412) | file HIT@3 | gold line rank 2 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 hotel.html c1 (0.990) | file HIT@3 | gold line rank 9 | waste 0
+Q: هدخل الأوضة إمتى | top1 contact.html c1 (0.408) | file MISS | gold line rank 8 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 insure.pdf c0 (0.436) | file HIT@1 | gold line rank 1 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 contact.html c1 (0.500) | file HIT@1 | gold line rank 3 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf c1 (0.451) | file HIT@1 | gold line rank 3 | waste 0
+Q: الفطار محسوب في السعر | top1 cancel-old-site.html c1 (0.434) | file MISS | gold line rank 0 | waste 0
+fixed-120-ov30: chunks 12 cuts(mid-word/mid-sentence) 6 | file recall@1 3/8 recall@3 6/8 | line recall@1 1/8 recall@3 4/8 | same-text slots in top-3: 0
+
+Q: أجهز إيه علشان أسافر بره | top1 visa-copy.pdf c1 (0.461) | file HIT@1 | gold line rank 3 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 cancel-old-site.html c0 (0.431) | file HIT@1 | gold line rank 1 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 insure.pdf c1 (0.977) | file HIT@3 | gold line rank 6 | waste 0
+Q: هدخل الأوضة إمتى | top1 contact.html c1 (0.415) | file HIT@3 | gold line rank 7 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 visa-copy.pdf c1 (0.506) | file HIT@3 | gold line rank 3 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 contact.html c1 (0.474) | file HIT@1 | gold line rank 5 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf c1 (0.451) | file HIT@1 | gold line rank 5 | waste 0
+Q: الفطار محسوب في السعر | top1 hotel.html c1 (0.436) | file HIT@1 | gold line rank 1 | waste 0
+by-sentence-120: chunks 12 cuts(mid-word/mid-sentence) 0 | file recall@1 5/8 recall@3 8/8 | line recall@1 2/8 recall@3 4/8 | same-text slots in top-3: 0
+
+Q: أجهز إيه علشان أسافر بره | top1 visa-copy.pdf c0 (0.319) | file HIT@1 | gold line rank 1 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 cancel-old-site.html c0 (0.380) | file HIT@1 | gold line rank 1 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 bags.pdf c0 (0.960) | file HIT@1 | gold line rank 1 | waste 0
+Q: هدخل الأوضة إمتى | top1 bags.pdf c0 (0.140) | file HIT@3 | gold line rank 2 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 visa-copy.pdf c0 (0.298) | file HIT@3 | gold line rank 3 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 contact.html c0 (0.271) | file HIT@1 | gold line rank 1 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf c0 (0.224) | file HIT@1 | gold line rank 1 | waste 0
+Q: الفطار محسوب في السعر | top1 hotel.html c0 (0.137) | file HIT@1 | gold line rank 1 | waste 0
+fixed-240: chunks 6 cuts(mid-word/mid-sentence) 0 | file recall@1 6/8 recall@3 8/8 | line recall@1 6/8 recall@3 8/8 | same-text slots in top-3: 0
+
+result sha256 0ab05495d754d637a92c21891bd3388ed60baa59e596b89d9823df57d54d71f6

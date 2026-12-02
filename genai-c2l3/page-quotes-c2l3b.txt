@@ -1,0 +1,18 @@
+# quote from section 6
+paraphrase-multilingual-MiniLM-L12-v2
+# quote from section 6
+(0): Transformer({'max_seq_length': 128, 'do_lower_case': False}) with Transformer model: BertModel
+# quote from section 8
+Each model has a maximum sequence length under `model.max_seq_length`, which is the maximal number of tokens that can be processed. Longer texts will be truncated to the first `model.max_seq_length` tokens
+# quote from section 9
+There are two big reasons why chunking is necessary for any application involving vector databases or LLMs: to ensure embedding models can fit the data into their context windows, and to ensure the chunks themselves contain the information necessary for search
+# quote from section 9
+it isn’t enough just to right-size your data for a model; the resulting chunks must contain information that is relevant to search over
+# quote from section 11
+Exceeding this context window may means the excess tokens are truncated, or thrown away, before being processed into a vector. This is potentially harmful as important context could be removed from the representation of the text, which prevents it from being surfaced during a search.
+# quote from section 12
+When a sentence is embedded, the resulting vector focuses on the sentence's specific meaning.
+# quote from section 13
+In some cases, like when using o1 or Claude 4 Sonnet with a 200k context window, un-chunked documents may still fit in context. Still, using large chunks may increase latency and cost in downstream responses.
+# quote from section 14
+Fixed-sized chunking will be the best path in most cases, and we recommend starting here and iterating only after determining it insufficient

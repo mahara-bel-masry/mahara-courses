@@ -1,0 +1,7 @@
+HF_HUB_OFFLINE=1 python3 chunk_c2l3b.py > run1.log
+HF_HUB_OFFLINE=1 python3 chunk_c2l3b.py > run2.log
+cmp run1.log run2.log
+
+HF_HUB_OFFLINE=1 python3 ask_c2l3b.py > ask1.log
+HF_HUB_OFFLINE=1 python3 ask_c2l3b.py > ask2.log
+cmp ask1.log ask2.log
