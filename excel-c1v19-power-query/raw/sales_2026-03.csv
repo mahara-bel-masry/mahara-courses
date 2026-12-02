@@ -1,0 +1,8 @@
+Price,Qty,Product,CustomerID,OrderID
+60,3,Paper,C2,1201
+15,2,Pens,C4,1202
+120,1,Ink,C4,1203
+60,10,Paper,C4,1204
+15,8,Pens,C5,1205
+120,6,Ink,C4,1206
+60,3,Paper,C5,1207
