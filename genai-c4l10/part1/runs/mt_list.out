@@ -1,0 +1,11 @@
+mutant m1 src/pricing.js free shipping boundary
+mutant m2 src/pricing.js shipping fee becomes free
+mutant m3 src/pricing.js sum flips to subtraction
+mutant m4 src/pricing.js rounding drops to floor
+mutant m5 src/pricing.js discount cap removed
+mutant m6 src/pricing.js quantity clamp slides up
+mutant m7 src/pricing.js low clamp admits zero
+mutant m8 src/pricing.js equivalent for integer quantities (equivalent)
+mutant m9 src/pricing.js division flips to multiplication
+mutant m10 src/pricing.js free shipping threshold slides up
+total 10 mutants pinned
