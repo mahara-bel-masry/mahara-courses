@@ -1,0 +1,14 @@
+bags.pdf | INGEST 133 chars | dcfad2ebcce2
+cancel-old-site.html | INGEST 152 chars | 66b3b60d25cc
+cancel.html | SKIP same text as cancel-old-site.html | 66b3b60d25cc
+contact.html | INGEST 123 chars | d7cc7bd452a3
+empty.html | FLAG no text, needs OCR | 8a8049f03c69
+hotel.html | INGEST 123 chars | e4c169aa9e4d
+insure.pdf | INGEST 130 chars | f73b2e762043
+scan-hotel.pdf | FLAG no text, needs OCR | 0c8d4268965c
+visa-copy.pdf | INGEST 149 chars | 3edf1602a5d5
+visa.pdf | SKIP same bytes as visa-copy.pdf | 47ee98ad5e3e
+files 10, ingested 6
+docs.jsonl sha256 53cdb8c71e76d87ebf664d254c1a614ba4b7273172b0cfd4ff470a1609e929bc
+reversed file order, same docs by name: False
+reversed order, which copy kept: ['cancel.html', 'visa.pdf']

@@ -1,0 +1,6 @@
+Use `sort` parameter of `Page.get_text()`. It will sort the output from top-left to bottom-right
+use `sha256()` to create a SHA-256 hash object. You can now feed this object with bytes-like objects (normally `bytes`) using the `update` method. At any point you can ask it for the digest of the concatenation of the data fed to it so far using the `digest()` or `hexdigest()` methods.
+# 2. Calculate embeddings by calling model.encode()
+embeddings = model.encode(sentences)
+Often used as a first step in a two-step retrieval process, where a Cross-Encoder (a.k.a. reranker) model is used to re-rank the top-k results from the bi-encoder.
+If no IDs are provided, `add` just uses the vector ordinal as the id, ie. the first vector gets 0, the second 1, etc.

@@ -1,0 +1,19 @@
+Q: أجهز إيه علشان أسافر بره | top1 hotel.html line 2 (0.551) | file MISS | gold line 2 rank 14 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 visa-copy.pdf line 1 (0.506) | file MISS | gold line 1 rank 4 | waste 0
+Q: أحط الشامبو في الشنطة اللي معايا | top1 insure.pdf line 3 (0.977) | file HIT@3 | gold line 3 rank 9 | waste 0
+Q: هدخل الأوضة إمتى | top1 bags.pdf line 0 (0.453) | file HIT@3 | gold line 1 rank 13 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 insure.pdf line 1 (0.610) | file HIT@1 | gold line 2 rank 20 | waste 0
+Q: أكلمكم الساعة تمانية بالليل | top1 hotel.html line 2 (0.537) | file HIT@3 | gold line 1 rank 20 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf line 3 (0.451) | file HIT@1 | gold line 1 rank 9 | waste 0
+Q: الفطار محسوب في السعر | top1 hotel.html line 3 (0.436) | file HIT@1 | gold line 3 rank 1 | waste 0
+with dedup: chunks 24 file recall@1 3/8 recall@3 6/8 | line recall@1 1/8 recall@3 1/8 | same-text slots in top-3: 0
+Q: أجهز إيه علشان أسافر بره | top1 hotel.html line 2 (0.551) | file MISS | gold line 2 rank 17 | waste 0
+Q: لو غيرت رأيي قبل الرحلة بأسبوع هاخد فلوسي | top1 visa.pdf line 1 (0.506) | file MISS | gold line 1 rank 5 | waste 1
+Q: أحط الشامبو في الشنطة اللي معايا | top1 insure.pdf line 3 (0.977) | file HIT@3 | gold line 3 rank 10 | waste 0
+Q: هدخل الأوضة إمتى | top1 bags.pdf line 0 (0.453) | file HIT@3 | gold line 1 rank 14 | waste 0
+Q: لو تعبت في السفر مين يدفع | top1 insure.pdf line 1 (0.610) | file HIT@1 | gold line 2 rank 25 | waste 1
+Q: أكلمكم الساعة تمانية بالليل | top1 hotel.html line 2 (0.537) | file HIT@3 | gold line 1 rank 26 | waste 0
+Q: الشنطة التقيلة أقصى وزن كام | top1 bags.pdf line 3 (0.451) | file HIT@1 | gold line 1 rank 10 | waste 0
+Q: الفطار محسوب في السعر | top1 hotel.html line 3 (0.436) | file HIT@1 | gold line 3 rank 1 | waste 0
+without dedup: chunks 32 file recall@1 3/8 recall@3 6/8 | line recall@1 1/8 recall@3 1/8 | same-text slots in top-3: 2
+result sha256 bbf656768d0c3104add6221dcb7ae8713a46a35ce9f1620ea824e3fa8969d869
