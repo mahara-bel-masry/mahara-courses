@@ -1,0 +1,4 @@
+naive runner: mutant x1 killed
+failing the broken mutant that never compiled was counted as killed
+fixed runner: mutant x1 error
+exit 0
