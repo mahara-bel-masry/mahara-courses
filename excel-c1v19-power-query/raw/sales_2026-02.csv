@@ -1,0 +1,11 @@
+OrderID,CustomerID,Product,Qty,Price
+1101,C9,Ink,2,120
+1102,C9,Pens,9,15
+1103,C4,Paper,12,60
+1104,C1,Pens,7,15
+1105,C1,Pens,10,15
+1106,C4,Ink,7,120
+1107,C3,Paper,10,60
+1108,C2,Ink,11,120
+1109,C2,Paper,9,60
+1110,C1,Ink,4,120
