@@ -1,0 +1,5 @@
+mutant m5 discount cap removed survived
+mutant m6 quantity clamp slides up survived
+mutant m5 survived: no test pinned the cap above thirty percent
+mutant m6 survived: no test pinned the clamp above twenty
+exit 0
