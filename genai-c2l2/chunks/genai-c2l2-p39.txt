@@ -1,0 +1,13 @@
+## القسم 39: بناء الفهرس
+
+دالة build بتعمل الحساب والفهرسة في سطرين:
+
+```python
+def build(model, ch):
+    E = model.encode([c[2] for c in ch], normalize_embeddings=True, convert_to_numpy=True).astype("float32")
+    idx = faiss.IndexFlatIP(E.shape[1]); idx.add(E); return idx, E
+```
+
+المقاطع بتتشفر دفعة واحدة، والمتجهات بتتطبّع يعني طولها بيبقى واحد، وبعدين بتتضاف لفهرس faiss من نوع IndexFlatIP.
+
+صفحة البداية في ويكي faiss بتشرح فكرة الـ Index: كائن بيغلّف مجموعة المتجهات، وبيتحدد عند البناء ببعد المتجهات. والنوع IndexFlatL2 اللي في مثالها بيعمل بحث شامل بلا تدريب، ده كلام الصفحة عنه. نوعنا IndexFlatIP مش متغطي في الصفحة، وإنه من نفس العيلة الشاملة دي قراية من عندنا.

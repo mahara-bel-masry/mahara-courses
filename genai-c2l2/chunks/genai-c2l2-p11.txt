@@ -1,0 +1,17 @@
+## القسم 11: بناء الكوربس
+
+الكوربس اتبنى بسكريبت واحد، build_c2l2b.py، ومش جزء من الخط نفسه. هو تجهيز العيّنة بس. الطباعة من HTML لـ PDF بتتم باستدعاء المتصفح:
+
+```python
+    subprocess.run(["/usr/bin/google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+                    "--print-to-pdf=" + os.path.join(CORPUS, name + ".pdf"), "file://" + h], check=True, capture_output=True)
+```
+
+وملف السكانر اتعمل بطباعة صفحة الفنادق، وبعدين تحويل صفحة الـ PDF لصورة، وحطّ الصورة في ملف جديد:
+
+```python
+pix = pymupdf.open(tmp)[0].get_pixmap(dpi=100); out = pymupdf.open(); pg = out.new_page(width=pix.width, height=pix.height)
+pg.insert_image(pg.rect, pixmap=pix); out.save(os.path.join(CORPUS, "scan-hotel.pdf")); os.remove(h); os.remove(tmp)
+```
+
+الناتج عشر ملفات ثابتين مع الدرس. لو بنيت الكوربس من الأول تاني، حسب قرايتنا لطريقة البناء نصوص الست مستندات هتطلع هي هي، لكن بصمة البايتات لملفات الـ PDF ممكن تتغيّر بسبب بيانات الوقت جوه الطباعة. القراية دي من عندنا، ما اتقاستش بإعادة بناء. ده بيأثر على سطرين في اللوج هنقول عليهم في وقتهم.

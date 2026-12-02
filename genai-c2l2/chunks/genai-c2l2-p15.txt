@@ -1,0 +1,17 @@
+## القسم 15: الاستخراج من PDF
+
+سطر الـ PDF في extract هو:
+
+```python
+def extract(path):
+    if path.endswith(".pdf"):
+        t = "\n".join(p.get_text(sort=True) for p in pymupdf.open(path))
+```
+
+المعامل sort هو اللي بيطلب ترتيب النص على الصفحة. صفحة PyMuPDF بتشرحه كده:
+
+```quote
+Use `sort` parameter of `Page.get_text()`. It will sort the output from top-left to bottom-right
+```
+
+بمعنى إن القراية بتمشي من فوق الشمال لتحت اليمين. بنستخدمه كإعداد ثابت في كل التشغيلات. بس اللي هنقيسه قدام: على ملف التأشيرة النص طلع هو هو بالمعامل ومن غيره، فثبات النص عندنا جاي من تثبيت الإعداد، مش من فرق مقاس ليه.

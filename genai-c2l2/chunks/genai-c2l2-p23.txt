@@ -1,0 +1,11 @@
+## القسم 23: مرحلة اتنين: إزالة التكرار بالهاش
+
+بعد الاستخراج، الخط بيقرر لكل ملف: يدخل، ولا يتخطّى، ولا يتعلّم. والقرار بيتاخد مرتين: مرة على بايتات الملف الخام، ومرة على النص المستخرج بعد التطبيع.
+
+الأداة هي sha256 من مكتبة hashlib. توثيقها بيقول:
+
+```quote
+use `sha256()` to create a SHA-256 hash object. You can now feed this object with bytes-like objects (normally `bytes`) using the `update` method. At any point you can ask it for the digest of the concatenation of the data fed to it so far using the `digest()` or `hexdigest()` methods.
+```
+
+يعني الهاش بصمة للمحتوى: نفس البايتات تديك نفس البصمة كل مرة. ودي اللي بنبني عليها إزالة التكرار كلها.

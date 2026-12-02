@@ -1,0 +1,18 @@
+## القسم 37: مرحلة أربعة: المتجهات
+
+كل مقطع بيتحوّل لمتجه: قائمة أرقام بتلخّص معناه. الموديل اللي بنستخدمه هو paraphrase-multilingual-MiniLM-L12-v2، واختيار موديل الـ embeddings بالقياس هو موضوع الدرس اللي فات.
+
+صفحة البداية السريعة في توثيق المكتبة بتوري الاستدعاء الأساسي:
+
+```quote
+# 2. Calculate embeddings by calling model.encode()
+embeddings = model.encode(sentences)
+```
+
+واللي بيميز عيلة الموديلات دي إنها bi-encoder: بتحوّل كل نص لوحده لمتجه، وبعدين التشابه بيتحسب بين المتجهات. الصفحة بتقول عنها إنها:
+
+```quote
+Often used as a first step in a two-step retrieval process, where a Cross-Encoder (a.k.a. reranker) model is used to re-rank the top-k results from the bi-encoder.
+```
+
+يعني مرحلة أولى في استرجاع على خطوتين. هنرجع للجملة دي لما نشوف غلطة الشامبو.

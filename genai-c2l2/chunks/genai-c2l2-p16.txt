@@ -1,0 +1,14 @@
+## القسم 16: الاستخراج من HTML
+
+فرع الـ HTML بيعمل حاجتين: بيشيل، وبعدين بيجمع:
+
+```python
+    else:
+        tree = LH.fromstring(open(path, "rb").read())
+        for bad in tree.xpath("//script|//style|//nav|//footer"): bad.getparent().remove(bad)
+        t = "\n".join(x.strip() for x in tree.itertext() if x.strip())
+```
+
+الشيل بيمسح script وstyle وnav وfooter من الشجرة قبل القراية. من غير الخطوة دي، حسب قراية الكود، نصوص القوائم والسكريبتات كانت هتدخل في المستند. افتراض ما اتقاسش.
+
+وبعدين itertext بيجمع النص اللي فضل، سطر سطر، مع شيل الفاضي من الأطراف. صفحة الإلغاء على الموقع الجديد فيها زحمة شديدة حوالين المحتوى، وكلها بتترمي هنا.
