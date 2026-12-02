@@ -1,0 +1,14 @@
+mutant m1 free shipping boundary killed
+mutant m2 shipping fee becomes free killed
+mutant m3 sum flips to subtraction killed
+mutant m4 rounding drops to floor killed
+mutant m5 discount cap removed survived
+mutant m6 quantity clamp slides up survived
+mutant m7 low clamp admits zero killed
+mutant m8 equivalent for integer quantities survived
+mutant m9 division flips to multiplication killed
+mutant m10 free shipping threshold slides up killed
+mutants 10 killed 7 survived 3 errors 0
+score 70 raw over all mutants
+score 78 fair without the equivalent one
+exit 0
