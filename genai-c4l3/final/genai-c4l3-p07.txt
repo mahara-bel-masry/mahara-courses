@@ -1,0 +1,23 @@
+## القسم 7: صفحة OpenAI: الحد الأدنى للطول
+
+فيه شرط على الطول. الصفحة بتقول:
+
+```quote
+A prompt prefix must meet the model's minimum cacheable token length before it can be cached.
+```
+
+والحد ده في الموديلات الأحدث، حسب الصفحة، ألف وأربعة وعشرين توكن:
+
+```quote
+The minimum cacheable prompt length is 1,024 tokens for GPT-5.6 and later and varies by request settings for earlier models.
+```
+
+يعني لو الجزء المتكرر عندك أقصر من كده، مش هيتحفظ أصلاً على الموديلات دي. وللموديلات الأقدم، الحد بيتغيّر حسب إعدادات الطلب.
+
+وفيه تفصيلة صغيرة: الصفحة بتقول إن توكنز النظام المخفية بتاعت OpenAI ما بتتعدّش ضمن الحد الأدنى ده.
+
+```quote
+Tokens in the OpenAI-provided hidden system content do not count toward this minimum.
+```
+
+نقطة للتفكير: أي بداية متكررة أقصر من الحد، ما بتستفيدش من الكاش. وفيه حلّين، ومحتاجين نحسبهم بإيدينا بعد كده: تقصّرها علشان تقلّل التوكنز، وده بيقلّل الدخل بس ومش بيخلّيها توصل للحد الأدنى، أو تكبّرها بكلام مفيد وثابت لحد الحد الأدنى. الصفحة نفسها بتناقش ده، وهنوصل له في قسم قريب.

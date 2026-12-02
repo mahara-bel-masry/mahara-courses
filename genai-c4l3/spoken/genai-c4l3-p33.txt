@@ -1,0 +1,18 @@
+## القسم 33: السكربت الرابع: الطول
+
+أول جزء من اللوج بتاع السكربت الرابع، وده قياس الطول:
+
+```text
+python three point twelve point sixteen pipe llama cpp zero point three point thirty eight pipe L SmolLM two one thirty five M Instruct Q eight zero pipe max tokens one pipe n threads one
+part one colon length
+one hundred sixty three tokens pipe cold median eight hundred twenty three ms open paren n equals four close paren pipe warm median eighty three ms open paren n equals five close paren
+three hundred five tokens pipe cold median one thousand eight hundred ninety three ms open paren n equals four close paren pipe warm median eighty five ms open paren n equals five close paren
+five hundred eighty nine tokens pipe cold median four thousand two hundred forty one ms open paren n equals four close paren pipe warm median one hundred three ms open paren n equals five close paren
+one thousand one hundred fifty seven tokens pipe cold median nine thousand six hundred thirty six ms open paren n equals four close paren pipe warm median one hundred twenty three ms open paren n equals five close paren
+```
+
+البارد معناه إن البرومبت بيبدأ برقم تذكرة مختلف في كل نداء، فالبداية ما بتتطابقش. والدافي معناه إن البداية واحدة ومتغيّر بس السؤال اللي في الآخر.
+
+البارد بيزيد مع الطول: تمنمية وتلاتة وعشرين ميلي ثانية عند مية وتلاتة وستين توكن، وأربعة آلاف ومتين وواحد وأربعين عند خمسمية وتسعة وتمانين، وتسعة آلاف وستمية وستة وتلاتين عند ألف ومية وسبعة وخمسين. والدافي بيفضل في حدود مية ميلي ثانية: تلاتة وتمانين، وخمسة وتمانين، ومية وتلاتة، ومية وتلاتة وعشرين.
+
+وفي تفسيرنا، البارد بيتحسب على طول البرومبت كله، والدافي على الجزء الجديد بس. وده شبه اللي الكاش بيعمله في الفكرة، لكن ده تفسيرنا ومش قياس. اللي قسناه هو الزمن بس، على موديل صغير بيشتغل على الجهاز، ومش على كاش خدمة.

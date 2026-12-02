@@ -1,0 +1,23 @@
+## القسم 27: السكربت التاني: اللوج
+
+اللوج اللي طلع من تشغيلة السكربت التاني بيقول كده:
+
+```text
+page usage example colon input tokens twelve thousand pipe cached four thousand pipe thirty m writes three thousand pipe twelve h writes four thousand
+ordinary input tokens one thousand pipe weighted tokens fifteen thousand one hundred fifty pipe input cost dollar zero point zero one five one five
+same request with no cache at all colon twelve thousand tokens, cost dollar zero point zero one two zero zero
+```
+
+الصفحة بتقول إن التكلفة في المثال صفر فاصل صفر واحد خمسة واحد خمسة دولار، وإحنا طلّعنا نفس الرقم. والسكربت فيه assert على الرقم ده، يعني لو اتغيّر كان السكربت هيفشل.
+
+والصف الأخير بيوضّح حاجة. نفس الطلب من غير كاش خالص كان هيكلّف صفر فاصل صفر واحد اتنين صفر صفر دولار، يعني أقل. المثال ده فيه كتابة أكتر من القراية: سبعة آلاف توكن اتكتبت وأربعة آلاف اتقرت. فالطلب الواحد ده بالذات ما وفّرش. والتوفير بييجي من الطلبات اللي بعده، لما القراية تبقى أكبر من الكتابة.
+
+وبعدين اللوج بيحسب نقطة التعادل لمضاعفات الكتابة التلاتة اللي في الصفحتين:
+
+```text
+write one point two five colon cache is cheaper from k equals two
+write two point zero colon cache is cheaper from k equals three
+write two point five colon cache is cheaper from k equals three
+```
+
+واحد وربع من الطلب التاني، وقدّين واتنين ونص من الطلب التالت.

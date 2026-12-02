@@ -1,0 +1,35 @@
+## القسم 8: صفحة OpenAI: المضاعفات
+
+نيجي للتكلفة. الصفحة بتقول إنه على جي بي تي خمسة نقطة ستة وبعده، كتابة الكاش بتكلّف أكتر من الدخل العادي، والقراية بتكلّف أقل. الكلام ده في الصفحة، والاقتباس الأول جزء من جملة أطول:
+
+```quote
+cache writes cost 1.25× the standard, uncached input-token rate for the default 30-minute lifetime.
+```
+
+يعني الكتابة بتكلّف واحد وربع قد الدخل العادي، لمدة تلاتين دقيقة افتراضياً. وفيه اختيار تاني في Responses API:
+
+```quote
+you can choose a 12-hour minimum lifetime at a write rate of 2.5× ordinary input.
+```
+
+يعني اتناشر ساعة بحد أدنى، بسعر اتنين ونص. والقراية، وده جزء من جملة بتكمل في الصفحة باستثناءات:
+
+```quote
+Subsequent reads cost 0.1× the ordinary input rate on most of these models
+```
+
+يعني عُشر السعر العادي على الموديلات اللي الصفحة بتوصفها، والصفحة بتذكر أربع موديلات بأسمائها بمعدل قراية نص العُشر. والمعمل بيستخدم عُشر بس، ونص العُشر ما حسبناهوش.
+
+ثم الصفحة بتدّي مثال حساب:
+
+```quote
+writing a prefix once and fully reusing it once costs 1.35× its ordinary input cost, compared with 2× for processing it twice without caching.
+```
+
+والمثال التاني:
+
+```quote
+Across ten requests, one write and nine full reads cost 2.15× at that rate, compared with 10× without caching.
+```
+
+الأرقام دي هنحسبها في المعمل بسكربت الحساب، ونشوف لو بيطلّع نفس رقم الصفحة. ومعنى الجملة إن الكاش مش أرخص في كل حالة: طلب واحد بكتابة بيكلّف أكتر من طلب من غير كاش.

@@ -1,0 +1,22 @@
+## القسم 20: السكربت الأول: نقطة التعادل
+
+الدالة التالتة بتدوّر على أول عدد طلبات يبقى الكاش فيه أرخص:
+
+```python
+ديف بريك إيفن بارنثيسيس رايت بارنثيسيس كولون
+    كي إيكوال واحد
+    وايل كاشد بارنثيسيس كي كوما رايت بارنثيسيس جريتر ذان إيكوال نو كاش بارنثيسيس كي بارنثيسيس كولون كي بلس إيكوال واحد
+    ريترن كي
+```
+
+بتبدأ من طلب واحد، وطول ما التكلفة بكاش أكبر من أو بتساوي التكلفة من غير كاش، بتزوّد العدد. ولما التكلفة بكاش تبقى أقل، بترجّع العدد ده.
+
+دي أول نتيجة في اللوج، من تشغيلة واحد:
+
+```text
+write multiplier one point two five colon first k where the cache is cheaper equals two
+k equals one colon no cache one point zero zero pipe with cache one point two five pipe saving minus zero point two five
+k equals two colon no cache two point zero zero pipe with cache one point three five pipe saving plus zero point six five
+```
+
+مع مضاعف كتابة واحد وربع، الطلب الواحد بيخسّرنا ربع وحدة، لأننا كتبنا ودفعنا زيادة ولسه ما قرأناش. من الطلب التاني الكاش أرخص: واحد وتلاتين وخمسة من مية وحدة بدل اتنين، والتوفير خمسة وستين من مية وحدة. ورقم الواحد وخمسة وتلاتين من مية هو نفس رقم مثال صفحة أوبن إيه آي.

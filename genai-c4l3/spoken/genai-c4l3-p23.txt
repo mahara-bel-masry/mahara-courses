@@ -1,0 +1,14 @@
+## القسم 23: السكربت الأول: لما البداية بتتغيّر
+
+دلوقتي الافتراض الأول: إن البداية ثابتة. الاسكربت بيحسب كمان حالة البداية اللي بتتغيّر في كل طلب، زي ختم الوقت في أولها:
+
+```text
+prefix that changes every request open paren a timestamp at the start close paren colon every request writes, no read
+k equals one colon no cache one point zero zero pipe with cache and changing prefix one point two five pipe extra cost zero point two five
+k equals ten colon no cache ten point zero zero pipe with cache and changing prefix twelve point five zero pipe extra cost two point five zero
+k equals one hundred colon no cache one hundred point zero zero pipe with cache and changing prefix one hundred twenty five point zero zero pipe extra cost twenty five point zero zero
+```
+
+كل طلب بيكتب ومفيش قراية، فالتكلفة بتبقى واحد وربع في كل طلب. عشر طلبات بتكلّف اتناشر ونص، بدل عشرة. ومية طلب بتكلّف مية وخمسة وعشرين، بدل مية.
+
+يعني تفعيل الكاش على بداية بتتغيّر مش بس مش بيوفّر، ده بيزوّد الفاتورة بربع في الحساب ده. وده لو الخدمة بتفرض مضاعف كتابة زي اللي في الصفحتين. وعلى أوبن إيه آي للموديلات الأقدم، الصفحة بتقول إن مفيش مضاعف كتابة زيادة، فهناك الخسارة مش بالشكل ده. ده كلام الصفحة، وإحنا ما حسبناهوش.

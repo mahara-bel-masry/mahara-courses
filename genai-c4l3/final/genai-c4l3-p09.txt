@@ -1,0 +1,23 @@
+## القسم 9: صفحة OpenAI: مدة بقاء الكاش
+
+الكاش مش بيفضل للأبد. الصفحة بتقول:
+
+```quote
+Cache entries are not stored indefinitely.
+```
+
+وعلى جي بي تي خمسة نقطة ستة وبعده، المدة الافتراضية تلاتين دقيقة، وبتقدر تختار اتناشر ساعة في Responses API. وكل قراية بتجدّد المدة:
+
+```quote
+A 30-minute read refreshes coverage to at least 30 minutes after that read.
+```
+
+يعني لو الطلبات متتابعة جوه التلاتين دقيقة، الكاش بيفضل شغال. ولو فيه فجوة أطول، البداية ممكن تتكتب تاني بسعر الكتابة، وده استنتاجنا من الجملتين ومش جملة في الصفحة.
+
+وفيه جملة بتحذّر من إننا نفترض أكتر من اللازم:
+
+```quote
+The minimum lifetime governs eligibility for cache-read pricing. It does not guarantee that every request reuses stored KV tensors or has lower latency.
+```
+
+يعني المدة بتحدد أهلية سعر القراية بس، ومش بتضمن إن كل طلب هيلاقي الحالة المحفوظة، ولا إن الزمن هيقل. ودي نقطة لازم ننتبه لها لما نيجي نقيس الزمن بنفسنا، لأن اللي هنقيسه هو الزمن، مش الفاتورة.

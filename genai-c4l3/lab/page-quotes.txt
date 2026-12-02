@@ -1,0 +1,67 @@
+Prompt caching reuses work when requests share the same prompt prefix.
+
+Pay the model's reduced cached-input rate for reused tokens, discounted up to 95%.
+
+Prompt caching is enabled by default for supported OpenAI models.
+
+The prompt cache stores key-value (KV) tensors, not the tokens themselves.
+
+Cache reuse requires the entire rendered prefix to match.
+
+If content or a relevant setting changes before a breakpoint, the prefix after that change cannot match the existing cache entry.
+
+A different model can use different weights and caching behavior.
+
+Changes tool names, descriptions, schemas, ordering, or tool-specific instructions.
+
+Replaces earlier conversation content with a compacted context that can prevent reuse from the first changed token onward.
+
+A prompt prefix must meet the model's minimum cacheable token length before it can be cached.
+
+The minimum cacheable prompt length is 1,024 tokens for GPT-5.6 and later and varies by request settings for earlier models.
+
+Tokens in the OpenAI-provided hidden system content do not count toward this minimum.
+
+cache writes cost 1.25× the standard, uncached input-token rate for the default 30-minute lifetime.
+
+you can choose a 12-hour minimum lifetime at a write rate of 2.5× ordinary input.
+
+Subsequent reads cost 0.1× the ordinary input rate on most of these models
+
+writing a prefix once and fully reusing it once costs 1.35× its ordinary input cost, compared with 2× for processing it twice without caching.
+
+Across ten requests, one write and nine full reads cost 2.15× at that rate, compared with 10× without caching.
+
+Cache entries are not stored indefinitely.
+
+A 30-minute read refreshes coverage to at least 30 minutes after that read.
+
+The minimum lifetime governs eligibility for cache-read pricing. It does not guarantee that every request reuses stored KV tensors or has lower latency.
+
+By default, the cache has a 5-minute lifetime. The cache is refreshed for no additional cost each time the cached content is used.
+
+The lifetime is measured from the start of the request that writes or reads the cache entry, not from the end of its response.
+
+Cache write tokens with a 5-minute TTL are 1.25 times the base input tokens price.
+
+Cache write tokens with a 1-hour TTL are 2 times the base input tokens price.
+
+Cache read tokens are 0.1 times the base input tokens price (see the table footnote for per-model exceptions).
+
+Any requests to cache fewer than this number of tokens are processed without caching, and no error is returned.
+
+Changes at each level invalidate that level and all subsequent levels.
+
+Place the breakpoint on the last block that stays identical across requests.
+
+Cache stable, reusable content such as system instructions, background information, large contexts, or frequent tool definitions.
+
+For concurrent requests, note that a cache entry only becomes available after the first response starts.
+
+The 5-minute and 1-hour caches behave the same with respect to latency.
+
+Measure actual cache performance.
+
+Track the token cache-hit rate by dividing total cached tokens by total input tokens, aggregating both counts by user, workspace, day, or another useful grouping.
+
+To check whether a prompt was cached, look at the response usage fields

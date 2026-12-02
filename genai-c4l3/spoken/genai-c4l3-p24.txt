@@ -1,0 +1,20 @@
+## القسم 24: السكربت الأول: الفجوات بين الطلبات
+
+الافتراض التاني: إن الكاش لسه موجود. الدالة اللي بتحسب ده اسمها hits، وفيها سطر الحساب:
+
+```python
+    ريترن سَم بارنثيسيس واحد فور جي إن جابس مين إف جي ليس ذان إيكوال لايف تايم مين بارنثيسيس
+```
+
+بتاخد قايمة الفجوات بالدقايق بين كل طلب والطلب اللي قبله، والمدة، وبتعدّ الفجوات اللي أقل من أو بتساوي المدة. وكل فجوة جوه المدة معناها قراية، وكل فجوة أطول معناها كتابة جديدة.
+
+والنتيجة، مع مدة خمس دقايق بتتجدد مع كل استخدام:
+
+```text
+steady, every two min colon ten requests pipe writes one pipe reads nine pipe cost two point one five vs no cache ten point zero zero
+every four min colon ten requests pipe writes one pipe reads nine pipe cost two point one five vs no cache ten point zero zero
+every six min colon ten requests pipe writes ten pipe reads zero pipe cost twelve point five zero vs no cache ten point zero zero
+two bursts of five with a twenty min pause colon ten requests pipe writes two pipe reads eight pipe cost three point three zero vs no cache ten point zero zero
+```
+
+طلب كل دقيقتين أو كل أربع دقايق بيدّي نفس التكلفة اللي شفناها لعشر طلبات في القسم اللي فات. طلب كل ست دقايق، بفجوة أكبر من المدة بدقيقة واحدة، بيدّي أكتر من غير كاش. يعني دقيقة واحدة زيادة في الفجوة غيّرت الحساب من توفير كبير لخسارة. وجولتين من خمس طلبات بينهم عشرين دقيقة بيكلّفوا تلاتة وتلاتين من مية، لأن الكتابة اتعملت مرتين.

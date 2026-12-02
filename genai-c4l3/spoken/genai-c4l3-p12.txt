@@ -1,0 +1,19 @@
+## القسم 12: توثيق Claude: المضاعفات
+
+الصفحة بتحط المضاعفات في ثلاث جمل:
+
+```quote
+Cache write tokens with a  five  minute TTL are  one point two five  times the base input tokens price.
+```
+
+```quote
+Cache write tokens with a  one  hour TTL are  two  times the base input tokens price.
+```
+
+```quote
+Cache read tokens are  zero point one  times the base input tokens price  open paren see the table footnote for per model exceptions close paren .
+```
+
+الجملة الأولى: كتابة الكاش لمدة خمس دقايق بواحد وربع قد السعر العادي. التانية: كتابة لمدة ساعة بقدّين. والتالتة: القراية بعُشر السعر، مع إن الصفحة بتقول في الآخر إن فيه استثناءات حسب الموديل في حاشية الجدول.
+
+قارن مع أوبن إيه آي. كتابة تلاتين دقيقة هناك بواحد وربع، وكتابة اتناشر ساعة باتنين ونص. وهنا خمس دقايق بواحد وربع، وساعة بقدّين. ودي أرقام صفحتين، وكل منهم بتاريخ الفتح اللي قلناه. والأسعار نفسها بالدولار موجودة في جدول الصفحة، لكننا مش هنحطها في التقرير: التقرير بتاعنا بوحدات، علشان الأسعار بتتغيّر.

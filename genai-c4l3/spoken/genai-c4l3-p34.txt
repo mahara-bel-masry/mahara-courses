@@ -1,0 +1,17 @@
+## القسم 34: السكربت الرابع: مكان التغيير
+
+الجزء التاني من اللوج هو اللي بيجاوب على سؤال الصفحتين: مكان التغيير في البرومبت. البرومبت حوالي خمسمية وتسعين توكن:
+
+```text
+part two colon where the change sits, prompt of about five hundred ninety tokens
+change at colon only the question pipe median one hundred nineteen ms pipe min ninety six pipe max one hundred forty nine pipe n equals five
+change at colon before the question pipe median one hundred twenty six ms pipe min one hundred thirteen pipe max one hundred forty six pipe n equals five
+change at colon middle pipe median nineteen ninety two ms pipe min nineteen seventy eight pipe max two thousand two pipe n equals five
+change at colon start pipe median four thousand two hundred twelve ms pipe min four thousand one hundred pipe max four thousand three hundred fifty five pipe n equals five
+```
+
+لما بيتغيّر السؤال بس، الزمن مية وتسعتاشر ميلي ثانية. ولما بيتغيّر سطر قبل السؤال مباشرة، مية وستة وعشرين. ولما التغيير في النص، ألف وتسعمية وتنين وتسعين. ولما التغيير في البداية، أربعة آلاف ومتين واتناشر.
+
+كل ما التغيير أقرب للبداية، الزمن أكبر، كاتجاه عام. والفرق بين تغيير السؤال وتغيير السطر اللي قبله صغير، ومداهم متداخل في التشغيلة الأولى. وده نفس كلام الصفحتين: التغيير بيقطع إعادة الاستخدام من نقطته. وفي الحالة اللي التغيير فيها في البداية، الزمن قريب من الزمن البارد اللي في الجزء الأول لنفس الطول، أربعة آلاف ومتين وواحد وأربعين.
+
+وده بيدّينا قرار ترتيب عملي: أي حاجة بتتغيّر كل طلب، زي الوقت أو اسم العميل، تتحط في الآخر، بعد الجزء الثابت.

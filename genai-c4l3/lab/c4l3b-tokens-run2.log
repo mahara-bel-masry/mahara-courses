@@ -1,0 +1,10 @@
+python 3.12.16 | llama_cpp 0.3.38 | tokenizer of SmolLM2-135M-Instruct-Q8_0
+before: instruction+facts 94 tokens | after: 54 tokens | question 12 tokens
+tokens removed from every request: 40 (42.6 percent of the repeated block)
+k=1 requests: input tokens before 106 | after 66 | difference 40
+k=100 requests: input tokens before 10600 | after 6600 | difference 4000
+k=1000 requests: input tokens before 106000 | after 66000 | difference 40000
+with a cache (write 1.25, read 0.1 on the repeated block, question tokens at 1.0), k=100:
+  before: 2248.1 units with cache vs 10600 units without
+  after: 1802.1 units with cache vs 6600 units without
+answer check: the shortened block still contains the ticket fact: True

@@ -1,0 +1,18 @@
+## القسم 44: الناتج: تقرير قبل وبعد بالتكلفة
+
+الناتج بتاع الدرس ده هو تقرير قبل وبعد بالتكلفة. التقرير ملف نصي، اسمه بيفور أفتر ريبورت سي فور إل ثري دوت تي إكس تي، وهو في الحزمة. شكله كده، بأرقام لوجات التشغيلة اللي قريناها:
+
+```text
+before and after cost report, lesson c four l three, units of one ordinary input token
+repeated block colon ninety four tokens before, fifty four tokens after, question twelve tokens, k equals one hundred requests
+no cache colon before ten thousand six hundred units, after six thousand six hundred units
+with cache colon before two thousand two hundred forty eight point one units, after one thousand eight hundred two point one units
+assumptions colon write one point two five , read zero point one , every gap inside the lifetime, prefix identical
+measured here colon token counts with the SmolLM two tokenizer
+not measured here colon a bill, a cache hit rate, hosted latency, answer quality after shortening
+to fill from a real run colon cached tokens, cache write tokens
+```
+
+الصف الأول بيقول الوحدة. التاني بيقول الحالة: بلوك متكرر، قبل وبعد، والسؤال، وعدد الطلبات. التالت والرابع هما الأرقام اللي طلعت من لوج السكربت التالت. الخامس هو الافتراضات اللي الأرقام اتبنت عليها. والسادس والسابع بيفصلوا اللي اتقاس عن اللي ما اتقاسش، وده الجزء اللي بيحمي التقرير من الاعتراض. والصف الأخير بيسيب مكان للحقلين اللي هتجيبهم من تشغيلة حقيقية.
+
+التقرير ده مش بيقول «وفّرنا كذا». بيقول «بالافتراضات دي، الحساب بيدّي كذا، واللي لسه ما اتقاسش هو كذا».

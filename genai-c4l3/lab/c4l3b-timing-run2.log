@@ -1,0 +1,11 @@
+python 3.12.16 | llama_cpp 0.3.38 | [L] SmolLM2-135M-Instruct-Q8_0 | max_tokens 1 | n_threads 1
+part 1: length
+163 tokens | cold median 818 ms (n=4) | warm median 75 ms (n=5)
+305 tokens | cold median 1870 ms (n=4) | warm median 96 ms (n=5)
+589 tokens | cold median 4292 ms (n=4) | warm median 96 ms (n=5)
+1157 tokens | cold median 9558 ms (n=4) | warm median 120 ms (n=5)
+part 2: where the change sits, prompt of about 590 tokens
+change at: only the question | median 109 ms | min 90 | max 119 | n=5
+change at: before the question | median 136 ms | min 120 | max 156 | n=5
+change at: middle | median 2105 ms | min 1997 | max 2125 | n=5
+change at: start | median 4312 ms | min 4147 | max 4566 | n=5

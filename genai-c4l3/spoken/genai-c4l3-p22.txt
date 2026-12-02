@@ -1,0 +1,14 @@
+## القسم 22: السكربت الأول: مضاعف الكتابة اتنين
+
+الصفحة التانية بتقول إن كتابة الساعة بقدّين. اللوج بيحسبها:
+
+```text
+write multiplier two point zero colon first k where the cache is cheaper equals three
+k equals one colon no cache one point zero zero pipe with cache two point zero zero pipe saving minus one point zero zero
+k equals two colon no cache two point zero zero pipe with cache two point one zero pipe saving minus zero point one zero
+k equals three colon no cache three point zero zero pipe with cache two point two zero pipe saving plus zero point eight zero
+```
+
+هنا الكاش بيبقى أرخص من الطلب التالت، مش التاني. في الطلب التاني لسه بنخسر عُشر وحدة. يعني اختيار مدة أطول بسعر كتابة أعلى بيحتاج طلب زيادة علشان يفرق.
+
+ولما العدد يكبر الفرق بيصغر. في السطر الأخير من نفس الجزء، مع مية طلب، التوفير بمضاعف الكتابة اتنين هو ثمانية وتمانين وعُشر وحدة، ومع واحد وربع هو ثمانية وتمانين وخمسة وتمانين من مية. الفرق بينهم خمسة وسبعين من مية وحدة بس على مية طلب.

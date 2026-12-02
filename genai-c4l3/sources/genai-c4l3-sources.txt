@@ -1,0 +1,4 @@
+C4 L3 (diploma 23) sources, both fetched and read on 1 December 2026 (fetch files in this zip). Quote blocks are exact substrings of these fetches, of the scripts, or of the logs.
+1. OpenAI API docs, Prompt caching, https://developers.openai.com/api/docs/guides/prompt-caching (genai-c4l3-fetch1-openai.txt).
+2. Claude Docs, Prompt caching, https://platform.claude.com/docs/en/build-with-claude/prompt-caching (genai-c4l3-fetch2-claude.txt).
+Prices in dollars, hosted-model runs, bills and hit rates: not used and not measured. The hosted-models leg is declared untested.

@@ -1,0 +1,13 @@
+## القسم 21: السكربت الأول: عدد الطلبات بيكبّر التوفير
+
+نكمّل في نفس اللوج، مع عدد طلبات أكبر، ونقراه سطر سطر:
+
+```text
+k equals ten colon no cache ten point zero zero pipe with cache two point one five pipe saving plus seven point eight five
+k equals fifty colon no cache fifty point zero zero pipe with cache six point one five pipe saving plus forty three point eight five
+k equals one hundred colon no cache one hundred point zero zero pipe with cache eleven point one five pipe saving plus eighty eight point eight five
+```
+
+عشر طلبات بكاش بتكلّف اتنين وخمسة عشر من مية وحدة، بدل عشر وحدات من غير كاش، وده نفس رقم مثال الصفحة. ومية طلب بتكلّف حداشر وخمسة عشر من مية، بدل مية.
+
+والتوفير بيكبر مع عدد الطلبات، لأن الكتابة بتتدفع مرة واحدة والقراية رخيصة. ولاحظ إن ده مبني على افتراضين: إن مضاعف القراية عُشر، وإن كل طلب بعد الأول لقى الكاش.

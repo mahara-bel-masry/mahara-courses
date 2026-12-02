@@ -1,0 +1,16 @@
+## القسم 28: السكربت التاني: معادلة الحد الأدنى
+
+الصفحة بتشرح فخ الحد الأدنى بمعادلة. السؤال: عندك بداية أقصر من الحد الأدنى، فهل تكبّرها بكلام ثابت ومفيد لحد الحد وتحفظها؟ المعادلة بتقارن بين الاتنين، وبتدّي طول التعادل. اللوج بيحسبها لحد أدنى ألف وأربعة وعشرين توكن:
+
+```text
+page formula, padded prefix M equals one thousand twenty four , thirty minute write one point two five colon
+N equals one colon break even length one thousand two hundred eighty point zero tokens
+N equals two colon break even length six hundred ninety one point two tokens
+N equals ten colon break even length two hundred twenty point two tokens
+N equals one hundred colon break even length one hundred fourteen point two tokens
+check colon one hundred two point four plus one thousand one hundred seventy seven point six slash N at N equals ten gives two hundred twenty point two
+```
+
+N هو عدد الطلبات اللي بتبعت فيها نفس البداية، يعني كتابة واحدة وقراية لباقي الطلبات. لو هتتبعت في طلب واحد، طول التعادل ألف ومتين وتمانين توكن، يعني بداية أقصر من كده ما تستاهلش تتكبّر. ولو هتتبعت في عشر طلبات، التعادل متين وعشرين توكن وعُشر: بداية أطول من كده تستاهل إنها تتكبّر لألف وأربعة وعشرين وتتحفظ، وأقصر منها لأ. ومع مية طلب الطول مية وأربعتاشر.
+
+وده معناه إن «نكبّر البداية علشان تتحفظ» قرار حسابه بيتوقف على عدد المرات. والمعادلة من الصفحة، وإحنا طبّقناها بس. ما قسناش أي بداية حقيقية.

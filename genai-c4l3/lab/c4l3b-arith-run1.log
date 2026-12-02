@@ -1,0 +1,29 @@
+read multiplier 0.1 | unit = ordinary input cost of the shared prefix
+write multiplier 1.25: first k where the cache is cheaper = 2
+  k=1: no cache 1.00 | with cache 1.25 | saving -0.25
+  k=2: no cache 2.00 | with cache 1.35 | saving +0.65
+  k=3: no cache 3.00 | with cache 1.45 | saving +1.55
+  k=5: no cache 5.00 | with cache 1.65 | saving +3.35
+  k=10: no cache 10.00 | with cache 2.15 | saving +7.85
+  k=50: no cache 50.00 | with cache 6.15 | saving +43.85
+  k=100: no cache 100.00 | with cache 11.15 | saving +88.85
+write multiplier 2.0: first k where the cache is cheaper = 3
+  k=1: no cache 1.00 | with cache 2.00 | saving -1.00
+  k=2: no cache 2.00 | with cache 2.10 | saving -0.10
+  k=3: no cache 3.00 | with cache 2.20 | saving +0.80
+  k=5: no cache 5.00 | with cache 2.40 | saving +2.60
+  k=10: no cache 10.00 | with cache 2.90 | saving +7.10
+  k=50: no cache 50.00 | with cache 6.90 | saving +43.10
+  k=100: no cache 100.00 | with cache 11.90 | saving +88.10
+limit as k grows: cost per request tends to the read multiplier
+  write 1.25: k=1000 gives 0.1012 per request
+  write 2.0: k=1000 gives 0.1019 per request
+prefix that changes every request (a timestamp at the start): every request writes, no read
+  k=1: no cache 1.00 | with cache and changing prefix 1.25 | extra cost 0.25
+  k=10: no cache 10.00 | with cache and changing prefix 12.50 | extra cost 2.50
+  k=100: no cache 100.00 | with cache and changing prefix 125.00 | extra cost 25.00
+gaps between requests, in minutes, against a lifetime of 5 minutes (refreshed on each use)
+  steady, every 2 min: 10 requests | writes 1 | reads 9 | cost 2.15 vs no cache 10.00
+  every 4 min: 10 requests | writes 1 | reads 9 | cost 2.15 vs no cache 10.00
+  every 6 min: 10 requests | writes 10 | reads 0 | cost 12.50 vs no cache 10.00
+  two bursts of 5 with a 20 min pause: 10 requests | writes 2 | reads 8 | cost 3.30 vs no cache 10.00

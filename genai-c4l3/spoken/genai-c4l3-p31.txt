@@ -1,0 +1,13 @@
+## القسم 31: السكربت التالت: التقصير والكاش مع بعض
+
+الاتنين مع بعض ممكن يتحسبوا. السكربت بيحسب كمان تكلفة مية طلب بكاش، بالمضاعفات اللي عرفناها: كتابة واحد وربع، وقراية عُشر على البلوك المتكرر، وتوكنز السؤال بواحد:
+
+```text
+with a cache open paren write one point two five , read zero point one on the repeated block, question tokens at one point zero close paren , k equals one hundred colon
+before colon two thousand two hundred forty eight point one units with cache vs ten thousand six hundred units without
+after colon one thousand eight hundred two point one units with cache vs six thousand six hundred units without
+```
+
+قبل التقصير: ألفين ومتين وتمانية وأربعين وواحد من عشرة وحدة بكاش، قدام عشرة آلاف وستمية من غير كاش. وبعد التقصير: ألف وتمنمية واتنين وواحد من عشرة وحدة بكاش، قدام ستة آلاف وستمية من غير كاش.
+
+نلاحظ إن الكاش لوحده وفّر أكتر من التقصير لوحده في الحساب ده، لأن البلوك المتكرر بيتحسب بعُشر السعر. وإن التقصير بيوفّر حتى مع الكاش: أربعمية وستة وأربعين وحدة على المية طلب. وده حساب بمضاعفات الصفحتين، مش فاتورة. والتقصير بيكسب أكتر لما الكاش مش شغال، أو لما الفجوات بتكسر الكاش، زي ما شفنا في السكربت الأول.

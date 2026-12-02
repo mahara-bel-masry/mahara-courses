@@ -1,0 +1,35 @@
+## القسم 8: صفحة أوبن إيه آي: المضاعفات
+
+نيجي للتكلفة. الصفحة بتقول إنه على جي بي تي خمسة نقطة ستة وبعده، كتابة الكاش بتكلّف أكتر من الدخل العادي، والقراية بتكلّف أقل. الكلام ده في الصفحة، والاقتباس الأول جزء من جملة أطول:
+
+```quote
+cache writes cost  one point two five  times  the standard, uncached input token rate for the default  thirty  minute lifetime.
+```
+
+يعني الكتابة بتكلّف واحد وربع قد الدخل العادي، لمدة تلاتين دقيقة افتراضياً. وفيه اختيار تاني في Responses إيه بي آي:
+
+```quote
+you can choose a  twelve  hour minimum lifetime at a write rate of  two point five  times  ordinary input.
+```
+
+يعني اتناشر ساعة بحد أدنى، بسعر اتنين ونص. والقراية، وده جزء من جملة بتكمل في الصفحة باستثناءات:
+
+```quote
+Subsequent reads cost  zero point one  times  the ordinary input rate on most of these models
+```
+
+يعني عُشر السعر العادي على الموديلات اللي الصفحة بتوصفها، والصفحة بتذكر أربع موديلات بأسمائها بمعدل قراية نص العُشر. والمعمل بيستخدم عُشر بس، ونص العُشر ما حسبناهوش.
+
+ثم الصفحة بتدّي مثال حساب:
+
+```quote
+writing a prefix once and fully reusing it once costs  one point three five  times  its ordinary input cost, compared with  two  times  for processing it twice without caching.
+```
+
+والمثال التاني:
+
+```quote
+Across ten requests, one write and nine full reads cost  two point one five  times  at that rate, compared with  ten  times  without caching.
+```
+
+الأرقام دي هنحسبها في المعمل بسكربت الحساب، ونشوف لو بيطلّع نفس رقم الصفحة. ومعنى الجملة إن الكاش مش أرخص في كل حالة: طلب واحد بكتابة بيكلّف أكتر من طلب من غير كاش.

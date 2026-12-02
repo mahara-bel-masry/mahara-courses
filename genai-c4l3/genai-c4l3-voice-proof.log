@@ -1,0 +1,8 @@
+genai-c4l3 voice proof log | C4 L3 (23 في الدبلومة) | 1 Dec 2026 (third version)
+TEXT: the shipped scripts are the PASSED text (genai-c4l3-final, 48 sections); spoken = apply(table, final), mechanical.
+VOICE: 319 of 319 wav pieces from Mohsen present. 07_08 and 39_02 were re-voiced after the first video gate (same text, no text change); the video uses the new takes.
+STT CHECK (automatic, number words compared as equivalent): 318 pieces match the text. 1 piece is not cleared by STT and is in human-ear-list.txt: 39_02.
+- 07_08 (re-voiced, master 08:07.60): normal speed, 0.8x and 0.65x all give the text word for word, first word «تقصرها». Cleared by machine.
+- 28_01 (master 36:53.68): at normal speed and 0.8x STT drops the English start; at 0.65x it hears the English in order and the numbers (padded prefix m = 1024, thirty minute write 1.25, n = 1, break even length 1280.0 tokens). Passes at 0.65x.
+- 39_02 (re-voiced, master 57:27.64): normal speed gives the Arabic words and the numbers and ends at «في الـ»; at 0.8x and 0.65x STT also hears the English word as «2» before «في الـ» (the word «two» of «two bursts»); the word «bursts» and «اللوج» are not heard. Better than the first take, not cleared.
+LOUDNESS of the voice pieces: -16.6 LUFS integrated, true peak -1.4 dBTP. The final video: see the gate message.

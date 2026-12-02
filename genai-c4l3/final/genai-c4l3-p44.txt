@@ -1,0 +1,18 @@
+## القسم 44: الناتج: تقرير قبل وبعد بالتكلفة
+
+الناتج بتاع الدرس ده هو تقرير قبل وبعد بالتكلفة. التقرير ملف نصي، اسمه before-after-report-c4l3.txt، وهو في الحزمة. شكله كده، بأرقام لوجات التشغيلة اللي قريناها:
+
+```text
+before and after cost report, lesson c4l3, units of one ordinary input token
+repeated block: 94 tokens before, 54 tokens after, question 12 tokens, k=100 requests
+no cache: before 10600 units, after 6600 units
+with cache: before 2248.1 units, after 1802.1 units
+assumptions: write 1.25, read 0.1, every gap inside the lifetime, prefix identical
+measured here: token counts with the SmolLM2 tokenizer
+not measured here: a bill, a cache hit rate, hosted latency, answer quality after shortening
+to fill from a real run: cached_tokens, cache_write_tokens
+```
+
+الصف الأول بيقول الوحدة. التاني بيقول الحالة: بلوك متكرر، قبل وبعد، والسؤال، وعدد الطلبات. التالت والرابع هما الأرقام اللي طلعت من لوج السكربت التالت. الخامس هو الافتراضات اللي الأرقام اتبنت عليها. والسادس والسابع بيفصلوا اللي اتقاس عن اللي ما اتقاسش، وده الجزء اللي بيحمي التقرير من الاعتراض. والصف الأخير بيسيب مكان للحقلين اللي هتجيبهم من تشغيلة حقيقية.
+
+التقرير ده مش بيقول «وفّرنا كذا». بيقول «بالافتراضات دي، الحساب بيدّي كذا، واللي لسه ما اتقاسش هو كذا».
