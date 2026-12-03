@@ -1,0 +1,4 @@
+browser: Chrome/157.0.8103.78
+page title: سلة المشتريات
+page opened from a headless chrome
+exit 0
