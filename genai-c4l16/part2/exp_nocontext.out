@@ -1,0 +1,2 @@
+failing the error line carried no order field and the failing order stayed unknown
+the fix is attaching the shared order field to every error line
