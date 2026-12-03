@@ -1,0 +1,5 @@
+failing the saved handle kept reading the detached row so the answer came from a list that no longer existed
+suite says: 1 failed
+suite says: 6 passed
+locators re-resolve every time, handles do not
+exit 0
