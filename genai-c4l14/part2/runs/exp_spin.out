@@ -1,0 +1,3 @@
+failing every added log printed until the loop that never ends and then nothing
+the fix is pausing the busy process with the inspector to see the spinning line
+exit 0
