@@ -1,0 +1,11 @@
+regen 2026-12-03T03:53:18Z
+node v26.13.1
+platform linux x64
+tz Africa/Cairo
+sess_receive same
+sess_fix same
+sess_rereview same
+sess_report same
+exp_defensive same
+exp_silent same
+exp_broaden same

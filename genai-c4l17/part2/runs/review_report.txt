@@ -1,0 +1,6 @@
+review report: cart discount
+notes received: 3
+notes answered: 3
+notes closed: 3
+fixed cases green: 3 of 3
+journey: opened reviewed answered fixed confirmed
