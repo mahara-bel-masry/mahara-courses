@@ -1,0 +1,9 @@
+session report: from prose to structured
+prose lines: 18
+banner lines removed: 9
+structured lines: 9
+error lines before: 1
+error lines after: 1
+raw card lines before: 2
+raw card lines after: 0
+verdict: same events, no banner noise, every secret redacted
