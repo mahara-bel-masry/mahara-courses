@@ -1,0 +1,5 @@
+failing the selector pointed at a class that never existed so the wait expired on nothing
+suite says: 1 failed
+suite says: 6 passed
+the page was fine, the address of the element was wrong
+exit 0
