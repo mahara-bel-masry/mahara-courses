@@ -1,0 +1,4 @@
+function
+undefined
+TypeError
+hoisted with body ready after its line

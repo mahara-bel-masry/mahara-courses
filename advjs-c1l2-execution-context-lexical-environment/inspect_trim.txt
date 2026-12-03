@@ -1,0 +1,8 @@
+Break on start in tdzmsg.cjs:3
+> 7 let total = 5;
+debug> exec total
+ReferenceError: Cannot access 'total' before initialization
+debug> next
+> 8 console.log("after init:", show());
+debug> exec total
+5

@@ -1,0 +1,2 @@
+globalThis.shared: undefined
+typeof globalThis.shared: undefined

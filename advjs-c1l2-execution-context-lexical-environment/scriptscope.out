@@ -1,0 +1,3 @@
+this.moduleVar: undefined
+globalThis.scriptVar: global scope
+globalThis.moduleVar: undefined

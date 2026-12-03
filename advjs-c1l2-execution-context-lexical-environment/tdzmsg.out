@@ -1,0 +1,2 @@
+ReferenceError: Cannot access 'total' before initialization
+after init: 5

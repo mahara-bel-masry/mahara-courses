@@ -1,0 +1,53 @@
+< Debugger listening on ws://127.0.0.1:9229/7e12fc26-a726-4f19-9504-0b6d1540fed3
+< For help, see: https://nodejs.org/learn/getting-started/debugging
+< 
+connecting to 127.0.0.1:9229 ... ok
+< Debugger attached.
+< 
+debug> Break on start in tdzmsg.cjs:3
+  1 function show() { return total; }
+  2 try {
+> 3   show();
+  4 } catch (err) {
+  5   console.log(err.name + ": " + err.message);
+debug> debug> step in tdzmsg.cjs:5
+  3   show();
+  4 } catch (err) {
+> 5   console.log(err.name + ": " + err.message);
+  6 }
+  7 let total = 5;
+debug> debug> < ReferenceError: Cannot access 'total' before initialization
+< 
+debug> step in tdzmsg.cjs:7
+  5   console.log(err.name + ": " + err.message);
+  6 }
+> 7 let total = 5;
+  8 console.log("after init:", show());
+  9 
+debug> ReferenceError: total is not defined
+    at eval (eval at <anonymous> (/tmp/l2/src/tdzmsg.cjs:7:13), <anonymous>:1:1)
+    at Object.<anonymous> (/tmp/l2/src/tdzmsg.cjs:7:13)
+    at Module._compile (node:internal/modules/cjs/loader:1778:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+debug> ReferenceError: total is not defined
+    at eval (eval at <anonymous> (/tmp/l2/src/tdzmsg.cjs:7:13), <anonymous>:1:1)
+    at Object.<anonymous> (/tmp/l2/src/tdzmsg.cjs:7:13)
+    at Module._compile (node:internal/modules/cjs/loader:1778:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+debug> debug> step in tdzmsg.cjs:8
+  6 }
+  7 let total = 5;
+> 8 console.log("after init:", show());
+  9 
+debug> 5
+debug> 

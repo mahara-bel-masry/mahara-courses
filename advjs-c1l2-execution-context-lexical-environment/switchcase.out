@@ -1,0 +1,2 @@
+declared in case a
+ReferenceError: Cannot access 'shared' before initialization

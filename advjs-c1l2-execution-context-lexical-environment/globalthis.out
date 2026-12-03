@@ -1,0 +1,3 @@
+globalThis.inScript: attached to globalThis
+globalThis.notGlobal: undefined
+globalThis === global: true
