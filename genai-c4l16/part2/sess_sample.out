@@ -1,0 +1,2 @@
+sampling kept every warning and error line and one in five debug lines
+exit 0
