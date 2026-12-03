@@ -1,0 +1,3 @@
+failing the printed guess came from outside the function so it never saw the real sum
+the fix is a breakpoint inside the function, not a log outside it
+exit 0
