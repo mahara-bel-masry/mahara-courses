@@ -1,0 +1,16 @@
+regen 2026-12-02T18:50:27Z
+node v26.13.1
+playwright 1.49.1
+chrome Google Chrome 157.0.8103.78 
+platform linux x64
+tz Africa/Cairo
+pw_open same
+pw_layout same
+pw_style same
+pw_observer same
+pw_type same
+pw_click same
+ex_grow same
+exp_wait same
+exp_selector same
+exp_handle same
