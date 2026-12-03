@@ -1,0 +1,5 @@
+watch sum: 40
+the data says: 95
+every line lost: 10,30,15
+the bug lives in the sum line
+exit 0
