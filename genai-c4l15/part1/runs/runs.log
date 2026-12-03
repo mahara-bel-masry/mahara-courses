@@ -1,0 +1,12 @@
+regen 2026-12-03T02:00:17Z
+node v26.13.1
+platform linux x64
+tz Africa/Cairo
+cap_traces same
+tr_head same
+tr_frame same
+tr_app same
+tr_chain same
+exp_msg same
+exp_top same
+exp_root same
