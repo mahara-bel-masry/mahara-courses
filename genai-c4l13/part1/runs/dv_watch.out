@@ -1,0 +1,8 @@
+watch sum: 95
+watch items.length: 3
+watch items[0].name: tea
+watch money(sum): 95 EGP
+watch empty.hidden: true
+local scope: sum
+closure scope: EXTRA, ITEMS, cart, empty, items, money, render, total
+exit 0
