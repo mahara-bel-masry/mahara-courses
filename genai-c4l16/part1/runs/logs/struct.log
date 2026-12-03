@@ -1,0 +1,9 @@
+{"level":"info","msg":"order received","service":"shop","orderId":"ord-1","card":"[redacted]"}
+{"level":"info","msg":"order priced","service":"shop","orderId":"ord-1","total":100}
+{"level":"info","msg":"order stored","service":"shop","orderId":"ord-1"}
+{"level":"info","msg":"order received","service":"shop","orderId":"ord-2","card":"[redacted]"}
+{"level":"error","msg":"order failed","service":"shop","orderId":"ord-2","reason":"empty order"}
+{"level":"info","msg":"order received","service":"shop","orderId":"ord-3","card":"[redacted]"}
+{"level":"info","msg":"order priced","service":"shop","orderId":"ord-3","total":0}
+{"level":"warn","msg":"free order needs review","service":"shop","orderId":"ord-3"}
+{"level":"info","msg":"order stored","service":"shop","orderId":"ord-3"}
