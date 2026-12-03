@@ -1,0 +1,5 @@
+the pause landed on the call line inside the handler
+the first step moved to the next line
+the second step stayed inside the same handler
+the lines moved forward one at a time
+exit 0
