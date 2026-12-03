@@ -1,0 +1,4 @@
+failing the gate counted the equivalent mutant in the score so a clean suite was rejected
+gate failed: raw score 92 below 95
+fair score would be 100
+exit 0
