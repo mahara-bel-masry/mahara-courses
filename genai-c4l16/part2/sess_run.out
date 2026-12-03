@@ -1,0 +1,2 @@
+the converted service logged every event of the old stream with the same levels and messages
+exit 0
