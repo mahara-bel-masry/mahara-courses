@@ -1,0 +1,5 @@
+second request from cache with the old copy
+failing the edited script never ran because the cache kept serving the old one
+with cache disabled the request came from network with the new copy
+the fix is disabling the cache while the tools are open
+exit 0
