@@ -1,0 +1,7 @@
+operator arithmetic: 2 mutants
+operator boundary: 5 mutants
+operator constant: 2 mutants
+operator removal: 2 mutants
+operator rounding: 1 mutants
+the catalog spans five operator kinds
+exit 0
