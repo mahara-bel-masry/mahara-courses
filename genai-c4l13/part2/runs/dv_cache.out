@@ -1,0 +1,4 @@
+first visit style.css from network
+repeat request style.css from cache
+with cache disabled style.css from network
+exit 0
