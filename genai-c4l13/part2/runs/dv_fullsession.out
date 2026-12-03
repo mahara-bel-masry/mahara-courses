@@ -1,0 +1,7 @@
+paused in the submit handler before the request left
+the watch showed the payload held product and count
+the network list flagged the cart request as failed with status four hundred
+the request payload named product and count
+the server wanted item and qty
+the bug lived in the payload not in the server
+exit 0
