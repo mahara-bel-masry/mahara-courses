@@ -1,0 +1,5 @@
+failing the test counted the rows right after the click so the slow update had not landed yet
+suite says: 1 failed
+suite says: 6 passed
+a plain count does not wait, only the web-first assertions do
+exit 0
