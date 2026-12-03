@@ -1,0 +1,3 @@
+failing the only error line sat buried under banner lines in the prose log
+the fix is one structured line per event so nothing hides the error
+exit 0
