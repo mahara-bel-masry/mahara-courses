@@ -1,0 +1,4 @@
+failing the shared fixture kept the mutation from the previous test
+1 failed, 1 passed
+the fix is a fixture that builds a fresh one per test
+exit 0
