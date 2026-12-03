@@ -1,0 +1,15 @@
+regen 2026-12-02T18:55:27Z
+node v26.13.1
+vitest 5.1.2
+platform linux x64
+tz Africa/Cairo
+mr_build same
+mr_read same
+mr_ops same
+dm_mark same
+dm_delta same
+mt_gate same
+exp_gate same
+exp_stale same
+exp_mark same
+exp_skip same
