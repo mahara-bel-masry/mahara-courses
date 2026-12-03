@@ -1,0 +1,3 @@
+console said: page booted
+the exception said: TypeError: Cannot read properties of null (reading 'length')
+exit 0
