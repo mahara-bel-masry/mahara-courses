@@ -1,0 +1,2 @@
+failing one retry loop flooded the log with a line per attempt
+the fix is one summary line after the loop with the attempts in a field
