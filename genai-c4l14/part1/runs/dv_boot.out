@@ -1,0 +1,4 @@
+the server started with the inspector on a hidden port
+the debugger attached without restarting anything
+both domains answered enable
+exit 0
