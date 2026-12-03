@@ -1,0 +1,2 @@
+the failing order was found by its field in the structured log and by text search in the prose log
+exit 0
