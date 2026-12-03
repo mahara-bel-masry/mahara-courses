@@ -1,0 +1,3 @@
+failure: TypeError: Cannot read properties of undefined (reading 'price') | cause: app/proj_web/crash_a.js:3 | evidence: the caller line feeds a missing item: charge([{ price: 10, qty: 2 }, undefined]); | replay: node proj_web/crash_a.js
+failure: TypeError: Invalid URL | cause: app/proj_web/report.js:4 | evidence: the saved input 'not a url' is not a url | replay: node proj_web/crash_b.js
+failure: Error: shipping failed for the fragile order | cause: ENOENT: no such file or directory, open './labels/fragile.txt' | evidence: the chain bottom tried to open ./labels/fragile.txt | replay: node proj_web/crash_c.js
