@@ -1,0 +1,18 @@
+--- shop is working ---
+hey! order received orderId=ord-1 card=4111111111111111
+--- shop is working ---
+hey! order priced orderId=ord-1 total=100
+--- shop is working ---
+hey! order stored orderId=ord-1
+--- shop is working ---
+hey! order received orderId=ord-2 card=4111111111111111
+--- shop is working ---
+BAD BAD: order failed orderId=ord-2 reason=empty order
+--- shop is working ---
+hey! order received orderId=ord-3 card=5500005555555559
+--- shop is working ---
+hey! order priced orderId=ord-3 total=0
+--- shop is working ---
+careful! free order needs review orderId=ord-3
+--- shop is working ---
+hey! order stored orderId=ord-3
