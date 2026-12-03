@@ -1,0 +1,3 @@
+failing the breakpoint sat on a line that never ran so the debugger stayed silent
+the fix is a line on the path that actually runs
+exit 0
