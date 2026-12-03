@@ -1,0 +1,4 @@
+gate failed: fair score 73 below 80
+gate passed: fair score 100 at or above 80
+the gate reads the fair score only
+exit 0
