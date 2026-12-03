@@ -1,0 +1,2 @@
+failing the approval went out before any run and the discounted total came out wrong
+the fix is running every fixed case before the approval leaves

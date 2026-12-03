@@ -1,0 +1,12 @@
+regen 2026-12-03T03:44:21Z
+node v26.13.1
+platform linux x64
+tz Africa/Cairo
+gen_review same
+sess_scope same
+sess_behavior same
+sess_notes same
+sess_check same
+exp_vague same
+exp_norun same
+exp_style same
