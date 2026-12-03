@@ -1,0 +1,2 @@
+every failing order produced exactly one error line in the structured log
+exit 0
