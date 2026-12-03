@@ -1,0 +1,2 @@
+failing the converted log leaked the customer email in plain text
+the fix is redacting personal fields by key name inside the logger
