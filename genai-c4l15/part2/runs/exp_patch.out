@@ -1,0 +1,3 @@
+failing the patch guarded the crash line while the bad item still arrived
+the fix is repairing the input where it is born not the line where it dies
+exit 0
