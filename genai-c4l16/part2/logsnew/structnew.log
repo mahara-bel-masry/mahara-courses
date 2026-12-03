@@ -1,0 +1,9 @@
+{"level":"info","msg":"order received","service":"shop","rid":"req-ord-1","orderId":"ord-1","module":"api","card":"[redacted]"}
+{"level":"info","msg":"order priced","service":"shop","rid":"req-ord-1","orderId":"ord-1","module":"pricing","total":100}
+{"level":"info","msg":"order stored","service":"shop","rid":"req-ord-1","orderId":"ord-1","module":"storage"}
+{"level":"info","msg":"order received","service":"shop","rid":"req-ord-2","orderId":"ord-2","module":"api","card":"[redacted]"}
+{"level":"error","msg":"order failed","service":"shop","rid":"req-ord-2","orderId":"ord-2","module":"pricing","reason":"empty order"}
+{"level":"info","msg":"order received","service":"shop","rid":"req-ord-3","orderId":"ord-3","module":"api","card":"[redacted]"}
+{"level":"info","msg":"order priced","service":"shop","rid":"req-ord-3","orderId":"ord-3","module":"pricing","total":0}
+{"level":"warn","msg":"free order needs review","service":"shop","rid":"req-ord-3","orderId":"ord-3","module":"pricing"}
+{"level":"info","msg":"order stored","service":"shop","rid":"req-ord-3","orderId":"ord-3","module":"storage"}
