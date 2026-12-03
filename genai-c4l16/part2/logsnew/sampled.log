@@ -1,0 +1,7 @@
+{"level":"debug","msg":"scan batch","service":"shop","rid":"req-scan","batch":0}
+{"level":"debug","msg":"scan batch","service":"shop","rid":"req-scan","batch":5}
+{"level":"debug","msg":"scan batch","service":"shop","rid":"req-scan","batch":10}
+{"level":"debug","msg":"scan batch","service":"shop","rid":"req-scan","batch":15}
+{"level":"debug","msg":"scan batch","service":"shop","rid":"req-scan","batch":20}
+{"level":"warn","msg":"free order needs review","service":"shop","rid":"req-ord-3","orderId":"ord-3"}
+{"level":"error","msg":"order failed","service":"shop","rid":"req-ord-2","orderId":"ord-2"}
