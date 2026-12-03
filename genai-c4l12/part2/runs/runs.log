@@ -1,0 +1,16 @@
+regen 2026-12-02T22:20:07Z
+node v26.13.1
+playwright 1.49.1
+chrome Google Chrome 157.0.8103.78 
+platform linux x64
+tz Africa/Cairo
+fx_base same
+fx_isolate same
+fx_data same
+fx_worker same
+rt_retry same
+tr_record same
+tr_inspect same
+exp_order same
+exp_sleep same
+exp_shared same
