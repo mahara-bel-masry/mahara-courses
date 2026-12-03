@@ -1,0 +1,4 @@
+first attempt failed by the marker
+the retry found the marker and passed
+1 flaky, 0 failed
+exit 0
