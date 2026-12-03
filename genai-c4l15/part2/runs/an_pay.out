@@ -1,0 +1,3 @@
+the payment session read the crash line then the caller that fed it
+the root cause was the missing item born one frame below the crash
+exit 0
