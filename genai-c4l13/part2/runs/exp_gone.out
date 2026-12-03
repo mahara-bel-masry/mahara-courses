@@ -1,0 +1,3 @@
+failing the button stayed dead because its script returned not found
+the fix is reading the network list before blaming the code
+exit 0
