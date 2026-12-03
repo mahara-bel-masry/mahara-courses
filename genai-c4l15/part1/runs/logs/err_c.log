@@ -1,0 +1,28 @@
+app/proj_web/ship.js:7
+    throw new Error('shipping failed for the ' + order.kind + ' order', { cause: err });
+    ^
+
+Error: shipping failed for the fragile order
+    at ship (app/proj_web/ship.js:7:11)
+    at Object.<anonymous> (app/proj_web/crash_c.js:3:1)
+    ... 6 lines matching cause stack trace ...
+    at node:internal/main/run_main_module:33:47 {
+  [cause]: Error: ENOENT: no such file or directory, open './labels/fragile.txt'
+      at Object.readFileSync (node:fs:624:20)
+      at ship (app/proj_web/ship.js:5:15)
+      at Object.<anonymous> (app/proj_web/crash_c.js:3:1)
+      at Module._compile (node:internal/modules/cjs/loader:1968:14)
+      at Object..js (node:internal/modules/cjs/loader:2108:10)
+      at Module.load (node:internal/modules/cjs/loader:1690:32)
+      at Module._load (node:internal/modules/cjs/loader:1480:12)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+      at node:internal/main/run_main_module:33:47 {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: './labels/fragile.txt'
+  }
+}
+
+Node.js v26.13.1
