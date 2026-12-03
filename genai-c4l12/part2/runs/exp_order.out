@@ -1,0 +1,4 @@
+failing the second test counted a row the first test added because the page was shared across the file
+1 failed, 1 passed
+the fix is the per-test fixture, not a shared page
+exit 0
