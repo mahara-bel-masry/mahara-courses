@@ -1,0 +1,3 @@
+failing the top frame was library code that no shop edit can reach
+the fix is skipping library frames to the first shop frame
+exit 0
