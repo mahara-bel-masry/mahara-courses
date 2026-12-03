@@ -1,0 +1,3 @@
+the report session crossed the timer boundary back to the scheduling line
+the root cause was the unchecked target passed at registration
+exit 0
