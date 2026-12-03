@@ -1,0 +1,3 @@
+failing a text search for the word error missed the only real error line
+the fix is a level field on every line that a filter can trust
+exit 0
