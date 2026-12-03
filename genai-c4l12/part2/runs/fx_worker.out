@@ -1,0 +1,4 @@
+worker fixture built once for the worker
+every test in the worker saw the same config
+3 passed, 0 failed
+exit 0
