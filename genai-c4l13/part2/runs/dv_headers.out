@@ -1,0 +1,4 @@
+the response carried content-type text/html
+the response carried x-shop-mode training
+the headers traveled with the response not with the code
+exit 0
