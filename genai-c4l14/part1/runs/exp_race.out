@@ -1,0 +1,3 @@
+failing the pause event was dropped because nobody was listening when it fired
+the fix is arming the listener before the request leaves
+exit 0
