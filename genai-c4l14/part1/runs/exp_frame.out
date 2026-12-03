@@ -1,0 +1,3 @@
+failing the watch asked on a frame that was already gone
+the fix is asking while the pause is still alive
+exit 0
