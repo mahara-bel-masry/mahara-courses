@@ -1,0 +1,4 @@
+failing the incremental run skipped a changed file so its mutants never ran
+ran 10 mutants over src/pricing.js
+mutants over src/fmt.js never ran
+exit 0
