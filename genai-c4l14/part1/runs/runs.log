@@ -1,0 +1,14 @@
+regen 2026-12-03T01:41:11Z
+node v26.13.1
+platform linux x64
+tz Africa/Cairo
+dv_boot same
+dv_break same
+dv_step same
+dv_watch same
+dv_cond same
+dv_exc same
+dv_repl same
+exp_frame same
+exp_url same
+exp_race same
