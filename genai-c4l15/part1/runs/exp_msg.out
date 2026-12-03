@@ -1,0 +1,3 @@
+failing the message alone never named the file that owns the bug
+the fix is reading the first frame for the place, not the message
+exit 0
