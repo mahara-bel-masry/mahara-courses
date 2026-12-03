@@ -1,0 +1,10 @@
+const rows = Array.from({ length: 100000 }, (_, i) => ({ id: i }));
+let t = process.hrtime.bigint();
+const shallow = rows.slice();
+let ms1 = Number(process.hrtime.bigint() - t) / 1e6;
+t = process.hrtime.bigint();
+const deep = structuredClone(rows);
+let ms2 = Number(process.hrtime.bigint() - t) / 1e6;
+console.log('shallow ms', ms1.toFixed(2));
+console.log('deep ms', ms2.toFixed(2));
+console.log('same ref', shallow[0] === rows[0], deep[0] === rows[0]);
