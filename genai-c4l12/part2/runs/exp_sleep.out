@@ -1,0 +1,4 @@
+failing the fixed sleep ended before the rows arrived so the count raced the render
+1 failed, 0 passed
+the fix is a web-first assertion that waits, not a longer sleep
+exit 0
