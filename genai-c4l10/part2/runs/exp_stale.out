@@ -1,0 +1,5 @@
+failing the report came from a cached run so the fresh kills never showed up
+cache still says:- f1 survived trim removed
+cache still says:- m5 survived discount cap removed
+cache still says:- m6 survived quantity clamp slides up
+exit 0
