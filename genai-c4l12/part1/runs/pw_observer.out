@@ -1,0 +1,3 @@
+observer fired before scrolling: false
+observer fired after scrolling: true
+exit 0
