@@ -1,0 +1,5 @@
+changed files: src/pricing.js
+ran 10 mutants, skipped 2
+killed 7 survived 3 errors 0
+only mutants over changed files ran
+exit 0
