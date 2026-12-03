@@ -1,0 +1,3 @@
+failing the saved frame died with the resume so the old watch handle went stale
+the fix is to evaluate while paused or after the next pause
+exit 0
