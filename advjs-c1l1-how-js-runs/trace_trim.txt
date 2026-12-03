@@ -1,0 +1,7 @@
+/tmp/l1/src/trace.cjs:3
+  return first.total.toFixed(2);
+                     ^
+TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at compute (/tmp/l1/src/trace.cjs:3:22)
+    at normalize (/tmp/l1/src/trace.cjs:7:10)
+    at Object.<anonymous> (/tmp/l1/src/trace.cjs:14:1)

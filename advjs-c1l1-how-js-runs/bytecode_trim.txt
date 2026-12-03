@@ -1,0 +1,8 @@
+Bytecode length: 142
+Parameter count 3
+Register count 13
+Frame size 104
+   47 S> 0x3faab2881f20 @    0 : 0c                LdaZero
+   63 S> 0x3faab2881f4f @   47 : 19 f8 f6          Mov r1, r3
+  122 S> 0x3faab2881fa5 @  133 : 0b 04             Ldar a1
+  149 S> 0x3faab2881fad @  141 : ae                Return
