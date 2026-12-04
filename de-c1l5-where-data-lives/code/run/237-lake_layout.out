@@ -1,8 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-duckdb 1.5.6
-zones: ['clean', 'raw', 'served_products.csv']
-partition folders: 11 | first three: ['month=1', 'month=10', 'month=11']
-files in the first folder: ['data_0.parquet']
-rows read back from all partitions: 200000
-rows in month 3 only: 20001
-served_products.csv: ['product_id,revenue', 'BAG,15000000.0', 'LAMP,18000000.0', 'MOUSE,25000000.0', 'NOTE,3500000.0', 'PEN,2000000.0']
