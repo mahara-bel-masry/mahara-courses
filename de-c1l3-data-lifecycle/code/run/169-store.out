@@ -1,5 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-raw_csv rows: 41
-raw_json rows: 10
-types stored in raw_csv.qty: [('text',)]
-a raw_json body: {"order_id": 2002, "customer_id": "CK", "items": [{"product_id": "BAG", "qty": 1, "unit_price": 450.0}], "order_date": "2026-11-21"}

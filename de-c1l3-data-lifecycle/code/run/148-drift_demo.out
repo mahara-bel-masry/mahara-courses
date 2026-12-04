@@ -1,4 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-3001 items found: 1 | keys: ['customer_id', 'items', 'order_date', 'order_id']
-3002 items found: 1 | keys: ['coupon', 'customer_id', 'items', 'order_date', 'order_id']
-3003 KeyError: 'items' | keys: ['customer_id', 'order_date', 'order_id', 'products']

@@ -1,8 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-text sorted: ['10', '100', '2', '9']
-int sorted:  [2, 9, 10, 100]
-max as text: 9 | max as int: 100
-typeof: text integer
-INTEGER column, values in: ['5', 'word', 'empty', '7.5', '12']
-typeof stored: ['integer', 'text', 'text', 'real', 'integer']
-max: True (the word counts as the largest)

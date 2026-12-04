@@ -1,5 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-csv: in 41 = kept 36 + rejected 5 -> True
-json: lines in 10 = orders kept 4 + rejected 6 -> True
-json order lines vs orders: 6 lines from 4 orders (one order can have several items)
-served revenue equals sum of lines: 18705.0

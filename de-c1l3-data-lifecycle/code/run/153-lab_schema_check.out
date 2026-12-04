@@ -1,6 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-real file: 10 lines, 1 with a shape problem: [(8, 'not valid json')]
-  {"order_id": 3001, "customer_id": "CA",  -> None
-  {"order_id": 3003, "customer_id": "CC",  -> missing keys: items
-  {"order_id": 3004, "customer_id": "CD",  -> items is not a list
-  [1, 2, 3] -> not an object

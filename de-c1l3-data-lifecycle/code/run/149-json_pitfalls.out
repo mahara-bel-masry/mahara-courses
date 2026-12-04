@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-1 int key becomes str: {"1": "a"} -> back: {'1': 'a'}
-2 tuple becomes list: [1, 2]
-3 arabic escaped by default: {"name": "\u0646\u0627\u064a\u0644"} | ensure_ascii=False: {"name": "نايل"}
-4 float and Decimal: 1.1 Decimal('1.10')
-5 NaN is written by default: NaN
-   allow_nan=False raises ValueError: Out of range float values are not JSON compliant: nan
-6 trailing comma: Illegal trailing comma before end of object at line 1 column 8
-7 loads accepts NaN too: nan
