@@ -1,0 +1,17 @@
+python 3.13.18 | sqlite 3.53.1
+table: clean
+   PASS | rows read = loaded + rejected | 41 vs 36+5
+   PASS | no blank customer | blank 0
+   PASS | no qty <= 0 | bad 0
+   PASS | order ids unique | repeated 0
+   PASS | sum by product = total | 17065.0 vs 17065.0
+   PASS | every date is a real date | bad 0
+  verdict: all pass
+table: careless
+   FAIL | rows read = loaded + rejected | 41 vs 40+0
+   FAIL | no blank customer | blank 1
+   FAIL | no qty <= 0 | bad 1
+   FAIL | order ids unique | repeated 1
+   PASS | sum by product = total | 17445.0 vs 17445.0
+   FAIL | every date is a real date | bad 1
+  verdict: stop, do not hand this table over

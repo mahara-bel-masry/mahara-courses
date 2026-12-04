@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+engineer output 1: table run/clean.db with 36 rows
+engineer output 2: rejects list [('1007', 'missing customer_id'), ('1014', 'qty not positive'), ('1021', 'bad number or date'), ('1031', 'bad number or date'), ('1004', 'duplicate order_id')]
+engineer output 3: check read 41 = good 36 + rejected 5 -> True

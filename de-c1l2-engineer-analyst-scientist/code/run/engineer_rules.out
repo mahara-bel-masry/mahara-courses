@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+all four rules on: rows that pass = 36
+rule off: convert | rows that pass = 38 | extra rows let through = 2
+rule off: customer | rows that pass = 37 | extra rows let through = 1
+rule off: duplicate | rows that pass = 37 | extra rows let through = 1
+rule off: qty | rows that pass = 37 | extra rows let through = 1
+all rules off: rows that pass = 41

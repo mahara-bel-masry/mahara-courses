@@ -1,0 +1,16 @@
+python 3.13.18 | sqlite 3.53.1
+week 46 | actual 2720.0
+    mean of all earlier weeks -> 3992.5 | abs error 1272.5
+    last week repeated -> 6410.0 | abs error 3690.0
+    mean of the last two weeks -> 3992.5 | abs error 1272.5
+    straight-line trend -> 11245.0 | abs error 8525.0
+week 47 | actual 4490.0
+    mean of all earlier weeks -> 3568.33 | abs error 921.67
+    last week repeated -> 2720.0 | abs error 1770.0
+    mean of the last two weeks -> 4565.0 | abs error 75.0
+    straight-line trend -> 4713.33 | abs error 223.33
+average absolute error over the two tests:
+    mean of the last two weeks | 673.75
+    mean of all earlier weeks | 1097.08
+    last week repeated | 2730.0
+    straight-line trend | 4374.17

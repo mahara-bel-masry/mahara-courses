@@ -1,0 +1,21 @@
+python 3.13.18 | sqlite 3.53.1
+keywords read: 28
+SQL -> {'all 53': 47, 'junior 12': 11, 'mid 18': 16, 'senior 17': 15, 'egypt 22': 20, 'gulf 22': 19} | share of all 53 = 89 percent | share of junior = 92 percent
+Python -> {'all 53': 43, 'junior 12': 9, 'mid 18': 16, 'senior 17': 14, 'egypt 22': 19, 'gulf 22': 15} | share of all 53 = 81 percent | share of junior = 75 percent
+Data modeling (dimensional, star, Kimball, 'data model') -> {'all 53': 45, 'junior 12': 9, 'mid 18': 15, 'senior 17': 16, 'egypt 22': 16, 'gulf 22': 22} | share of all 53 = 85 percent | share of junior = 75 percent
+Data quality / governance / lineage -> {'all 53': 39, 'junior 12': 9, 'mid 18': 13, 'senior 17': 13, 'egypt 22': 15, 'gulf 22': 16} | share of all 53 = 74 percent | share of junior = 75 percent
+ETL / ELT -> {'all 53': 38, 'junior 12': 8, 'mid 18': 15, 'senior 17': 13, 'egypt 22': 16, 'gulf 22': 16} | share of all 53 = 72 percent | share of junior = 67 percent
+LLM / AI / ML words -> {'all 53': 18, 'junior 12': 1, 'mid 18': 9, 'senior 17': 7, 'egypt 22': 6, 'gulf 22': 10} | share of all 53 = 34 percent | share of junior = 8 percent
+Power BI -> {'all 53': 14, 'junior 12': 4, 'mid 18': 4, 'senior 17': 3, 'egypt 22': 8, 'gulf 22': 5} | share of all 53 = 26 percent | share of junior = 33 percent
+ML words: junior + mid + senior = 17 of 18 ads that mention them (the one left over is an ad whose level is unstated)
+Egypt (22 ads) against Gulf (22 ads), keyword by keyword:
+  SQL | Egypt 20 of 22 | Gulf 19 of 22 | difference -1
+  Python | Egypt 19 of 22 | Gulf 15 of 22 | difference -4
+  Data modeling (dimensional, star, Kimball, 'data model') | Egypt 16 of 22 | Gulf 22 of 22 | difference 6
+  Spark / PySpark | Egypt 15 of 22 | Gulf 12 of 22 | difference -3
+  Azure | Egypt 15 of 22 | Gulf 11 of 22 | difference -4
+  Databricks | Egypt 14 of 22 | Gulf 4 of 22 | difference -10
+  GCP / BigQuery | Egypt 7 of 22 | Gulf 15 of 22 | difference 8
+  Power BI | Egypt 8 of 22 | Gulf 5 of 22 | difference -3
+  Fabric / Synapse / Data Factory | Egypt 10 of 22 | Gulf 2 of 22 | difference -8
+both regions together = 44 of 53 ads; the other 9 ads are outside both

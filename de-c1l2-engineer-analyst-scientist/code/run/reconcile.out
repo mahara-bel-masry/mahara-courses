@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+clean: (17065.0, 36) | careless: (17445.0, 40) | difference in revenue: 380.0 | difference in rows: 4
+  extra row (1007, '', 'MOUSE', 1, 250.0, '2026-11-03') | amount 250.0 | not in clean table
+  extra row (1014, 'CB', 'NOTE', -2, 35.0, '2026-11-03') | amount -70.0 | not in clean table
+  extra row (1021, 'CB', 'PEN', 1, 20.0, '2026-13-40') | amount 20.0 | not in clean table
+  extra row (1004, 'CC', 'LAMP', 1, 180.0, '2026-11-10') | amount 180.0 | duplicate of an id already counted
+sum of the extra rows = 380.0 | matches the difference: True
