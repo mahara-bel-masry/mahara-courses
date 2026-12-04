@@ -1,0 +1,16 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+orders.csv                   6968954 bytes |  1.00 x the csv
+orders.jsonl                24568895 bytes |  3.53 x the csv
+orders.sqlite                7041024 bytes |  1.01 x the csv
+orders.duckdb                1060864 bytes |  0.15 x the csv
+orders_plain.parquet         2082561 bytes |  0.30 x the csv
+orders_snappy.parquet         827900 bytes |  0.12 x the csv
+orders_zstd.parquet           244446 bytes |  0.04 x the csv
+csv rows, revenue: (200000, 63500000.0)
+jsonl rows, revenue: (200000, 63500000.0)
+sqlite rows, revenue: (200000, 63500000.0)
+parquet plain rows, revenue: (200000, 63500000.0)
+parquet snappy rows, revenue: (200000, 63500000.0)
+parquet zstd rows, revenue: (200000, 63500000.0)
+duckdb file rows, revenue: (200000, 63500000.0)

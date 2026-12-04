@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+['id,name,price', '1,"Nile Basket, Cairo",10.5', '2,,3.0', '3,,']
+read_csv: [(1, 'Nile Basket, Cairo', 10.5), (2, None, 3.0), (3, None, None)]
+name is NULL: [(1, False), (2, True), (3, True)]
+parquet: [(1, 'Nile Basket, Cairo', 10.5), (2, '', 3.0), (3, None, None)]
+name is NULL: [(1, False), (2, False), (3, True)]
