@@ -1,0 +1,29 @@
+الدرس الحداشر من الكورس الأول في دبلومة الجافاسكريبت المتقدمة، والجزء التلتاشر في السلسلة، وده الجزء الأول من جزئين. الدرس عن الـarrow functions وليه this فيها مختلفة: إزاي الصيغة المختصرة بتشتغل، وإزاي this بتتورث من الدالة اللي حواليها، وإيه اللي بيحصل مع call وapply وbind، وليه الـarrow مش constructor وما عندهاش arguments، وإزاي الـclass والـprototype والـemitter بيتأثروا، وإزاي الـarrow بتتصرف جوه async.
+
+كل مثال في الدرس ده اشتغل فعلًا على Node، والمخرجات اللي في الكروت من تشغيل حقيقي.
+
+الفصول:
+
+00:00 مقدمة الدرس
+01:08 شكل الـarrow
+03:32 الرجوع بكائن
+05:27 this المعجمية
+07:45 سلسلة الـarrow
+09:18 arrow كـmethod على كائن
+11:05 call وapply وbind على الـarrow
+13:05 الـarrow مش constructor
+14:41 الـarguments والـrest
+16:22 الـarrow مش hoisted
+17:49 class وhandler بيفقد this
+19:14 field بـarrow في الـclass
+20:19 arrow على الـprototype
+21:36 emitter وhandlers
+23:09 async وawait وthis
+24:22 إصلاح this بالـarrow
+25:40 إمتى الـarrow مش مناسبة
+
+الدرس العاشر (الجزء الأول): https://youtu.be/HumOxofyGyY
+الدرس العاشر (الجزء التاني): https://youtu.be/SX68imz9PnE
+الجزء التاني من الدرس الحداشر: https://youtu.be/8aDnX2-rO1o
+
+لو الدرس نفعك، اشترك في القناة، وشكراً ليك

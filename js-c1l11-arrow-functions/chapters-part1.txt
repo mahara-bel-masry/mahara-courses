@@ -1,0 +1,18 @@
+# الثواني	الوقت	عنوان الفصل
+0	00:00	مقدمة الدرس
+68	01:08	شكل الـarrow
+212	03:32	الرجوع بكائن
+327	05:27	this المعجمية
+465	07:45	سلسلة الـarrow
+558	09:18	arrow كـmethod على كائن
+665	11:05	call وapply وbind على الـarrow
+785	13:05	الـarrow مش constructor
+881	14:41	الـarguments والـrest
+982	16:22	الـarrow مش hoisted
+1069	17:49	class وhandler بيفقد this
+1154	19:14	field بـarrow في الـclass
+1219	20:19	arrow على الـprototype
+1296	21:36	emitter وhandlers
+1389	23:09	async وawait وthis
+1462	24:22	إصلاح this بالـarrow
+1540	25:40	إمتى الـarrow مش مناسبة
