@@ -1,0 +1,136 @@
+# run_log.txt: تشغيل حقيقي لكل ملف مثال بـ node (v22.23.5)
+$ node builtinchain.cjs
+true
+true
+null
+true true
+true false
+true
+3
+true
+
+$ node chaindepth.cjs
+own 0
+toString 1
+far 3
+missing -1
+push 1
+keys-own 3
+forin 0,1,2
+
+$ node classugar.cjs
+function
+true
+false
+true
+قط بيتكلم
+true
+true
+تاني
+
+$ node constructorfix.cjs
+true
+Circle
+false
+true
+
+$ node create.cjs
+0
+3
+-1
+true
+
+$ node ctorproto.cjs
+الأول
+كتاب: الأول
+true
+false
+true
+true
+
+$ node extendschain.cjs
+أساس: ورقة / مستوى 3
+true
+true
+true
+true true true
+false
+
+$ node inherit.cjs
+شكل: دائرة
+28
+true
+true
+true true
+true
+
+$ node instancecheck.cjs
+true true true
+true
+true
+true
+false
+
+$ node lookup.cjs
+الابن أساسي
+true
+false
+true
+
+$ node nullproto.cjs
+null
+undefined
+false
+TypeError
+true
+
+$ node owncheck.cjs
+[ 'b' ]
+[ 'b' ]
+b,a
+true false false
+
+$ node pollution.cjs
+false true
+false
+متسرب
+a,extra
+false
+false
+
+$ node protobasic.cjs
+true
+function
+true
+true
+
+$ node protovsproto.cjs
+object
+true
+false
+true
+true
+true
+true
+
+$ node shadow.cjs
+أزرق أحمر
+أحمر
+false
+10
+
+$ node sharedmethod.cjs
+1 11
+true
+false false
+[ 'count' ]
+
+$ node toolsproto.cjs
+true
+false
+[ 'own' ]
+[ 'constructor', 'kind' ]
+[ 'own' ]
+false
+true
+

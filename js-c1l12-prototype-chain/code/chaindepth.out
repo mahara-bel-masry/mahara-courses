@@ -1,0 +1,7 @@
+own 0
+toString 1
+far 3
+missing -1
+push 1
+keys-own 3
+forin 0,1,2
