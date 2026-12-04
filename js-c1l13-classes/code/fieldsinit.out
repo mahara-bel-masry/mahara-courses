@@ -1,0 +1,6 @@
+[ 'id', 'tag' ]
+true false
+true false
+[ 'constructor', 'show' ]
+tag7
+TypeError

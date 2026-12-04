@@ -1,0 +1,87 @@
+=== callwithoutnew.cjs
+TypeError Class constructor User cannot be invoked without 'new'
+TypeError
+عمر true
+سلمى
+=== classexpr.cjs
+Inner Inner
+undefined
+Anon
+root extra true
+true true
+=== classhoist.cjs
+function
+ReferenceError
+function
+ReferenceError
+=== classtypeof.cjs
+function
+true
+true
+[ 'constructor', 'sum' ]
+true
+[ 'x', 'y' ]
+Point 2
+=== classvsfn.cjs
+A1 B2
+[ 'n' ] [ 'n' ]
+true true
+function function
+true true
+true
+=== ctorreturn.cjs
+{ b: 2 } false
+Prim { a: 1 } true
+true false
+=== desugar.cjs
+8 8
+TypeError
+true true
+false
+=== enumerable.cjs
+[] [ 'm', 'n' ]
+[] [ 'm', 'n' ]
+[ 'constructor', 'm', 'n' ]
+false true true
+=== extendsbuiltin.cjs
+3 3 true
+true true
+true 6
+true
+true
+5
+=== fieldsinit.cjs
+[ 'id', 'tag' ]
+true false
+true false
+[ 'constructor', 'show' ]
+tag7
+TypeError
+=== initorder.cjs
+قبل super | حقل الأب | منشئ الأب | hook الابن، g = undefined | حقل الابن | بعد super
+=== newtarget.cjs
+Shape مجرد
+Circle Square
+true object
+=== openclass.cjs
+999
+1998
+غيرتها
+false
+TypeError
+=== staticmembers.cjs
+true 1
+true
+[ 'count' ] []
+undefined function
+false false
+1
+=== strictbody.cjs
+undefined global
+obj obj
+ReferenceError
+number
+=== superdetail.cjs
+AB make A ثم B
+ReferenceError
+ReferenceError
