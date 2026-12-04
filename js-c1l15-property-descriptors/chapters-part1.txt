@@ -1,0 +1,15 @@
+# الثواني	الوقت	عنوان الفصل
+0	00:00	مقدمة الدرس
+93	01:33	بطاقة الخاصية: getOwnPropertyDescriptor
+208	03:28	defineProperty: الافتراضي مقفول
+307	05:07	writable: ممنوع تتغير
+427	07:07	enumerable: تظهر ولا تتخبى
+546	09:06	configurable: القفل اللي ما بيتفتحش
+680	11:20	accessor property: get وset في كائن
+808	13:28	قيمة أو accessor، مش الاتنين
+922	15:22	preventExtensions وseal وfreeze
+1065	17:45	freeze سطحي: التجميد العميق
+1198	19:58	نسخ الـaccessor: assign مقابل defineProperties
+1331	22:11	defineProperties وObject.create مع البطاقات
+1455	24:15	خاصية موروثة مقفولة بتمنع الكتابة
+1575	26:15	setter موروث من الـprototype
