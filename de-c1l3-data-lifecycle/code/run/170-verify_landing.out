@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+before: {'orders_app.jsonl': True, 'orders_raw.csv': True}
+after one appended line: {'orders_app.jsonl': True, 'orders_raw.csv': False}
+after restore: {'orders_app.jsonl': True, 'orders_raw.csv': True}

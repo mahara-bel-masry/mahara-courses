@@ -1,0 +1,27 @@
+[
+  {
+    "product_id": "BAG",
+    "orders": 10,
+    "revenue": 8550.0
+  },
+  {
+    "product_id": "MOUSE",
+    "orders": 7,
+    "revenue": 4750.0
+  },
+  {
+    "product_id": "LAMP",
+    "orders": 11,
+    "revenue": 4500.0
+  },
+  {
+    "product_id": "NOTE",
+    "orders": 6,
+    "revenue": 525.0
+  },
+  {
+    "product_id": "PEN",
+    "orders": 8,
+    "revenue": 380.0
+  }
+]

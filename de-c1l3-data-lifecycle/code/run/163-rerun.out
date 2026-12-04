@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+first : (42, 11, 18705.0)
+second: (42, 11, 18705.0) | same: True
+process run again on the same db: (42, 11, 18705.0) | same: True
