@@ -1,0 +1,103 @@
+# run_log.txt: تشغيل حقيقي لكل ملف مثال بـ node (v22.23.5)
+$ node applybasic.cjs
+أحمد من الإسكندرية بيشتغل محاسب
+9
+-Infinity
+أحمد من طنطا بيشتغل undefined
+
+$ node bindbasic.cjs
+أهلا سلمى
+false
+أهلا سلمى
+أهلا كريم
+
+$ node bindnew.cjs
+1 2
+true
+true
+undefined
+
+$ node bindonce.cjs
+1
+1
+1
+1
+
+$ node bindpartial.cjs
+550
+570.0000000000001
+1
+3
+
+$ node borrow.cjs
+false
+[ 'a', 'b', 'c' ]
+[ 'A', 'B', 'C' ]
+a-b-c
+[object Array]
+[object Null]
+
+$ node boundname.cjs
+greet 3
+bound greet 3
+bound bound greet 2
+false
+function
+
+$ node callbackfix.cjs
+TypeError
+2
+4
+6
+
+$ node callbasic.cjs
+أحمد من القاهرة بيشتغل مهندس
+منى من الفيوم بيشتغل مدرسة
+function
+1
+
+$ node callvsapply.cjs
+106
+106
+1001,2,3undefinedundefined
+NaN
+106
+
+$ node nullthis.cjs
+object null
+undefined undefined
+number 5
+string hi
+boolean true
+number
+
+$ node polyfillbind.cjs
+13
+16
+true
+ bound add
+
+$ node removebind.cjs
+false
+false
+true
+1
+
+$ node spreadvsapply.cjs
+8
+8
+100
+x1
+x1
+
+$ node thisdefaults.cjs
+ثابت
+object
+تاني
+object
+
+$ node thisloss.cjs
+أهلا سلمى
+TypeError: Cannot read properties of undefined (reading 'name')
+أهلا سلمى
+

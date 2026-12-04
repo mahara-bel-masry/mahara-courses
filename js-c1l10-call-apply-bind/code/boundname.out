@@ -1,0 +1,5 @@
+greet 3
+bound greet 3
+bound bound greet 2
+false
+function
