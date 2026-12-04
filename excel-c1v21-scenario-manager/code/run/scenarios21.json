@@ -1,0 +1,52 @@
+{
+ "scenarios": {
+  "best": {
+   "rate": 0.05,
+   "months": 300,
+   "payment_lo": -1461.47510376995,
+   "payment_py": -1461.4751037699505,
+   "payment_diff": 4.547473508864641e-13,
+   "total_lo": 438442.531130985,
+   "total_py": 438442.5311309851
+  },
+  "base": {
+   "rate": 0.05,
+   "months": 240,
+   "payment_lo": -1649.88934804164,
+   "payment_py": -1649.8893480416468,
+   "payment_diff": 6.821210263296962e-12,
+   "total_lo": 395973.4435299936,
+   "total_py": 395973.4435299952
+  },
+  "worst": {
+   "rate": 0.07,
+   "months": 180,
+   "payment_lo": -2247.07067713107,
+   "payment_py": -2247.0706771310624,
+   "payment_diff": 7.73070496506989e-12,
+   "total_lo": 404472.7218835926,
+   "total_py": 404472.72188359126
+  }
+ },
+ "monthly_gap_best_minus_worst": 785.5955733611202,
+ "total_gap_best_minus_worst": 33969.809247392404,
+ "page_example_profits": {
+  "worst_profit": 36800,
+  "best_profit": 124000
+ },
+ "rounded": {
+  "payments": {
+   "best": -1461.48,
+   "base": -1649.89,
+   "worst": -2247.07
+  },
+  "totals": {
+   "best": 438442.53,
+   "base": 395973.44,
+   "worst": 404472.72
+  },
+  "monthly_gap": 785.6,
+  "total_gap": 33969.81
+ },
+ "max_payment_diff_lo_py": 7.73070496506989e-12
+}
