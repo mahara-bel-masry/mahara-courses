@@ -1,0 +1,13 @@
+python 3.13.18 | sqlite 3.53.1
+extract: rows read = 8
+transform: good = 5 | rejected = 3
+  rejected 3003 -> unknown product_id | customer 'CC' | product 'lamp' | date '2026-11-03'
+  rejected 3004 -> bad number or date | customer 'CD' | product 'MOUSE' | date '28/11/2026'
+  rejected 3006 -> unknown product_id | customer 'CF' | product 'Bag' | date '2026-11-05'
+load: rows in table = 5
+customers in table: [' CB ', 'CA', 'CB', 'CE']
+report: revenue by product
+  BAG 1 orders 450.0
+  NOTE 2 orders 175.0
+  PEN 2 orders 120.0
+check: rows read 8 = good 5 + rejected 3 -> True
