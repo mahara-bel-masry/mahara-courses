@@ -1,0 +1,3 @@
+{ value: 7, writable: false, enumerable: false, configurable: false }
+{ value: 'x', writable: true, enumerable: true, configurable: true }
+[ 'name' ] 7

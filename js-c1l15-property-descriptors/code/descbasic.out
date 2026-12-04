@@ -1,0 +1,4 @@
+{ value: 'Ali', writable: true, enumerable: true, configurable: true }
+undefined
+[ 'name', 'age' ]
+true true true

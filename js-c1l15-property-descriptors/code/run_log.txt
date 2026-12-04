@@ -1,0 +1,82 @@
+=== accessorprop.cjs
+25
+[ 'get', 'set', 'enumerable', 'configurable' ]
+function function true true
+[ '_t', 'temp' ]
+=== arraylength.cjs
+{ value: 3, writable: true, enumerable: false, configurable: false }
+[ 1 ]
+TypeError
+[ 1 ] [ '0' ]
+=== builtindesc.cjs
+{
+  value: 3.141592653589793,
+  writable: false,
+  enumerable: false,
+  configurable: false
+}
+false
+true false true
+{ value: {}, writable: false, enumerable: false, configurable: false }
+=== configurablefalse.cjs
+TypeError
+false
+false
+true
+false
+2
+=== copyaccessors.cjs
+2 2
+undefined
+function
+20 10
+=== datavsaccessor.cjs
+TypeError
+9 [ 'get', 'set', 'enumerable', 'configurable' ]
+TypeError
+=== deepfreeze.cjs
+true [ 1, 2, 3 ]
+TypeError
+true
+=== definedefaults.cjs
+{ value: 7, writable: false, enumerable: false, configurable: false }
+{ value: 'x', writable: true, enumerable: true, configurable: true }
+[ 'name' ] 7
+=== definemany.cjs
+[ 'id', 'label' ]
+L1 s
+T [ 'tag' ] false
+=== descbasic.cjs
+{ value: 'Ali', writable: true, enumerable: true, configurable: true }
+undefined
+[ 'name', 'age' ]
+true true true
+=== enumerablefalse.cjs
+[ 'a' ] {"a":1}
+for in a
+{ a: 1 }
+[ 'a', 'hid' ]
+2 true false
+=== freezeseal.cjs
+TypeError ok ok
+TypeError ok TypeError
+TypeError TypeError TypeError
+true true false
+=== inheritedsetter.cjs
+happy none
+false true
+[ '_m' ]
+=== inheritedwrite.cjs
+TypeError
+1 false
+2 true 1
+=== lazygetter.cjs
+[ 10, 20, 30 ] true 1
+false
+true
+=== writablefalse.cjs
+TypeError
+3.14
+false
+false
+true

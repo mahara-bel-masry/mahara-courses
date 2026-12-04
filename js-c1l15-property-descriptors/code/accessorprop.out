@@ -1,0 +1,4 @@
+25
+[ 'get', 'set', 'enumerable', 'configurable' ]
+function function true true
+[ '_t', 'temp' ]
