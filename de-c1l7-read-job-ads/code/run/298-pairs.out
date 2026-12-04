@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-Python + SQL: 41
-Data modeling + SQL: 40
-Data modeling + Python: 35
-Airflow + Python: 30
-Airflow + SQL: 30
-SQL + Spark / PySpark: 30
-SQL and Python together: 41 | SQL without Python: 6 | Python without SQL: 2
-ads naming 0, 1, 2, 3 of AWS, Azure, GCP: [5, 26, 7, 15]

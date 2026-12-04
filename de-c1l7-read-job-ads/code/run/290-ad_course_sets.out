@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-courses touched per ad: fewest 3 | most 12
-ads per number of courses: {3: 2, 4: 4, 5: 4, 6: 3, 7: 12, 8: 7, 9: 7, 10: 8, 11: 3, 12: 3}
-Junior: from 4 to 12 courses
-Mid: from 4 to 12 courses
-Senior: from 3 to 11 courses
-set [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] appears in 3 ads
-set [2, 3, 6, 7, 8, 9, 10, 11, 12] appears in 2 ads
-distinct course sets: 47 of 53 ads
