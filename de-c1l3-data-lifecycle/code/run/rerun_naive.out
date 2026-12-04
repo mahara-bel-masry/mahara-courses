@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+before: 41 raw csv rows, 18705.0 revenue
+after a naive second load: 82 raw csv rows, 37410.0 revenue
+distinct order_id in lines: 40 | lines: 84

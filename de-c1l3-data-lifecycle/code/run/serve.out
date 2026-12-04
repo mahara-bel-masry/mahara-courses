@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+  ('BAG', 10, 8550.0)
+  ('MOUSE', 7, 4750.0)
+  ('LAMP', 11, 4500.0)
+  ('NOTE', 6, 525.0)
+  ('PEN', 8, 380.0)
+total revenue: 18705.0
+json file reads back: 5 products | first: {'product_id': 'BAG', 'orders': 10, 'revenue': 8550.0}
+csv lines: 6

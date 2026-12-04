@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+load 1 -> lines_safe: 42 rows, revenue 18705.0
+load 2 -> lines_safe: 42 rows, revenue 18705.0
+load 3 -> lines_safe: 42 rows, revenue 18705.0
+lines (source): 42
