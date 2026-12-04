@@ -1,0 +1,4 @@
+python 3.10.12 | sqlite 3.37.2
+invented ad added: | 54 | Egypt | Junior | 1 | 2026-11 | SQL, Python, Rust | https://example.invalid/invented-ad |
+AssertionError: 54
+exit code: 1

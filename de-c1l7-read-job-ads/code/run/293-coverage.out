@@ -1,0 +1,26 @@
+python 3.13.18 | sqlite 3.53.1
+ads where every keyword has a course: 21 of 53
+  Junior: 5 of 12
+  Mid: 7 of 18
+  Senior: 5 of 17
+keywords with no course, ads naming each:
+  Snowflake: 17
+  Scala / Java: 12
+  Kubernetes: 9
+  Terraform: 7
+  Flink: 5
+  NoSQL: 5
+keyword mentions: 605 | with a course: 550 | without: 55
+ads naming at least one keyword taught in course:
+  course 2: 43
+  course 3: 47
+  course 5: 23
+  course 6: 38
+  course 7: 45
+  course 8: 43
+  course 9: 36
+  course 10: 48
+  course 11: 35
+  course 12: 22
+  course 13: 18
+  course 14: 14

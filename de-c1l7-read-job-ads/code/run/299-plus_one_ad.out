@@ -1,0 +1,7 @@
+python 3.10.12 | sqlite 3.37.2
+invented ad added: | 54 | Egypt | Junior | 1 | 2026-11 | SQL, Python | https://example.invalid/invented-ad |
+ads read: 54 | keywords in the published table: 28
+levels: {'Junior': 13, 'Mid': 18, 'unstated': 6, 'Senior': 17}
+regions: {'Gulf': 22, 'Egypt': 23, 'Other/remote': 9}
+ads that show a date: 27 | show no date: 27
+keywords whose recount equals the published count: 26 of 28
