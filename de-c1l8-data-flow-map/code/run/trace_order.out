@@ -1,0 +1,26 @@
+python 3.13.18 | sqlite 3.53.1
+order 1:
+  raw_orders (line_no, customer, product, qty, date): (2, 'C037', 'MOUSE', '4', '2026-11-12')
+  clean_orders: [('C037', 'MOUSE', 4, '2026-11-12')]
+  rejects (line_no, reason): []
+  raw_payments amount: [('1005',)]
+  payment_check (expected, paid, status): [(1000, 1005, 'amount_differs')]
+order 201:
+  raw_orders (line_no, customer, product, qty, date): (202, 'C237', 'NOTE', '4', '2026-11-28')
+  clean_orders: [('C237', 'NOTE', 4, '2026-11-28')]
+  rejects (line_no, reason): []
+  raw_payments amount: [('145',)]
+  payment_check (expected, paid, status): [(140, 145, 'amount_differs')]
+order 250:
+  raw_orders (line_no, customer, product, qty, date): (251, 'C250', 'PEN', '3', '2026-11-07')
+  raw_orders (line_no, customer, product, qty, date): (252, 'C250', 'PEN', '3', '2026-11-07')
+  clean_orders: [('C250', 'PEN', 3, '2026-11-07')]
+  rejects (line_no, reason): [(252, 'duplicate')]
+  raw_payments amount: []
+  payment_check (expected, paid, status): [(60, None, 'no_payment')]
+order 400:
+  raw_orders (line_no, customer, product, qty, date): (402, 'C100', 'PEN', 'two', '2026-11-05')
+  clean_orders: []
+  rejects (line_no, reason): [(402, 'bad_qty')]
+  raw_payments amount: []
+  payment_check (expected, paid, status): []

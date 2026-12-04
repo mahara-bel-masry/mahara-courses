@@ -1,0 +1,12 @@
+python 3.13.18 | sqlite 3.53.1
+daily_revenue days: 28 | orders: 1986 | revenue: 576720
+first three days: [('2026-11-01', 71, 8250), ('2026-11-02', 71, 16060), ('2026-11-03', 71, 24660)]
+top_products (product, units, revenue):
+  ('MOUSE', 1002, 250500)
+  ('LAMP', 665, 119700)
+  ('BAG', 658, 98700)
+  ('MUG', 1000, 60000)
+  ('NOTE', 988, 34580)
+  ('PEN', 662, 13240)
+payment_check by status: [('amount_differs', 10), ('no_payment', 32), ('ok', 1944)]
+first amount_differs (order, expected, paid): [(1, 1000, 1005), (201, 140, 145)]

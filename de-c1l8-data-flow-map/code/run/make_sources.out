@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+web_orders.csv rows: 2008 | distinct order ids: 2000
+payments.jsonl rows: 1960 | products.csv rows: 6
+planted: duplicates 8 | unknown product 6 | word qty 5 | bad date 4 | unpaid 40

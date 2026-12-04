@@ -1,0 +1,10 @@
+python 3.13.18 | sqlite 3.53.1
+distinct customers in raw_orders: 300
+distinct customers in clean_orders: 300
+customers whose every order was rejected: 0
+orders per customer in clean_orders, smallest and largest: (4, 7)
+top three customers by revenue (customer, orders, revenue):
+  ('C001', 7, 7000)
+  ('C013', 7, 7000)
+  ('C025', 7, 7000)
+customer ids that do not look like C and three digits: 0

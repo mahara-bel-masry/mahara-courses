@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+duplicate rule always first; the other three tried in all six orders
+  qty/product/date | kept 1986 | {'bad_date': 3, 'bad_qty': 5, 'duplicate': 8, 'unknown_product': 6}
+  qty/date/product | kept 1986 | {'bad_date': 3, 'bad_qty': 5, 'duplicate': 8, 'unknown_product': 6}
+  product/qty/date | kept 1986 | {'bad_date': 3, 'bad_qty': 5, 'duplicate': 8, 'unknown_product': 6}
+  product/date/qty | kept 1986 | {'bad_date': 4, 'bad_qty': 4, 'duplicate': 8, 'unknown_product': 6}
+  date/qty/product | kept 1986 | {'bad_date': 4, 'bad_qty': 4, 'duplicate': 8, 'unknown_product': 6}
+  date/product/qty | kept 1986 | {'bad_date': 4, 'bad_qty': 4, 'duplicate': 8, 'unknown_product': 6}

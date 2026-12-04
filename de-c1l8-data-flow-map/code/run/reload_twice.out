@@ -1,0 +1,6 @@
+python 3.13.18 | sqlite 3.53.1
+after the first load (raw_orders rows, revenue): (2008, 576720)
+after the second load, same files: (2008, 576720) | same: True
+naive append of the same rows: raw_orders rows: 4016
+after clean on the doubled table: clean rows 1986 | rejected 2030 | revenue 576720
+rejected as duplicate now: 2016

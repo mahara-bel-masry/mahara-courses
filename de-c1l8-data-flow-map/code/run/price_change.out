@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+original prices: revenue 576720 | units 4975
+  payment_check: [('amount_differs', 10), ('no_payment', 32), ('ok', 1944)]
+MUG price 60 -> 65: revenue 581720 | units 4975
+  payment_check: [('amount_differs', 340), ('no_payment', 32), ('ok', 1614)]
+revenue difference: 5000
+old orders were re-priced: the table keeps no price at order time

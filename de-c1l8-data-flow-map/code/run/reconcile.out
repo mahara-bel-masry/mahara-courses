@@ -1,0 +1,12 @@
+python 3.13.18 | sqlite 3.53.1
+source -> raw orders: 2008 -> 2008 | equal: True
+source -> raw payments: 1960 -> 1960 | equal: True
+source -> raw products: 6 -> 6 | equal: True
+raw_orders -> clean_orders + rejects: 2008 -> 1986 + 22 | equal: True
+clean_orders -> daily_revenue orders: 1986 -> 1986 | equal: True
+clean_orders units -> top_products units: 4975 -> 4975
+clean_orders -> payment_check rows: 1986 -> 1986 | equal: True
+raw_payments -> paid rows + payments of rejected orders: 1960 -> 1954 + 6
+  equal: True
+revenue the owner reads: 576720
+revenue of rejected rows with a valid qty and product (not counted): 1810

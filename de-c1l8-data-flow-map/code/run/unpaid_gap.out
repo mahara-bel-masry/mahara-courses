@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+order ids in raw_orders with no payment line: 40
+  of them in payment_check as no_payment: 32
+  of them among rejected order ids: 12 [250, 400, 500, 750, 800, 1000, 1200, 1250, 1500, 1600, 1750, 2000]
+  neither: 0
+rejected order ids that do have a payment: 6 [333, 666, 999, 1332, 1665, 1998]
+rejected duplicates whose first copy was kept: 4 ['250', '750', '1250', '1750']
+  of them with no payment line: ['250', '750', '1250', '1750']

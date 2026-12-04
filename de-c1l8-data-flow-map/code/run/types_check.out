@@ -1,0 +1,13 @@
+python 3.13.18 | sqlite 3.53.1
+typeof price in raw_products: [('text',)]
+typeof qty in raw_orders: [('text',)]
+typeof qty in clean_orders: [('integer',)]
+'4' * '250' in SQL: 1000 | typeof: integer
+'two' * '250' in SQL: 0
+'1005' = 1005 in SQL: 0 | '1005' = '1005': 1
+raw_payments amount typeof: [('text',)]
+revenue if the word qty rows were not rejected (qty counted as zero): 0
+clean_orders joined to raw_payments, with CAST: 1954 | without CAST: 1954
+typeof order_id in raw_payments: [('text',)]
+INTEGER column, insert 'two': no error | stored typeof: text
+python int('two'): invalid literal for int() with base 10: 'two'

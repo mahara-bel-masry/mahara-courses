@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+fix one, header checked first: raw_orders rows after the stop: 2008 (the old load survived)
+same break if the drop came first: raw_orders table still exists: False
+fix two, sanity check on the broken copy: clean rows 0 of 2008 raw | sane: False -> serve skipped
+same check on the good data: clean rows 1986 of 2008 raw | sane: True -> serve would run
+fix three, pre-flight check: missing ['payments.jsonl'] -> stopped before touching the tables
+raw_orders rows after the guarded stop: 2008

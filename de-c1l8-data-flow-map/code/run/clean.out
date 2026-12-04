@@ -1,0 +1,10 @@
+python 3.13.18 | sqlite 3.53.1
+raw rows: 2008 | clean rows: 1986 | rejected rows: 22 | clean + rejected equals raw: True
+rejects by reason: [('bad_date', 3), ('bad_qty', 5), ('duplicate', 8), ('unknown_product', 6)]
+first rejects (line_no, order_id, reason):
+  (252, '250', 'duplicate')
+  (335, '333', 'unknown_product')
+  (402, '400', 'bad_qty')
+  (502, '500', 'bad_date')
+distinct order ids in clean_orders: 1986
+orders rejected for a reason other than duplicate: 14

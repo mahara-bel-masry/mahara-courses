@@ -1,0 +1,29 @@
+python 3.13.18 | sqlite 3.53.1
+nodes: 12 | edges: 14
+edges that point at an unknown node: 0
+source      : web_orders.csv, payments.jsonl, products.csv
+raw table   : raw_orders, raw_payments, raw_products
+clean table : clean_orders, rejects
+served table: daily_revenue, top_products, payment_check
+reader      : owner
+step load_raw:
+  web_orders.csv -> raw_orders
+  payments.jsonl -> raw_payments
+  products.csv -> raw_products
+step clean:
+  raw_orders -> clean_orders
+  raw_orders -> rejects
+step serve:
+  clean_orders -> daily_revenue
+  clean_orders -> top_products
+  clean_orders -> payment_check
+  raw_payments -> payment_check
+  raw_products -> daily_revenue
+  raw_products -> top_products
+step read:
+  daily_revenue -> owner
+  top_products -> owner
+  payment_check -> owner
+non-source nodes with no incoming edge: []
+nodes with no outgoing edge, other than the reader: ['rejects']
+wrote run/flow.mmd with 15 lines

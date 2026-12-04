@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+clean_orders   run one 28a00ff24e75  1986 rows | run two 28a00ff24e75  1986 rows | same: True
+rejects        run one 3acecf69ade8    22 rows | run two 3acecf69ade8    22 rows | same: True
+daily_revenue  run one d3c57251aa33    28 rows | run two d3c57251aa33    28 rows | same: True
+top_products   run one 451c3a891ba1     6 rows | run two 451c3a891ba1     6 rows | same: True
+payment_check  run one 56b98c6580a4  1986 rows | run two 56b98c6580a4  1986 rows | same: True
+tables identical across two runs: 5 of 5

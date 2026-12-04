@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+order 1 was paid 1005 in one line; the copy splits it into 500 and 505
+payment_check rows now: 1987 (clean orders: 1986 )
+rows for order 1: [(1, 1000, 500, 'amount_differs'), (1, 1000, 505, 'amount_differs')]
+reconcile-style check, payment_check rows equal clean orders: False

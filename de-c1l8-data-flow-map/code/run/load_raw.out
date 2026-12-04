@@ -1,0 +1,6 @@
+python 3.13.18 | sqlite 3.53.1
+raw_orders rows: 2008
+raw_payments rows: 1960
+raw_products rows: 6
+first raw order row: (2, '1', 'C037', 'MOUSE', '4', '2026-11-12')
+typeof qty in raw_orders: [('text',)]

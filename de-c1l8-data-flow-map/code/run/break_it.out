@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+before the break: raw_orders rows 2008
+break one, renamed column: stopped | columns got: ['order_id', 'customer_id', 'product_id', 'quantity', 'order
+after the stop: raw_orders rows 2008 (the old load is still there)
+break two, dates d/m/y: clean rows 0 
+  | rejects by reason [('bad_date', 1989), ('bad_qty', 5), ('duplicate', 8), ('unknown_product', 6)]
+no stop; raw = clean + rejected still holds: True
+break three, missing file stops at: FileNotFoundError payments.jsonl

@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+map before: nodes 12 edges 14 | map after: nodes 15 edges 18
+edges that point at an unknown node: 0
+refund lines: 4
+refunds that match a clean order: 3
+refunds with no clean order (order, amount): [('5000', '35')]
+revenue 576720 - matched refunds 190 = net 576530

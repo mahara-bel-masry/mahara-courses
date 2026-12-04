@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+days with a valid-looking date: 28
+raw rows on those days: 2000 | clean: 1986 | rejected: 14
+day with the most rejected rows: ('2026-11-19', 72, 70, 2)
+days with no rejected row: 16
+first three days (day, raw, clean, rejected):
+  ('2026-11-01', 71, 71, 0)
+  ('2026-11-02', 71, 71, 0)
+  ('2026-11-03', 72, 71, 1)
+raw rows whose date text is not in the valid-looking pattern: 8
+revenue per day, smallest and largest: (7770, 33120)

@@ -1,0 +1,15 @@
+flowchart LR
+  web_orders_csv -->|load_raw| raw_orders
+  payments_jsonl -->|load_raw| raw_payments
+  products_csv -->|load_raw| raw_products
+  raw_orders -->|clean| clean_orders
+  raw_orders -->|clean| rejects
+  clean_orders -->|serve| daily_revenue
+  clean_orders -->|serve| top_products
+  clean_orders -->|serve| payment_check
+  raw_payments -->|serve| payment_check
+  raw_products -->|serve| daily_revenue
+  raw_products -->|serve| top_products
+  daily_revenue -->|read| owner
+  top_products -->|read| owner
+  payment_check -->|read| owner

@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+qty values among bad_qty rejects: [('two', 5)]
+bad_qty rows a word-to-number rule could fix: 5
+revenue those rows would add, if their dates were valid too: 1100
+of those rows, how many also have a bad date: 1
+unknown_product rows by product text: [('XYZ', 6)]
+duplicate rows identical to the row they repeat: 8

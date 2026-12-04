@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+daily_revenue for 2026-11-03 (orders, revenue): (71, 24660)
+raw lines behind it: 71 | first line 19 | last line 1986
+sum of qty * price over those lines: 24660 | equals daily_revenue: True
+first three lines (line_no, order, product, qty, price):
+  (19, '18', 'BAG', '3', '150')
+  (47, '46', 'PEN', '3', '20')
+  (75, '74', 'LAMP', '3', '180')
+same day, rows in rejects: 1
