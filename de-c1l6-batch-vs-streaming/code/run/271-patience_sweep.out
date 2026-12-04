@@ -1,7 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-patience | dropped | revenue lost | seconds from window end to its result, windows 0 to 4
-       0 |      25 |         7810 | [2, 2, 2, 2, 2]
-      30 |       4 |          600 | [32, 32, 32, 32, 32]
-     120 |       4 |          600 | [120, 120, 120, 120, 120]
-     220 |       0 |            0 | [221, 221, 221, 221, 221]
-     330 |       0 |            0 | [332, 332, 332, 332, 332]

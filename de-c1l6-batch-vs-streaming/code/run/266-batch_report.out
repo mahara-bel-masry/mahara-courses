@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-window 0: events from second 0 to 599 revenue 161085
-window 1: events from second 600 to 1199 revenue 158290
-window 2: events from second 1200 to 1799 revenue 157695
-window 3: events from second 1800 to 2399 revenue 158895
-window 4: events from second 2400 to 2999 revenue 157995
-window 5: events from second 3000 to 3599 revenue 158540
-batch total: 952500 | events read: 3000
-the report can only be made after the last arrival, second 3720
