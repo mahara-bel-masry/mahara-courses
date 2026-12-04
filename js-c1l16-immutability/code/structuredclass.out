@@ -1,0 +1,3 @@
+{ name: 'Ali' } false undefined
+true undefined
+[ 'name' ]
