@@ -1,0 +1,4 @@
+[Function: inner]
+2 4
+boom inside
+at fail (/tmp/l7/src/debugscope.cjs:14:9)
