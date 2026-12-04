@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+before: csv bytes 31351 | parquet bytes 6778
+line ending of the csv DuckDB wrote: b'21\n'
+after append with the default csv writer: b'1\r\n'
+read_csv raises: InvalidInputException | Invalid Input Error: Error when sniffing file "run/app/a.csv". It was not possible to automatically detect the CSV parsing dialect
+same append with lineterminator newline, rows: 1001
+parquet files: ['a.parquet', 'b.parquet'] | rows over both: 1001
+a.parquet bytes unchanged: 6778

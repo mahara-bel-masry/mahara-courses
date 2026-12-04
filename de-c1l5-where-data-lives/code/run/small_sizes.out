@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+data/orders_raw.csv               1385 bytes
+run/small/o.jsonl                 5180 bytes
+run/small/o_snappy.parquet        1629 bytes
+run/small/o_zstd.parquet          1560 bytes
+rows in each: 41 41
