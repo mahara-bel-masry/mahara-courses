@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+clock 632: window 0 closed with revenue 161085
+clock 1232: window 1 closed with revenue 158140
+clock 1832: window 2 closed with revenue 157545
+clock 2432: window 3 closed with revenue 158745
+clock 3032: window 4 closed with revenue 157845
+clock 3720: window 5 closed with revenue 158540
+stream total: 951900 | dropped as late: 4 | first dropped ids: [2500, 1900, 1300, 700]
+dropped revenue: 600
+dropped events (id, event_time, arrival): [(2500, 1100, 1320), (1900, 1700, 1920), (1300, 2300, 2520), (700, 2900, 3120)]
+events with delay 120 s or more: 30 | of them counted anyway: 26

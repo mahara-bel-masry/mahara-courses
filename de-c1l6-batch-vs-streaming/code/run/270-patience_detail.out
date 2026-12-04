@@ -1,0 +1,29 @@
+python 3.13.18 | sqlite 3.53.1
+patience 30: dropped 4
+   id 2500 window 1 second in window 500 delay 220
+   id 1900 window 2 second in window 500 delay 220
+   id 1300 window 3 second in window 500 delay 220
+   id 700 window 4 second in window 500 delay 220
+patience 120: dropped 4
+   id 2500 window 1 second in window 500 delay 220
+   id 1900 window 2 second in window 500 delay 220
+   id 1300 window 3 second in window 500 delay 220
+   id 700 window 4 second in window 500 delay 220
+patience 220: dropped 0
+patience 221: dropped 0
+all events with delay 220 under patience 120: id, window, second in window, dropped?
+   id 2900 window 1 second 100 dropped False
+   id 2700 window 1 second 300 dropped False
+   id 2500 window 1 second 500 dropped True
+   id 2300 window 2 second 100 dropped False
+   id 2100 window 2 second 300 dropped False
+   id 1900 window 2 second 500 dropped True
+   id 1700 window 3 second 100 dropped False
+   id 1500 window 3 second 300 dropped False
+   id 1300 window 3 second 500 dropped True
+   id 1100 window 4 second 100 dropped False
+   id  900 window 4 second 300 dropped False
+   id  700 window 4 second 500 dropped True
+   id  500 window 5 second 100 dropped False
+   id  300 window 5 second 300 dropped False
+   id  100 window 5 second 500 dropped False

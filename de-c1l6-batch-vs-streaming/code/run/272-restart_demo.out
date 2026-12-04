@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+first run read 1200 events, total 380890 then stopped
+restart from the beginning: reads 3000 events, adds to the old total -> 1333390 (real total is 952500)
+restart from saved position 1200 : reads 1800 events, adds -> 952500
+distinct ids: 3000 | events counted twice in the restart-from-beginning case: 1200

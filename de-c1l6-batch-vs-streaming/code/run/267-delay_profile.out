@@ -1,0 +1,10 @@
+python 3.13.18 | sqlite 3.53.1
+events: 3000 | smallest delay: 2 | largest delay: 220
+delays under 120 s: 2970 | largest of them: 10
+  under 11 s: 2970
+  120 to 219 s: 15
+  220 to 319 s: 15
+events later than 30 s: 30
+events later than 120 s: 15
+events later than 220 s: 0
+events later than 330 s: 0
