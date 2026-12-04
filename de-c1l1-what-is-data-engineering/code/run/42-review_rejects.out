@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+rejected rows in file = 5
+reason: bad number or date | count 2
+   order 1021 | customer 'CB' | product PEN | qty '1' | price '20.0' | date '2026-13-40'
+   order 1031 | customer 'CD' | product PEN | qty '1' | price 'abc' | date '2026-11-19'
+reason: duplicate order_id | count 1
+   order 1004 | customer 'CC' | product LAMP | qty '1' | price '180.0' | date '2026-11-10'
+reason: missing customer_id | count 1
+   order 1007 | customer '' | product MOUSE | qty '1' | price '250.0' | date '2026-11-03'
+reason: qty not positive | count 1
+   order 1014 | customer 'CB' | product NOTE | qty '-2' | price '35.0' | date '2026-11-03'

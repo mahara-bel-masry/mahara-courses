@@ -1,0 +1,19 @@
+python 3.13.18 | sqlite 3.53.1
+q1: orders and revenue per customer
+  CD 7 3970.0
+  CB 6 3395.0
+  CF 2 2350.0
+  CH 5 2040.0
+  CA 4 1600.0
+  CE 3 1310.0
+  CC 4 1150.0
+  CI 2 760.0
+  CG 3 490.0
+q2: the three busiest days by number of orders
+  2026-11-14 4
+  2026-11-01 3
+  2026-11-16 3
+q3: average order value overall
+  474.03
+q4: dates covered
+  2026-11-01 2026-11-28
