@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+after batch 1 of 30 | events so far 100 | total so far 31730
+after batch 2 of 30 | events so far 200 | total so far 65115
+after batch 30 of 30 | events so far 3000 | total so far 952500
+micro-batch final total: 952500 | per window: {0: 161085, 1: 158290, 2: 157695, 3: 158895, 4: 157995, 5: 158540}

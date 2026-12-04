@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+events: 3000 | late events (delay 120 s or more): 30
+first three in arrival order: [(862, 2, 5), (1724, 4, 8), (2231, 1, 8)]
+total revenue of all events: 952500

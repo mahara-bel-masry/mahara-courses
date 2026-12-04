@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+window | events by event time | events by arrival | revenue by event time | revenue by arrival
+     0 |                  506 |               503 |                161085 |             159595
+     1 |                  499 |               496 |                158290 |             157460
+     2 |                  499 |               500 |                157695 |             158790
+     3 |                  498 |               497 |                158895 |             158420
+     4 |                  499 |               500 |                157995 |             158125
+     5 |                  499 |               498 |                158540 |             158745
+     6 |                    0 |                 6 |                     0 |               1365
+events that land in a different window by arrival: 31
+totals: 952500 952500
