@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+ads with a years number: 43 | without: 10
+smallest: 0 | largest: 10
+ads per years value: {0: 1, 1: 2, 2: 7, 3: 14, 4: 4, 5: 7, 6: 2, 7: 2, 8: 2, 10: 2}
+Junior: 10 ads with years, from 0 to 2
+Mid: 18 ads with years, from 3 to 4
+Senior: 15 ads with years, from 5 to 10
+unstated ads with a years number: 0

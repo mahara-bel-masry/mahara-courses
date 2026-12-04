@@ -1,0 +1,40 @@
+python 3.13.18 | sqlite 3.53.1
+ad 10: Egypt, Junior, years asked 2, 5 keywords
+   Data modeling                      -> course 7
+   AWS                                -> course 10
+   ETL / ELT                          -> course 6
+   Python                             -> course 2
+   SQL                                -> course 3
+   no course: none
+ad 2: Gulf, Mid, years asked 3, 8 keywords
+   Data modeling                      -> course 7
+   Data quality / governance / lineage -> course 8
+   AWS                                -> course 10
+   LLM / AI / ML words                -> course 13
+   Airflow                            -> course 8
+   Python                             -> course 2
+   SQL                                -> course 3
+   dbt                                -> course 11
+   no course: none
+ad 4: Egypt, Mid, years asked 4, 20 keywords
+   Data modeling                      -> course 7
+   Data quality / governance / lineage -> course 8
+   Fabric / Synapse / Data Factory    -> course 10
+   Iceberg / Delta / Hudi             -> course 11
+   LLM / AI / ML words                -> course 13
+   Spark / PySpark                    -> course 9
+   Databricks                         -> course 11
+   Kubernetes                         -> course none
+   ETL / ELT                          -> course 6
+   Snowflake                          -> course none
+   Power BI                           -> course 14
+   Airflow                            -> course 8
+   Python                             -> course 2
+   Docker                             -> course 5
+   Azure                              -> course 10
+   CI/CD                              -> course 12
+   Kafka                              -> course 9
+   SQL                                -> course 3
+   dbt                                -> course 11
+   Git                                -> course 5
+   no course: ['Kubernetes', 'Snowflake']
