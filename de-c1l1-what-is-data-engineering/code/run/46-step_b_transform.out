@@ -1,6 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-good = 36 | rejected = 5
-  missing customer_id 1
-  qty not positive 1
-  bad number or date 2
-  duplicate order_id 1

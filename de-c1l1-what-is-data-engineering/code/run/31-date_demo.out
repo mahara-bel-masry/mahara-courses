@@ -1,5 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-ISO text sorted      : ['2026-11-02', '2026-11-14', '2026-11-28']
-day/month text sorted: ['02/11/2026', '05/12/2025', '14/11/2026', '28/11/2026']
-day/month parsed then sorted: ['05/12/2025', '02/11/2026', '14/11/2026', '28/11/2026']
-fromisoformat on day/month text -> ValueError: Invalid isoformat string: '28/11/2026'

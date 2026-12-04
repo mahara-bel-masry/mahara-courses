@@ -1,4 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-skip 1021 -> bad number or date
-skip 1031 -> bad number or date
-PEN orders 7 | PEN revenue 320.0
