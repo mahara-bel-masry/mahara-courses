@@ -1,0 +1,16 @@
+python 3.13.18 | sqlite 3.53.1
+average price per product, two ways:
+  BAG | average of the price column 450.0 | revenue divided by units 450.0
+  LAMP | average of the price column 180.0 | revenue divided by units 180.0
+  MOUSE | average of the price column 250.0 | revenue divided by units 250.0
+  NOTE | average of the price column 35.0 | revenue divided by units 35.0
+  PEN | average of the price column 20.0 | revenue divided by units 20.0
+units sold per product: BAG 17 | LAMP 23 | MOUSE 18 | NOTE 13 | PEN 16
+orders per customer, rows vs distinct days:
+  CD | order rows 7 | distinct order days 7
+  CB | order rows 6 | distinct order days 6
+  CH | order rows 5 | distinct order days 5
+  CA | order rows 4 | distinct order days 4
+a join that doubles revenue: orders joined to a lookup with a repeated product row
+  BAG revenue direct = 7650.0
+  BAG revenue after the join = 15300.0

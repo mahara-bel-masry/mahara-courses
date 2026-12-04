@@ -1,0 +1,12 @@
+python 3.13.18 | sqlite 3.53.1
+database: run/careless.db
+q1 total revenue and orders: (17445.0, 40)
+q2 top product by revenue: ('BAG', 7650.0)
+q3 revenue by week number (strftime %W, week starts Monday):
+  week None 1 orders 20.0
+  week 43 3 orders 1870.0
+  week 44 10 orders 1755.0
+  week 45 11 orders 6590.0
+  week 46 7 orders 2720.0
+  week 47 8 orders 4490.0
+q4 customers with a blank id: 1 | rows with qty <= 0: 1
