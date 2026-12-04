@@ -1,0 +1,3 @@
+ReferenceError Cannot access 'name' before initialization
+inner
+outer
