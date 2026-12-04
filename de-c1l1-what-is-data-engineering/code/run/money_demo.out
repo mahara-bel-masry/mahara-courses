@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+float 0.1 + 0.2 = 0.30000000000000004 | equals 0.3 ? False
+adding 0.1 ten times in a loop as float = 0.9999999999999999 | equals 1.0 ? False
+built-in sum() of ten 0.1 floats = 1.0 (sum is more careful than a plain loop in this Python)
+same with Decimal = 1.0 | equals 1 ? True
+same in whole cents = 100 cents
+our report used ROUND(..., 2) on prices that are whole numbers, so it was not hit by this

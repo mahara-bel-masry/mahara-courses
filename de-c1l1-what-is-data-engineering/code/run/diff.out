@@ -1,0 +1,3 @@
+python 3.13.18 | sqlite 3.53.1
+$ diff run/pipeline_run1.out run/pipeline_run2.out
+exit code: 0

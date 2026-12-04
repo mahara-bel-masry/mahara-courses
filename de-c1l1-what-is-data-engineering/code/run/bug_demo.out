@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+good rows = 38
+load stopped: IntegrityError - UNIQUE constraint failed: orders.order_id
+rows in table after the failure = 37
