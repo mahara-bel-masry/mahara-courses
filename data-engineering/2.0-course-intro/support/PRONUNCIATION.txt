@@ -1,0 +1,57 @@
+DE Course 2 intro v2 - جدول النطق (مولّد من make_spoken.py). مفيش أرقام لاتينية في المنطوق.
+Python	بايثون
+Data	داتا
+Engineer	إنجينير
+Engineering	إنجينيرينج
+venv	في إن في
+pip	بيب
+uv	يو في
+script	سكريبت
+str	إس تي آر
+methods	ميثودز
+split	سبليت
+strip	ستريب
+replace	ريبليس
+f-strings	إف سترينجز
+lists	ليستس
+dicts	ديكتس
+sets	سيتس
+tuples	تابلز
+functions	فانكشنز
+modules	موديولز
+CSV	سي إس في
+JSON	جيسون
+Excel	إكسل
+Parquet	باركيه
+parsing	بارسينج
+time	تايم
+zones	زونز
+classes	كلاسز
+dataclasses	داتا كلاسز
+typing	تايبينج
+pipelines	بايب لاينز
+generators	جنريترز
+iterators	إيتريترز
+context	كونتكست
+managers	مانجرز
+REST	ريست
+API	إيه بي آي
+APIs	إيه بي آيز
+requests	ريكوستس
+pagination	باجينيشن
+retries	ريتريز
+timeouts	تايم أوتس
+pandas	باندا
+merges	ميرجز
+merge	ميرج
+groupby	جروب باي
+pivot	بيفوت
+melt	ميلت
+dtypes	دي تايبس
+logging	لوجينج
+pytest	باي تيست
+ETL	إي تي إل
+run	ران
+R	آر
+GitHub	جيت هاب
+README	ريدمي

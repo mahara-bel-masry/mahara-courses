@@ -1,0 +1,557 @@
+# lab test logs, 2026-11-28. Raw command and output per test (Spark progress bars removed).
+# Lab runtime = /tmp/t313 (uv venv, CPython 3.13.18) plus Temurin JDK 21.0.13.1 for Spark and Kafka. /downloads/venv313 (Python 3.13.18, SQLite 3.53.1, pandas 3.1.1) is for pure sqlite3 and pandas labs (logs/06).
+# Spark 500 MB test needed -Djdk.lang.Process.launchMechanism=VFORK (without it the parquet write failed with a spawn-helper error, first attempt in this sandbox). Machine: 1 CPU, 2 GB RAM, driver memory 1g.
+# Airflow dags test: run and both tasks succeed; a MissingGreenlet traceback prints at process exit (cleanup noise, seen in 03b).
+
+################ logs/00-env.log
+$ which python
+/tmp/t313/bin/python
+$ python -V
+Python 3.13.18
+$ python -c sqlite3.sqlite_version
+3.53.1
+$ ls -l /tmp/t313/bin/python (what it points to)
+lrwxrwxrwx 1 sandbox sandbox 81 Nov 28 15:19 /tmp/t313/bin/python -> /home/sandbox/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin/python3.13
+$ cat /tmp/t313/pyvenv.cfg
+home = /home/sandbox/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin
+implementation = CPython
+uv = 0.13.8
+version_info = 3.13
+include-system-site-packages = false
+$ java -version (JAVA_HOME env)
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+$ uv pip list (selected)
+apache-airflow                           3.4.0
+apache-airflow-core                      3.4.0
+dbt-adapters                             1.24.6
+dbt-common                               1.39.0
+dbt-core                                 1.12.7
+dbt-core-experimental-parser             2.0.11
+dbt-duckdb                               1.11.1
+dbt-extractor                            0.6.0
+dbt-protos                               1.0.615
+deltalake                                1.7.0
+duckdb                                   2.0.1
+great-expectations                       1.25.0
+kafka-python                             3.0.13
+numpy                                    2.5.5
+pandas                                   3.1.1
+pyarrow                                  26.0.1
+pyspark                                  4.3.0
+
+################ logs/06-venv313.log
+$ /downloads/venv313/bin/python -V
+Python 3.13.18
+sqlite 3.53.1 pandas 3.1.1
+$ system python3 (NOT used)
+Python 3.10.12
+
+################ logs/01-duckdb-ge-delta.log
+python 3.13.18
+duckdb 2.0.1
+[(42, 'ok')]
+great_expectations 1.25.0
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 6615.62it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 5084.00it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 6710.89it/s]Calculating Metrics:  30%|███       | 3/10 [00:00
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 9788.34it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 7403.89it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 9518.09it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:
+unique id success: False | not-null amount success: False
+deltalake 1.7.0
+version now 1 rows now 3
+version 0 rows 2
+exit=0
+
+################ logs/02-dbt-duckdb.log
+$ dbt --version
+Core:
+  - installed: 1.12.7
+  - latest:    1.12.7 - Up to date!
+
+Plugins:
+  - duckdb: 1.11.1 - Up to date!
+
+
+[0m13:32:15  dbt v2 is available, and is the default for new installations. This is dbt Core v1.
+          New project - install v2: https://docs.getdbt.com/docs/local/install-dbt?utm_source=dbt-cli
+          Existing v1 project - upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2?utm_source=dbt-cli
+$ dbt run --profiles-dir .
+[0m13:32:18  Concurrency: 1 threads (target='dev')
+[0m13:32:18  
+[0m13:32:19  1 of 2 START sql view model main.orders ........................................ [RUN]
+[0m13:32:19  1 of 2 OK created sql view model main.orders ................................... [[32mOK[0m in 0.07s]
+[0m13:32:19  2 of 2 START sql view model main.orders_total .................................. [RUN]
+[0m13:32:19  2 of 2 OK created sql view model main.orders_total ............................. [[32mOK[0m in 0.02s]
+[0m13:32:19  
+[0m13:32:19  Finished running 2 view models in 0 hours 0 minutes and 0.20 seconds (0.20s).
+[0m13:32:19  
+[0m13:32:19  [32mCompleted successfully[0m
+[0m13:32:19  
+[0m13:32:19  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+$ dbt test --profiles-dir .
+[0m13:32:22  2 of 2 START test unique_orders_id ............................................. [RUN]
+[0m13:32:22  2 of 2 PASS unique_orders_id ................................................... [[32mPASS[0m in 0.02s]
+[0m13:32:22  
+[0m13:32:22  Finished running 2 data tests in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m13:32:22  
+[0m13:32:22  [32mCompleted successfully[0m
+[0m13:32:22  
+[0m13:32:22  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+$ select from result
+[(Decimal('30.0'),)]
+
+################ logs/03-airflow.log
+$ airflow version
+3.4.0
+$ airflow db migrate
+2026-11-28T13:32:25.868825Z [info     ] Will assume non-transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-28T13:32:25.893633Z [info     ] Context impl SQLiteImpl.       [alembic.runtime.migration] loc=migration.py:205
+2026-11-28T13:32:25.893808Z [info     ] Will assume non-transactional DDL. [alembic.runtime.migration] loc=migration.py:208
+2026-11-28T13:32:26.150109Z [info     ] Database migration done!       [airflow.cli.commands.db_command] loc=db_command.py:152
+$ airflow dags test t
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 372, in _close_connection
+    self._dialect.do_close(connection)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 960, in do_close
+    dbapi_connection.close()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 225, in close
+    self._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/connectors/asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/connectors/asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 213, in close
+    await_(self._connection.close())
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/util/concurrency.py", line 161, in await_
+    raise exc.MissingGreenlet(
+    ...<2 lines>...
+    )
+sqlalchemy.exc.MissingGreenlet: greenlet_spawn has not been called; can't call await_() here. Was IO attempted in an unexpected place? (Background on this error at: https://sqlalche.me/e/21/xd2s)
+
+################ logs/03b-airflow-dagstest-full.log
+2026-11-28T13:32:43.371101Z [warning  ] Could not import graphviz. Rendering graph to the graphical format will not be possible. 
+You might need to install the graphviz package and necessary system packages.
+Run `pip install graphviz` to attempt to install it. [py.warnings] category=UserWarning filename=/tmp/t313/lib/python3.13/site-packages/airflow/cli/commands/dag_command.py lineno=57
+2026-11-28T13:32:43.472349Z [info     ] DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-11-28T13:32:43.605334Z [info     ] Filling up the DagBag from /tmp/afh/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-11-28T13:32:43.648647Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:247
+2026-11-28T13:32:43.662438Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=None
+2026-11-28T13:32:43.662673Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:887 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-28T13:32:43.929266Z [info     ] DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-11-28T13:32:43.934252Z [info     ] Filling up the DagBag from /tmp/afh/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-11-28T13:32:43.940106Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:247
+2026-11-28T13:32:43.942266Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=None
+2026-11-28T13:32:43.942387Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:887 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-28T13:32:43.953351Z [info     ] creating dag run               [airflow.serialization.definitions.dag] loc=dag.py:655 logical_date=DateTime(2026, 11, 28, 13, 32, 43, 471557, tzinfo=Timezone('UTC')) partition_key=None run_after=DateTime(2026, 11, 28, 13, 32, 43, 929011, tzinfo=Timezone('UTC')) run_id=manual__2026-11-28T13:32:43.929011+00:00
+2026-11-28T13:32:44.015371Z [info     ] Created dag run.               [airflow.models.dagrun] dagrun=<DagRun t @ 2026-11-28 13:32:43.471557+00:00: manual__2026-11-28T13:32:43.929011+00:00, state:running, queued_at: None. run_type: manual> loc=dagrun.py:3104
+2026-11-28T13:32:44.076805Z [info     ] [DAG TEST] starting task_id=a map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-28T13:32:44.077281Z [info     ] [DAG TEST] running task <TaskInstance: t.a manual__2026-11-28T13:32:43.929011+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a2225b-b03d-7a05-b449-6fb9ae807079> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-28T13:32:44.610085Z [warning  ] Cadwyn 9.0 removed the changelog feature, so `changelog_url=None` does nothing. Remove this argument: Cadwyn 10.0 will raise a TypeError for it. [py.warnings] category=DeprecationWarning filename=/tmp/t313/lib/python3.13/site-packages/airflow/api_fastapi/execution_api/app.py lineno=313
+2026-11-28T13:32:47.586903Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-b322-725d-97bc-64db702a452b hostname=modal loc=task_instances.py:270 previous_state=queued ti_id=01a2225b-b03d-7a05-b449-6fb9ae807079
+2026-11-28T13:32:47.589619Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-b322-725d-97bc-64db702a452b loc=task_instances.py:307 rows_affected=1 ti_id=01a2225b-b03d-7a05-b449-6fb9ae807079
+2026-11-28T13:32:47.619938Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-be7d-74ff-98a5-f55d0cce0681 field_count=3 loc=task_instances.py:1375 ti_id=01a2225b-b03d-7a05-b449-6fb9ae807079
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:a
+Dag name:t
+2026-11-28T13:32:47.638020Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+2026-11-28T13:32:47.639253Z [info     ] Done. Returned value was: 3    [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-11-28T13:32:47.639360Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1674
+2026-11-28T13:32:47.639454Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2448 ti=RuntimeTaskInstance(id=UUID('01a2225b-b03d-7a05-b449-6fb9ae807079'), task_id='a', dag_id='t', run_id='manual__2026-11-28T13:32:43.929011+00:00', try_number=1, dag_version_id=UUID('01a22252-e6ce-7b3b-9ca0-ffb2863742ef'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), regio
+2026-11-28T13:32:47.670380Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-bea6-74e6-8901-02321177da31 loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a2225b-b03d-7a05-b449-6fb9ae807079
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): a>
+2026-11-28T13:32:47.673788Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-28T13:32:47.678824Z [info     ] [DAG TEST] end task task_id=a map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-28T13:32:47.683073Z [info     ] [DAG TEST] starting task_id=b map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-28T13:32:47.683190Z [info     ] [DAG TEST] running task <TaskInstance: t.b manual__2026-11-28T13:32:43.929011+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a2225b-b03e-7140-8e9d-6e0f6d3f3f85> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-28T13:32:47.692332Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-bec4-7f04-889d-366d86cfa483 hostname=modal loc=task_instances.py:270 previous_state=queued ti_id=01a2225b-b03e-7140-8e9d-6e0f6d3f3f85
+2026-11-28T13:32:47.693428Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-bec4-7f04-889d-366d86cfa483 loc=task_instances.py:307 rows_affected=1 ti_id=01a2225b-b03e-7140-8e9d-6e0f6d3f3f85
+2026-11-28T13:32:47.730323Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-beed-7288-85fc-a15e2a5dfe16 field_count=3 loc=task_instances.py:1375 ti_id=01a2225b-b03e-7140-8e9d-6e0f6d3f3f85
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:b
+Dag name:t
+2026-11-28T13:32:47.736054Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+got 3
+2026-11-28T13:32:47.736346Z [info     ] Done. Returned value was: None [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-11-28T13:32:47.736543Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1674
+2026-11-28T13:32:47.743729Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a2225b-bef9-7599-8c97-ac30214e2280 loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a2225b-b03e-7140-8e9d-6e0f6d3f3f85
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): b>
+2026-11-28T13:32:47.746793Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-28T13:32:47.750164Z [info     ] [DAG TEST] end task task_id=b map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-28T13:32:47.751654Z [info     ] Marking run <DagRun t @ 2026-11-28 13:32:43.471557+00:00: manual__2026-11-28T13:32:43.929011+00:00, state:running, queued_at: None. run_type: manual> successful [airflow.models.dagrun.DagRun] loc=dagrun.py:1381
+Dag run in success state
+Dag run start:2026-11-28 13:32:43.951754+00:00 end:2026-11-28 13:32:47.751743+00:00
+2026-11-28T13:32:47.752315Z [info     ] DagRun Finished: dag_id=t, logical_date=2026-11-28 13:32:43.471557+00:00, run_id=manual__2026-11-28T13:32:43.929011+00:00, run_start_date=2026-11-28 13:32:43.951754+00:00, run_end_date=2026-11-28 13:32:47.751743+00:00, run_duration=3.799989, state=success, run_type=manual, data_interval_start=2026-11-28 13:32:43.471557+00:00, data_interval_end=2026-11-28 13:
+2026-11-28T13:32:47.755779Z [error    ] Exception closing connection <AdaptedConnection <aiosqlite.core.Connection object at 0x7f8b4ae61550>> [sqlalchemy.pool.impl.AsyncAdaptedQueuePool] loc=base.py:389
+Traceback (most recent call last):
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 372, in _close_connection
+    self._dialect.do_close(connection)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 960, in do_close
+    dbapi_connection.close()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 225, in close
+    self._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/connectors/asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/connectors/asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/dialects/sqlite/aiosqlite.py", line 213, in close
+    await_(self._connection.close())
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/t313/lib/python3.13/site-packages/sqlalchemy/util/concurrency.py", line 161, in await_
+    raise exc.MissingGreenlet(
+    ...<2 lines>...
+    )
+sqlalchemy.exc.MissingGreenlet: greenlet_spawn has not been called; can't call await_() here. Was IO attempted in an unexpected place? (Background on this error at: https://sqlalche.me/e/21/xd2s)
+exit=0
+
+################ logs/04-spark-500mb.clean.log
+python 3.13.18
+JAVA_HOME /tmp/jdk21/jdk-21.0.13.1+2
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+file MB 500.2
+pyspark 4.3.0
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+spark 4.3.0
+
+
+                                                                                
+
+
+
+
+
+                                                                                
+
+
+
+
+
+                                                                                
+rows 13685000 read+count s 30.5
+
+
+
+
+
+                                                                                
+top3 [('p181', 94522316.29), ('p154', 94464109.1), ('p153', 94391454.45)] s 16.9
+
+
+
+
+
+                                                                                
+parquet written s 47.2
+196	/tmp/big500_parquet
+_SUCCESS
+month=2026-01
+month=2026-02
+/dev/root       504G   42G  463G   9% /
+               total        used        free      shared  buff/cache   available
+Mem:            1993        1148         109           0         735         639
+
+
+################ logs/05-kafka.log
+$ java -version
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+$ kafka-topics.sh --version
+4.4.0
+$ kafka-storage.sh format --standalone
+Bootstrap metadata: BootstrapMetadata(records=[ApiMessageAndVersion(FeatureLevelRecord(name='metadata.version', featureLevel=33) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='eligible.leader.replicas.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='group.version', featureLevel=1) at version 0), ApiMessageAndVersion(FeatureLevelRecord(name='share
+Formatting dynamic metadata voter directory /tmp/kraft-combined-logs with metadata.version 4.4-IV2.
+$ broker log line
+[2026-11-28 15:38:32,869] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
+$ kafka-topics.sh --create --topic orders
+Created topic orders.
+$ kafka-topics.sh --list
+orders
+$ console producer: printf "order-1\norder-2\n" | kafka-console-producer.sh
+$ console consumer --from-beginning --max-messages 2
+order-1
+order-2
+Processed a total of 2 messages
+$ kafka-python producer and consumer
+kafka-python 3.0.13
+sent 3
+received 5 ['order-1', 'order-2', 'py-order-0', 'py-order-1', 'py-order-2']
+$ uv pip install dbt (new env /tmp/dbtv2)
+Prepared 2 packages in 2.50s
+Installed 4 packages in 5ms
+ + dbt==2.0.13
+ + mashumaro==3.23
+ + msgpack==1.2.4
+ + typing-extensions==4.16.0
+$ dbt --version
+dbt 2.0.13
+$ dbt debug / run with the duckdb profile (project /tmp/dbtp)
+The database file was created with an newer version of DuckDB.
+
+Newer DuckDB version might introduce backward incompatible changes (possibly guarded by compatibility settings).
+See the storage page for migration strategy and more information: https://duckdb.org/internals/storage
+
+==================== Execution Summary =====================
+Finished 'run' with 1 error for target 'dev' [796ms]
+Processed: 2 models
+$ dbt run --profiles-dir p2 (fresh duckdb file t2.duckdb, dbt 2.0.13)
+       dbt 2.0.13
+   Loading p2/profiles.yml
+ Succeeded model main.orders (view) [1 of 2 in 0.02s]
+ Succeeded model main.orders_total (view) [2 of 2 in 0.01s]
+
+==================== Execution Summary =====================
+Finished 'run' successfully for target 'dev' [502ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+$ dbt test --profiles-dir p2
+       dbt 2.0.13
+   Loading p2/profiles.yml
+    Passed test  unique_orders_id [1 of 2 in 0.04s]
+    Passed test  not_null_orders_id [2 of 2 in 0.04s]
+
+==================== Execution Summary =====================
+Finished 'test' successfully for target 'dev' [410ms]
+Processed: 2 tests
+Summary: 2 total | 2 success
+$ uv pip install --dry-run -r requirements-lab.txt (resolves all pinned packages; not installed)
+Using Python 3.13.18 environment at: /tmp/t313
+Checked 179 packages in 117ms
+Would make no changes
+$ bash -n rebuild-lab.sh (syntax)
+syntax-ok
+$ archive kafka URL HEAD
+HTTP/1.1 200 OK
+$ sha256 of downloads used
+bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e  /tmp/jdk21.tgz
+5d46df16e8dbd228fed83c3e6fc4306916cf3d9156184a7fc2462e9ad9711a7d  /tmp/kafka.tgz
+
+################ logs/09-rebuild-clean-run.log (rebuild-lab.sh into /tmp/labclean, passing run)
+Using CPython 3.13.18
+Creating virtual environment at: venv
+Activate with: source venv/bin/activate
+Using Python 3.13.18 environment at: venv
+Resolved 179 packages in 66ms
+Installed 179 packages in 219ms
+ + a2wsgi==1.10.10
+ + agate==1.9.1
+ + aiosmtplib==5.1.3
+ + aiosqlite==0.22.1
+ + alembic==1.20.1
+ + altair==6.3.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + apache-airflow==3.4.0
+ + apache-airflow-core==3.4.0
+ + apache-airflow-providers-common-compat==1.23.1
+ + apache-airflow-providers-common-io==1.11.1
+ + apache-airflow-providers-common-sql==3.1.0
+ + apache-airflow-providers-smtp==3.2.2
+ + apache-airflow-providers-standard==1.22.0
+ + apache-airflow-task-sdk==1.4.0
+ + argcomplete==3.8.0
+ + arro3-core==0.9.1
+ + arrow==1.4.0
+ + asgiref==3.13.0
+ + attrs==26.1.0
+ + babel==2.19.0
+ + cachetools==8.0.3
+ + cadwyn==9.1.0
+ + cadwyn-core==9.1.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + colorama==0.4.6
+ + colorlog==6.12.0
+ + cron-descriptor==2.3.5
+ + croniter==7.0.0
+ + cryptography==50.0.2
+ + daff==1.4.2
+ + dbt-adapters==1.24.6
+ + dbt-common==1.39.0
+ + dbt-core==1.12.7
+ + dbt-core-experimental-parser==2.0.11
+ + dbt-duckdb==1.11.1
+ + dbt-extractor==0.6.0
+ + dbt-protos==1.0.615
+ + deepdiff==8.6.2
+ + deltalake==1.7.0
+ + deprecated==3.0.1
+ + dill==0.4.1
+ + dnspython==2.9.2
+ + duckdb==2.0.1
+ + email-validator==2.4.0
+ + fastapi==0.165.0
+ + fastapi-cli==0.0.34
+ + fsspec==2026.9.0
+ + googleapis-common-protos==1.76.0
+ + great-expectations==1.25.0
+ + greenback==1.3.0
+ + greenlet==3.5.6
+ + grpcio==1.85.4
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpcore2==2.16.2
+ + httptools==0.9.0
+ + httpx==0.29.0
+ + httpx2==2.16.2
+ + idna==3.20
+ + importlib-metadata==10.2.0
+ + isodate==0.7.2
+ + isoduration==20.11.0
+ + itsdangerous==2.2.0
+ + jdk4py==25.0.5.1
+ + jinja2==3.1.6
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kafka-python==3.0.13
+ + lazy-importer==0.1.0
+ + lazy-object-proxy==1.13.0
+ + leather==0.4.1
+ + libcst==1.9.0
+ + linkify-it-py==2.2.0
+ + lockfile==0.12.2
+ + mako==1.4.3
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + marshmallow==4.4.0
+ + mashumaro==3.17
+ + mdurl==0.1.2
+ + methodtools==0.4.7
+ + metricflow==0.214.0
+ + mistune==3.4.0
+ + more-itertools==10.8.0
+ + msgpack==1.2.4
+ + msgspec==0.22.0
+ + narwhals==2.29.0
+ + natsort==8.4.0
+ + networkx==3.7
+ + numpy==2.5.5
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-http-transport==0.66b2
+ + opentelemetry-exporter-otlp==1.45.2
+ + opentelemetry-exporter-otlp-common==0.66b2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-exporter-otlp-proto-grpc==1.45.2
+ + opentelemetry-exporter-otlp-proto-http==1.45.2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + orderly-set==5.5.0
+ + outcome==1.3.0.post0
+ + packaging==26.4
+ + pandas==3.1.1
+ + parsedatetime==2.6
+ + pathlib-abc==0.5.2
+ + pathspec==1.0.4
+ + pendulum==3.3.0
+ + pluggy==1.7.0
+ + protobuf==6.33.6
+ + psutil==7.2.2
+ + py4j==0.10.9.9
+ + pyarrow==26.0.1
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-extra-types==2.11.1
+ + pydantic-settings==2.16.3
+ + pygments==2.21.0
+ + pygtrie==2.6.2
+ + pyjwt==2.15.1
+ + pyparsing==3.3.3
+ + pyspark==4.3.0
+ + python-daemon==3.1.2
+ + python-dateutil==2.9.0.post0
+ + python-dotenv==1.2.4
+ + python-multipart==0.0.34
+ + python-slugify==9.2.0
+ + pytimeparse==1.1.10
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + pyyaml-ft==8.0.0
+ + rapidfuzz==3.14.6
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rich==15.0.0
+ + rich-argparse==1.8.0
+ + rich-toolkit==0.20.6
+ + rpds-py==2026.9.1
+ + ruamel-yaml==0.19.1
+ + scipy==1.18.1
+ + setproctitle==1.3.8
+ + shellingham==1.5.4
+ + six==1.17.0
+ + sniffio==1.3.1
+ + snowplow-tracker==1.1.0
+ + sqlalchemy==2.1.9
+ + sqlglot==30.35.0
+ + sqlparse==0.6.1
+ + starlette==1.10.0
+ + structlog==26.1.0
+ + svcs==26.2.0
+ + tabulate==0.10.0
+ + tenacity==9.2.1
+ + termcolor==3.3.0
+ + text-unidecode==1.3
+ + tqdm==4.70.1
+ + truststore==0.10.5
+ + typer==0.29.3
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + tzlocal==5.4.5
+ + universal-pathlib==0.3.11
+ + urllib3==2.8.0
+ + uuid6==2025.0.1
+ + uvicorn==0.55.0
+ + uvloop==0.23.0
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + wirerope==1.0.0
+ + wrapt==2.5.2
+ + zipp==4.1.2
+Using CPython 3.13.18
+Creating virtual environment at: venv-dbt2
+Activate with: source venv-dbt2/bin/activate
+Using Python 3.13.18 environment at: venv-dbt2
+Resolved 4 packages in 3ms
+Installed 4 packages in 2ms
+ + dbt==2.0.13
+ + mashumaro==3.23
+ + msgpack==1.2.4
+ + typing-extensions==4.16.0
+jdk21.tgz: OK
+openjdk version "21.0.13.1" 2026-11-17 LTS
+kafka.tgz: OK
+Python 3.13.18
+pyspark 4.3.0 duckdb 2.0.1
+3.4.0
+Core:
+  - installed: 1.12.7
+  - latest:    1.12.7 - Up to date!
+dbt 2.0.13
+rebuild done
