@@ -1,0 +1,90 @@
+# run_log.txt: تشغيل حقيقي لكل ملف مثال بـ node (v22.23.5)
+$ node arrowargs.cjs
+3
+object
+3
+خارجي
+
+$ node arrowfix.cjs
+[ '#a', '#b' ]
+[ '#a', '#b' ]
+TypeError
+[ '#a', '#b' ]
+
+$ node arrowhoist.cjs
+function
+ReferenceError
+decl expr
+decl expr
+
+$ node arrowlexical.cjs
+[ 'فريق: أحمد', 'فريق: منى' ]
+[ 'undefined: أحمد', 'undefined: منى' ]
+
+$ node arrowmethod.cjs
+أهلا سلمى
+object
+true
+0
+
+$ node arrownest.cjs
+خارج
+undefined
+
+$ node arrownew.cjs
+false undefined
+5
+TypeError: Arrow is not a constructor
+false true
+
+$ node arrowobject.cjs
+undefined
+undefined
+{ name: 'سلمى' }
+[ { id: 1, tag: 'x1' }, { id: 2, tag: 'x2' } ]
+[ undefined, undefined ]
+
+$ node arrowsyntax.cjs
+16 16 16
+5 0
+1 2 0
+function sqA sum
+
+$ node arrowtools.cjs
+object
+object
+object
+object
+1
+1
+
+$ node asyncarrow.cjs
+undefined
+[ 7, 8 ]
+
+$ node classbroken.cjs
+Cannot read properties of undefined (reading 'clicks')
+حفظ 1
+حفظ 2
+2
+
+$ node classfield.cjs
+TypeError
+1 2 2
+
+$ node emitter.cjs
+[ '>a', '>a' ]
+TypeError
+
+$ node protoarrow.cjs
+hi منى
+object
+true
+true true
+
+$ node whennot.cjs
+btn
+object
+نوع كلب
+كلب
+

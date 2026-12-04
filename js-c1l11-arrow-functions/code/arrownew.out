@@ -1,0 +1,4 @@
+false undefined
+5
+TypeError: Arrow is not a constructor
+false true
