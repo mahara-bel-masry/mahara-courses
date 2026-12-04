@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+etl first: ((36, 17065.0), 5) | second: ((36, 17065.0), 5) | same: True
+elt first: ((36, 17065.0), 5) | second: ((36, 17065.0), 5) | same: True

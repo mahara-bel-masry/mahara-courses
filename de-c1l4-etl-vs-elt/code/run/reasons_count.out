@@ -1,0 +1,6 @@
+python 3.13.18 | sqlite 3.53.1
+duckdb 1.5.6
+rejects per reason: [('bad number or date', 2), ('duplicate order_id', 1), ('missing customer_id', 1), ('qty not positive', 1)]
+rows with more than one problem at once (customer missing and qty not positive): 0
+rows where a row was rejected as duplicate but would have passed the other rules: 1
+rows rejected for a reason other than duplicate, with the same order_id as a later row: 0
