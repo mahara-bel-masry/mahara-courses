@@ -1,7 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-duckdb 1.5.6
-ignore_errors=true: rows, max qty: (25000, 1)
-store_rejects=true: rows kept: 25000
-reject_errors columns: ['scan_id', 'file_id', 'line', 'line_byte_position', 'byte_position', 'column_idx', 'column_name', 'error_type', 'csv_line', 'error_message']
-reject_errors rows: 1
-reject_errors, line, column, error type, text: [(25002, 'qty', 'CAST', '\n25001,two')]

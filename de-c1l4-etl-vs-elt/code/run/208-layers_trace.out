@@ -1,7 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-duckdb 1.5.6
-raw | columns: 7 | row: (32, '1031', 'CD', 'PEN', '1', 'abc', '2026-11-19')
-typed | columns: 7 | row: (32, 1031, 'CD', 'PEN', 1, None, datetime.date(2026, 11, 19))
-checked | columns: 8 | row: (32, 1031, 'CD', 'PEN', 1, None, datetime.date(2026, 11, 19), 'bad number or date')
-verdict | columns: 9 | row: (32, 1031, 'CD', 'PEN', 1, None, datetime.date(2026, 11, 19), 'bad number or date', 'bad number or date')
-rows per table: {'raw': 41, 'typed': 41, 'checked': 41, 'verdict': 41, 'orders': 36, 'rejects': 5}

@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-duckdb 1.5.6
-invented file rows: 25001
-duckdb default, COUNT(*): 25001 | qty type: BIGINT
-duckdb default, MAX(qty) raises: ConversionException | Conversion Error: CSV Error on Line: 25002
-   25001,two
-duckdb all_varchar rows: 25001 | bad qty after TRY_CAST: [('25001', 'two')]
-python int() without a check raises after 25000 rows: invalid literal for int() with base 10: 'two'
-rows kept in the list when it died: 25000 (a load step after the loop never ran)
