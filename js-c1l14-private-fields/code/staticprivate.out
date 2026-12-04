@@ -1,0 +1,4 @@
+10
+TypeError
+[ 'length', 'name', 'prototype', 'read' ]
+[ 'length', 'name', 'prototype' ]

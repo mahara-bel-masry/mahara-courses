@@ -1,0 +1,3 @@
+[ 'static' ]
+[ 'static', 'pub', 'priv', 'ctor' ]
+[ 'pub', 'priv', 'ctor', 'B own', 'B ctor' ]

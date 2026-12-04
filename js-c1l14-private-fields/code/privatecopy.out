@@ -1,0 +1,4 @@
+{"pub":1}
+{ pub: 1 }
+false [ 'pub' ]
+TypeError

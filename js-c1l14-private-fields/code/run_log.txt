@@ -1,0 +1,72 @@
+=== accessorvalidate.cjs
+RangeError bad
+30
+=== brandcheck.cjs
+true
+false
+false
+true
+TypeError
+=== closureprivate.cjs
+1 2 1
+false
+true
+=== getonly.cjs
+13
+TypeError
+13
+true false
+=== getset.cjs
+212
+[]
+function function false
+=== initorderpriv.cjs
+[ 'static' ]
+[ 'static', 'pub', 'priv', 'ctor' ]
+[ 'pub', 'priv', 'ctor', 'B own', 'B ctor' ]
+=== privateaccessor.cjs
+50
+0
+undefined
+=== privatebasic.cjs
+2
+undefined undefined
+[]
+SyntaxError
+=== privatecopy.cjs
+{"pub":1}
+{ pub: 1 }
+false [ 'pub' ]
+TypeError
+=== privateinherit.cjs
+1 2
+[]
+true
+=== privatemethods.cjs
+to:ali@x.com
+2 undefined
+[ 'constructor', 'send' ]
+=== privatenotproperty.cjs
+undefined
+false
+5
+TypeError
+true
+=== staticblock.cjs
+[ 'field', 'block1', 'block2' ]
+prod
+=== staticprivate.cjs
+10
+TypeError
+[ 'length', 'name', 'prototype', 'read' ]
+[ 'length', 'name', 'prototype' ]
+=== underscorevsprivate.cjs
+99 [ '_n' ]
+{"_n":99} {}
+[] []
+0
+0
+=== weakmapold.cjs
+1 1
+true { n: 1 }
+[] []
