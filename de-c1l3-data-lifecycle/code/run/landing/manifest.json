@@ -1,0 +1,12 @@
+{
+  "orders_app.jsonl": {
+    "bytes": 1284,
+    "lines": 10,
+    "sha256": "b3e850a6d5b9"
+  },
+  "orders_raw.csv": {
+    "bytes": 1385,
+    "lines": 42,
+    "sha256": "0b465dfbdca6"
+  }
+}
