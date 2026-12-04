@@ -1,4 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-q5 customers with revenue above 2000: [('CD', 3970.0), ('CB', 3395.0), ('CF', 2350.0), ('CH', 2040.0)]
-their share of total revenue = 68.9 percent
-customers in table = 9

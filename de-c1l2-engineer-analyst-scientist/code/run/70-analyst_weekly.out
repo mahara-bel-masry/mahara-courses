@@ -1,9 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-week | revenue | days with orders | change from the week before | running total
-  43 1870.0 1 None 1870.0
-  44 1575.0 7 -295.0 3445.0
-  45 6410.0 6 4835.0 9855.0
-  46 2720.0 4 -3690.0 12575.0
-  47 4490.0 5 1770.0 17065.0
-customers in clean table = 9 | customers in careless table = 10
-careless customer ids: ['', 'CA', 'CB', 'CC', 'CD', 'CE', 'CF', 'CG', 'CH', 'CI']

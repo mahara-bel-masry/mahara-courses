@@ -1,7 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-days = 28 | days with no orders = 5 | mean daily revenue = 609.46
-tested on 14 days (day 15 to day 28)
-  mean of the last 7 days | average absolute error = 568.37
-  yesterday repeated | average absolute error = 508.57
-  mean of all earlier days | average absolute error = 539.17
-average absolute distance of a day from the overall mean = 539.74

@@ -1,6 +1,0 @@
-python 3.13.18 | sqlite 3.53.1
-weekly revenue (week 43 dropped): [1575.0, 6410.0, 2720.0, 4490.0]
-memorising model, tested on weeks it saw: errors = [0.0, 0.0, 0.0, 0.0]
-memorising model on the next week: it has no answer (week index 4 not in memory)
-straight line, trained on the first 3 weeks, tested on the same weeks: errors = [1420.83, -2841.67, 1420.83]
-straight line on the week it did not see: error = 223.33
