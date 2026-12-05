@@ -1,0 +1,12 @@
+'use strict';
+const { CONFIGS, OPS } = require('./data.cjs');
+const { build, run } = require('./check.cjs');
+const { words } = require('./words.cjs');
+console.log('سطر الادعاء: الرمز مابيظهرش في المفاتيح العادية وبيتقرا بالرمز نفسه');
+const b = build(CONFIGS[0]);
+console.log('عدد المفاتيح العادية: ' + words(Object.keys(b.target).length));
+console.log('عدد الرموز في الكائن: ' + words(Object.getOwnPropertySymbols(b.target).length));
+const r = run(CONFIGS[0], OPS[1]);
+console.log('قراءة الرمز: ' + (r.value === 'داخلي' ? 'آه' : 'لأ'));
+const locked = run(CONFIGS[3], OPS[3]);
+console.log('الكتابة على المقفول اترفضت: ' + (locked.ok === false ? 'آه' : 'لأ'));
