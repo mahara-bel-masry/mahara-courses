@@ -1,4 +1,0 @@
-error name: AggregateError
-is aggregate: true
-errors count: 2
-errors messages: mirror one failed>mirror two failed
