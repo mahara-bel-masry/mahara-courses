@@ -1,0 +1,4 @@
+name Error
+message boom
+received 0
+exit 1
