@@ -1,0 +1,20 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/env_probe.py
+python 3.13.18 | sqlite 3.53.1
+python version  : 3.13.18
+inside a venv   : False
+venv folder name: (none)
+[exit 0]
+$ .venv/bin/python script/env_probe.py
+python 3.13.18 | sqlite 3.53.1
+python version  : 3.13.18
+inside a venv   : True
+venv folder name: .venv
+[exit 0]
+$ bash -c "source .venv/bin/activate && which python && python script/env_probe.py && deactivate"
+~/de21/.venv/bin/python
+python 3.13.18 | sqlite 3.53.1
+python version  : 3.13.18
+inside a venv   : True
+venv folder name: .venv
+[exit 0]

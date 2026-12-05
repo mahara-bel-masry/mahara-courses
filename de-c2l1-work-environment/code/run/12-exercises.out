@@ -1,0 +1,16 @@
+python 3.13.18 | sqlite 3.53.1
+$ bash script/exercise_solutions.sh
+--- exercise 1: a venv named .venv-ex, then show it is isolated
+python 3.13.18 | sqlite 3.53.1
+python version  : 3.13.18
+inside a venv   : True
+venv folder name: .venv-ex
+--- exercise 2: install a pinned older version, then upgrade it
+humanize==4.15.0
+humanize==4.17.0
+--- exercise 3: the first script on a second file
+python 3.13.18 | sqlite 3.53.1
+file: data/ex3.csv
+rows: 2
+total value: 74
+[exit 0]

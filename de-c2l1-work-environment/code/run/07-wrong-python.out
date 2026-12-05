@@ -1,0 +1,14 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3 script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+Traceback (most recent call last):
+  File "~/de21/script/check_import.py", line 4, in <module>
+    import humanize
+ModuleNotFoundError: No module named 'humanize'
+[exit 1]
+$ .venv/bin/python script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+humanize version: 4.17.0
+loaded from inside this environment: True
+1605000 -> 1,605,000
+[exit 0]

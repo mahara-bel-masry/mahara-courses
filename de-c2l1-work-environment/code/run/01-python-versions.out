@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3 -V
+Python 3.13.18
+[exit 0]
+$ python3.13 -V
+Python 3.13.18
+[exit 0]

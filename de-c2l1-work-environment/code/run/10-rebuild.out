@@ -1,0 +1,4 @@
+python 3.13.18 | sqlite 3.53.1
+$ bash script/rebuild.sh
+freeze identical
+[exit 0]

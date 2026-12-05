@@ -1,0 +1,24 @@
+python 3.13.18 | sqlite 3.53.1
+$ uv venv .venv-uv --python 3.13
+Using CPython 3.13.18
+Creating virtual environment at: .venv-uv
+Activate with: source .venv-uv/bin/activate
+[exit 0]
+$ uv pip install --python .venv-uv/bin/python -r requirements.txt
+Using Python 3.13.18 environment at: .venv-uv
+Resolved 1 package in N ms
+Installed 1 package in N ms
+ + humanize==4.17.0
+[exit 0]
+$ uv pip list --python .venv-uv/bin/python
+Using Python 3.13.18 environment at: .venv-uv
+Package  Version
+-------- -------
+humanize 4.17.0
+[exit 0]
+$ .venv-uv/bin/python script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+humanize version: 4.17.0
+loaded from inside this environment: True
+1605000 -> 1,605,000
+[exit 0]

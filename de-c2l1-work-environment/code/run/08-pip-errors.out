@@ -1,0 +1,35 @@
+python 3.13.18 | sqlite 3.53.1
+$ .venv/bin/python -m pip install humanise-not-a-package
+ERROR: Could not find a version that satisfies the requirement humanise-not-a-package (from versions: none)
+ERROR: No matching distribution found for humanise-not-a-package
+[exit 1]
+$ .venv/bin/python -m pip show humanize
+Name: humanize
+Version: 4.17.0
+Summary: Python humanize utilities
+Home-page: https://github.com/python-humanize/humanize
+Author: 
+Author-email: Jason Moiron <jmoiron@jmoiron.net>
+License-Expression: MIT
+Location: ~/de21/.venv/lib/python3.13/site-packages
+Requires: 
+Required-by: 
+[exit 0]
+$ .venv/bin/python -m pip uninstall -y humanize
+Found existing installation: humanize 4.17.0
+Uninstalling humanize-4.17.0:
+  Successfully uninstalled humanize-4.17.0
+[exit 0]
+$ .venv/bin/python script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+Traceback (most recent call last):
+  File "~/de21/script/check_import.py", line 4, in <module>
+    import humanize
+ModuleNotFoundError: No module named 'humanize'
+[exit 1]
+$ .venv/bin/python -m pip install -q -r requirements.txt && .venv/bin/python script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+humanize version: 4.17.0
+loaded from inside this environment: True
+1605000 -> 1,605,000
+[exit 0]

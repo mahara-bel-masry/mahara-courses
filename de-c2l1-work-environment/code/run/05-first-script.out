@@ -1,0 +1,25 @@
+python 3.13.18 | sqlite 3.53.1
+$ .venv/bin/python script/first_script.py
+python 3.13.18 | sqlite 3.53.1
+usage: python script/first_script.py <orders.csv>
+[exit 2]
+$ .venv/bin/python script/first_script.py data/orders_sample.csv
+python 3.13.18 | sqlite 3.53.1
+file: data/orders_sample.csv
+rows: 8
+total value: 1605
+[exit 0]
+$ .venv/bin/python script/first_script.py data/missing.csv
+python 3.13.18 | sqlite 3.53.1
+Traceback (most recent call last):
+  File "~/de21/script/first_script.py", line 9, in <module>
+    with open(sys.argv[1], newline="") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/missing.csv'
+[exit 1]
+$ (cd data && ../.venv/bin/python ../script/first_script.py orders_sample.csv)
+python 3.13.18 | sqlite 3.53.1
+file: orders_sample.csv
+rows: 8
+total value: 1605
+[exit 0]

@@ -1,0 +1,25 @@
+python 3.13.18 | sqlite 3.53.1
+$ mv .venv .venv-moved; ls .venv-moved/bin
+Activate.ps1
+activate
+activate.csh
+activate.fish
+pip
+pip3
+pip3.13
+python
+python3
+python3.13
+[exit 0]
+$ .venv-moved/bin/python -m pip --version
+pip 26.3 from ~/de21/.venv-moved/lib/python3.13/site-packages/pip (python 3.13)
+[exit 0]
+$ .venv-moved/bin/pip --version
+bash: .venv-moved/bin/pip: ~/de21/.venv/bin/python3.13: bad interpreter: No such file or directory
+[exit 126]
+$ .venv-moved/bin/python script/check_import.py
+python 3.13.18 | sqlite 3.53.1
+humanize version: 4.17.0
+loaded from inside this environment: True
+1605000 -> 1,605,000
+[exit 0]
