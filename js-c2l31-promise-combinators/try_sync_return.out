@@ -1,0 +1,3 @@
+try value: sync value
+is promise: true
+order value: before try>inside function>after try

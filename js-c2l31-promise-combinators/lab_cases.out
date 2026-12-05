@@ -1,0 +1,8 @@
+stage all: a>b
+stage all reject: b failed
+stage allSettled: fulfilled,rejected
+stage any: b
+stage any errors: 2
+stage race: fast
+stage race reject: early
+stage try throw: sync failure

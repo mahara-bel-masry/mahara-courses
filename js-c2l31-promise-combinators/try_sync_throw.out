@@ -1,0 +1,3 @@
+thrown outside: false
+is promise: true
+caught message: sync failure
