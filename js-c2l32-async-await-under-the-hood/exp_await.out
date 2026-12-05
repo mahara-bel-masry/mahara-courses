@@ -1,0 +1,4 @@
+sync start
+await one
+sync end
+await two
