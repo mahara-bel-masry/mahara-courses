@@ -1,0 +1,36 @@
+DE 1.3 — مقارنة التشغيلين (run1 مقابل run2)
+
+إيه الملف ده: نتيجة أمر المقارنة بين تشغيلين كاملين للفولدر. التشغيلين اتعملوا من نسختين نضاف من script وdata، بنفس الترتيب المكتوب في README، على نفس الجهاز: Python 3.10.12 وSQLite 3.37.2 (اللوجات المرفوعة في run/ اتعملت على 3.13.18 و3.53.1).
+الأمر: diff -r -x script -x data run1/ run2/
+النتيجة: صفر سطر فرق. كل ناتج التشغيلين متطابق بايت ببايت، وده سبب إن الملف كان فاضي في أول نسخة: مفيش فرق يتكتب.
+كل السكربتات الستاشر خلصت بكود خروج 0 في التشغيلين.
+
+الستاشر لوج، ونفس البصمة في التشغيلين:
+d3fa2f6805793af6f7e1e1e4a26dd7810230a166272304395a26337b73cf8929  collect.out
+00e636b7ae9d60daefe07e2413b28822f3afdd0951ac1c61200c34ccbd82848d  store.out
+babc8a8fa5e10fc7a86abfb66a4638fd7871625379c2fdfba824660c708faf66  process.out
+310e53340ef31de8b9e30330be5665817594888a99675ba1deaaf273ac6fd6ef  serve.out
+d97968982a13b9d02f90162e9e0b24c3cbeb71ab591730b3e9566f373a65382f  verify_landing.out
+3032206f3683246cdae2a3181c875298b3d8f7b2cc755d167adb2be4c07eab79  lifecycle_counts.out
+60159e3d3acac3de69645521c479e1adf704bb8c2a692ee37fe82f1715e4a039  rerun.out
+79536617d7eeea8aa0b58df0841af2403754e73abc9436009f0adfe295958848  json_pitfalls.out
+2abf3e664c4d699ed6265d72e7a1a67ecea0f490d574b9d039b0e6823e7436d3  sources_by_product.out
+2a5c9fb554c1d421748ffb09302dd5751c85e4b1d97a0de544e85607a6d47043  rerun_naive.out
+4fe715129242f7a8b7da952ed004a46613057084bbc831f04a5668123a15b64f  drift_demo.out
+7b829e24350c6f88a1a0eb37cd81446403963cd686d0ce01dbec1dea1b760aaa  lab_schema_check.out
+bd82b261f100e4f4f245220f95da4c512bc8f724954cf7b95f7d1cc433b5a116  lab_upsert.out
+20c58bd9f8f9710d9a3d26d271b8d5557bd2c2dc61fd5ac07e4d630c085b99d9  lab_reports.out
+17c95f21d008460da6f540dcc4de284a8407deaece77ae330ebffc0ffafe9253  lab_text_vs_int.out
+d7b5051371ac9c6ca44c0e769666a2a89cd8d6aa0dcca2c0483072c0bffd52de  lab_fix_loop.out
+
+الملفات اللي اتولدت في التشغيلين (run/landing والقواعد والـCSV)، ونفس البصمة في الاتنين:
+3469611935723b31eb4224742fe262f3d9e073f02d315a99b14e51022f8e439d  run/landing/manifest.json
+b3e850a6d5b987ef3724c1e2240797c480d5e9c48a806cf3eec96d4ed58acfa8  run/landing/orders_app.jsonl
+0b465dfbdca65b81007b1cd83091408fa193b7e85758d4d89412aeb1acc855eb  run/landing/orders_raw.csv
+5a5487b8270ffbb26a46b2650308c512312513ad25e60177b3d4e9f868865583  run/lifecycle.db
+acac82576503404b4659888879b766c50af7a4fd1b521d92d36c1e8c328c1009  run/lifecycle_copy.db
+eb63367517fbb616096cd7f8c697b132387d05231ebf328998711e010b973f5d  run/lifecycle_upsert.db
+0b465dfbdca65b81007b1cd83091408fa193b7e85758d4d89412aeb1acc855eb  run/orders_raw_backup.csv
+d1ba173ee2450988764dfae9120be3221dd86adfa3a6ec00ce00e8b00b98b1fd  run/orders_raw_fixed.csv
+400ad33d20d8966036aee22b151b81c4c34f75590a19eff39d34800c6b38f219  run/served_products.csv
+dbb493181aa3d324405721b473eda5fb67d1dbaba1cc26a09db9cddb75f71bc8  run/served_products.json
