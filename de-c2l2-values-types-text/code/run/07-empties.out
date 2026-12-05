@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/empties.py
+''     bool -> False
+' '    bool -> True
+'0'    bool -> True
+None   bool -> False
+0      bool -> False
+0.0    bool -> False
+[]     bool -> False
+name == '' -> True | name is None -> False | not name -> True
+[exit 0]

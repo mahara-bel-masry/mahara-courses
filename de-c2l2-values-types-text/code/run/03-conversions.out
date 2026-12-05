@@ -1,0 +1,14 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/conversions.py
+int('42') -> 42
+int('4.5') -> ValueError: invalid literal for int() with base 10: '4.5'
+int('12,5') -> ValueError: invalid literal for int() with base 10: '12,5'
+int(' 7 ') -> 7
+int('') -> ValueError: invalid literal for int() with base 10: ''
+int('abc') -> ValueError: invalid literal for int() with base 10: 'abc'
+float('4.5') -> 4.5
+int('1,200.00') -> ValueError: invalid literal for int() with base 10: '1,200.00'
+float('1,200.00') -> ValueError: could not convert string to float: '1,200.00'
+str(42) + '1' -> 421
+42 + '1' -> TypeError: unsupported operand type(s) for +: 'int' and 'str'
+[exit 0]

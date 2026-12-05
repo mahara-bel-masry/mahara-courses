@@ -1,0 +1,13 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/parse_orders.py data/raw_lines.txt
+1001 Ahmed Ali      Cairo        3 x   120.50 =    361.50
+1002 Sara Hassan    Giza         1 x    45.00 =     45.00
+1003 Mona Said      Alexandria   2 x 1,200.00 =  2,400.00
+1005 Laila Nour     Giza         5 x    19.99 =     99.95
+1007 Youssef Adel   Alexandria  10 x     7.50 =     75.00
+1008 Hala Samir     Giza         1 x   300.00 =    300.00
+good: 6 | bad: 2
+line 4: invalid literal for int() with base 10: 'x'
+line 6: empty name
+total: 3,281.45
+[exit 0]

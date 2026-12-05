@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/field_types.py
+raw parts: ['1002', 'SARA HASSAN', 'Giza', '1', '45']
+raw types: ['str', 'str', 'str', 'str', 'str']
+converted: (1002, 'SARA HASSAN', 'Giza', 1, 45.0)
+converted types: ['int', 'str', 'str', 'int', 'float']
+qty * price = 45.0 | type: float
+[exit 0]

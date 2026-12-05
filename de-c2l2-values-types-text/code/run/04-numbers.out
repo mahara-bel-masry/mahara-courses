@@ -1,0 +1,14 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/numbers_demo.py
+7 / 2  = 3.5
+7 // 2 = 3
+7 % 2  = 1
+type(7 / 2) = float
+0.1 + 0.2 = 0.30000000000000004
+0.1 + 0.2 == 0.3 -> False
+round(0.1 + 0.2, 2) == 0.3 -> True
+round(2.5) = 2 | round(3.5) = 4
+bool('False') -> True | bool('') -> False | bool(0) -> False
+None == 0 -> False | None is None -> True
+math.isclose(0.1 + 0.2, 0.3) -> True
+[exit 0]

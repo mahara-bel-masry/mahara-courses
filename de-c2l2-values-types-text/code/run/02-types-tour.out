@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/types_tour.py
+42         int
+3.5        float
+'42'       str
+True       bool
+None       NoneType
+[1, 2]     list
+(1, 2)     tuple
+{'a': 1}   dict
+[exit 0]

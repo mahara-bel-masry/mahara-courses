@@ -1,0 +1,12 @@
+python 3.13.18 | sqlite 3.53.1
+$ bash script/exercise_solutions.sh
+--- ex1: strip and title
+'Hala   Samir' 'Hala Samir'
+--- ex2: parse a price
+3600.0
+--- ex3: count bad lines in the second file
+2001 A              Cairo        1 x    10.00 =     10.00
+good: 1 | bad: 1
+line 2: invalid literal for int() with base 10: 'two'
+total: 10.00
+[exit 0]
