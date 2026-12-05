@@ -1,0 +1,16 @@
+kpi_sum|32850
+kpi_count|12
+kpi_avg|2737.5
+kpi_max|5000
+kpi_food_share|0.29071537290715
+pivot_numeric_default|Filter; / ; / Category;Sum - Amount / Food;9550 / Rent;20000 / Transport;3300 / Total Result;32850 / 
+pivot_text_default|Filter; / ; / Category;Sum - Note / Food; / Rent; / Transport; / Total Result; / 
+after_edit_before_refresh|Filter; / ; / Category;Sum - Amount / Food;9550 / Rent;20000 / Transport;3300 / Total Result;32850 / 
+after_refresh|Filter; / ; / Category;Sum - Amount / Food;9550 / Rent;21000 / Transport;3300 / Total Result;33850 / 
+kpi_sum_after_edit_no_refresh_needed|33850
+color_0|2046052,16777215
+color_1|16777215,16711680
+color_2|16777215,13421772
+color_3|16777215,0
+color_4|16777215,32768
+
