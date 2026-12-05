@@ -1,0 +1,5 @@
+ops=5 modes=4 table=20 tests=28 limits=4
+check-table=20=5*4
+check-tests=28=7*4
+top=M2 passed=7
+limits=4

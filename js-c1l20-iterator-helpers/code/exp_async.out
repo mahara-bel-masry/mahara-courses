@@ -1,0 +1,4 @@
+fromAsync items=10 sum=55 pulls=10
+forAwait items=10 sum=55 pulls=10
+syncSpread items=10 sum=55 pulls=10
+helperTake2 items=2 pulls=2
