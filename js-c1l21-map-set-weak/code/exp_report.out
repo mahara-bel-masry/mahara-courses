@@ -1,0 +1,5 @@
+structs=4 measures=5 table=20 tests=28 limits=4
+check-table=20=4*5
+check-tests=28=7*4
+top=map passed=6
+limits=4

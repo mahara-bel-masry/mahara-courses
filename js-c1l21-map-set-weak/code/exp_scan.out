@@ -1,0 +1,5 @@
+scan steps=38 found=7 queries=7
+struct=map touches=17 hits=7 size=7 iterable=yes
+struct=set touches=17 hits=7 size=7 iterable=yes
+struct=weakmap touches=14 hits=7 size=NA iterable=no
+struct=weakset touches=14 hits=7 size=NA iterable=no
