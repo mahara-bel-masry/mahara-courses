@@ -1,0 +1,11 @@
+source=text
+rawjson=function
+israwjson=function
+raw-kept={"v":1.0}
+bigint=TypeError
+circular=TypeError
+proto-value=undefined proto-clean=true
+date={"d":"1970-01-01T00:00:00.000Z"}
+map={"m":{}}
+err={"e":{}}
+arr=[1,null,null,null]
