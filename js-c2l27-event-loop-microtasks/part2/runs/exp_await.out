@@ -1,0 +1,5 @@
+outer before call
+inner before await
+outer after call
+inner after await
+promise in main
