@@ -1,0 +1,12 @@
+print("7 / 2  =", 7 / 2)
+print("7 // 2 =", 7 // 2)
+print("7 % 2  =", 7 % 2)
+print("type(7 / 2) =", type(7 / 2).__name__)
+print("0.1 + 0.2 =", 0.1 + 0.2)
+print("0.1 + 0.2 == 0.3 ->", 0.1 + 0.2 == 0.3)
+print("round(0.1 + 0.2, 2) == 0.3 ->", round(0.1 + 0.2, 2) == 0.3)
+print("round(2.5) =", round(2.5), "| round(3.5) =", round(3.5))
+print("bool('False') ->", bool("False"), "| bool('') ->", bool(""), "| bool(0) ->", bool(0))
+print("None == 0 ->", None == 0, "| None is None ->", None is None)
+import math
+print("math.isclose(0.1 + 0.2, 0.3) ->", math.isclose(0.1 + 0.2, 0.3))
