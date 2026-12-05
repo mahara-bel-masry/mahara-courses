@@ -1,0 +1,6 @@
+cases=8 measures=4 table=32 tests=28 limits=4
+check-table=32=8*4
+check-tests=28=7*4
+top=date passed=7
+second=parse passed=7
+limits=4
