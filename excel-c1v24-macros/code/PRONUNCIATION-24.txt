@@ -1,0 +1,205 @@
+Lesson 24 voice notes. The chunk files are already final spoken text: every English term, name and code word is written in Arabic letters, there are no digits. Nothing needs to be converted. This list shows how each was written, so the voice reads them the same way in every chunk.
+
+WORDS (written form	spoken)
+support.microsoft.com	سابورت دوت مايكروسوفت دوت كوم
+learn.microsoft.com	ليرن دوت مايكروسوفت دوت كوم
+Format_Overdue	فورمات أوفردو
+Macro-Enabled	ماكرو إنيبلد
+macro-enabled	ماكرو إنيبلد
+Workbook_Open	ووركبوك أوبن
+FormatOverdue	فورمات أوفردو
+Applications	أبليكيشنز
+Fundamentals	فندامنتالز
+Format_Dates	فورمات ديتس
+ThisWorkbook	ذيس ووركبوك
+LibreOffice	ليبر أوفيس
+Differences	ديفرنسز
+Preferences	بريفرنسز
+Description	ديسكريبشن
+FormatDates	فورمات ديتس
+basic_out24	بيسيك أوت أربعة وعشرين
+environment	إنفيرونمنت
+PivotChart	بيفوت تشارت
+JavaScript	جافاسكريبت
+PivotTable	بيفوت تيبل
+connector	كونيكتور
+Developer	ديفيلوبر
+before_A2	بيفور إيه اتنين
+Important	إمبورتانت
+ownership	أونرشيب
+Recording	ريكوردينج
+Microsoft	مايكروسوفت
+Customize	كاستومايز
+after_A4	آفتر إيه أربعة
+Explorer	إكسبلورر
+recorder	ريكوردر
+Automate	أوتوميت
+Customer	كاستومر
+after_A1	آفتر إيه واحد
+verify24	فيريفاي أربعة وعشرين
+Shortcut	شورتكت
+workbook	ووركبوك
+Workbook	ووركبوك
+Personal	بيرسونال
+Recorder	ريكوردر
+OneDrive	ون درايف
+outline	أوتلاين
+Scripts	سكريبتس
+macro24	ماكرو أربعة وعشرين
+Options	أوبشنز
+Toolbar	تولبار
+actions	أكشنز
+Project	بروجكت
+storage	ستوريج
+Applies	أبلايز
+between	بيتوين
+Command	كوماند
+Add-ins	أد إنز
+Sharing	شيرينج
+Windows	ويندوز
+buttons	بوتونز
+Caution	كوشن
+Ribbon	ريبون
+editor	إيديتور
+Cancel	كانسل
+single	سينجل
+Before	بيفور
+Python	بايثون
+Editor	إديتور
+Office	أوفيس
+closer	كلوزر
+iPhone	آيفون
+delete	ديليت
+Object	أوبجكت
+record	ريكورد
+Visual	فيجوال
+button	بوتون
+MsgBox	ميسج بوكس
+tokens	توكنز
+Record	ريكورد
+macros	ماكروز
+Access	أكسيس
+Macros	ماكروز
+Assign	أساين
+Option	أوبشن
+Create	كريت
+action	أكشن
+Shift	شيفت
+start	ستارت
+Store	ستور
+Excel	إكسل
+Macro	ماكرو
+macro	ماكرو
+Power	باور
+Basic	بيسيك
+Sheet	شيت
+Quick	كويك
+tasks	تاسكس
+Main	مين
+name	نيم
+Save	سيف
+Stop	ستوب
+xlsb	إكس إل إس بي
+Tabs	تابس
+Edit	إديت
+file	فايل
+Code	كود
+Into	إنتو
+else	إلس
+This	ذيس
+Copy	كوبي
+Open	أوبن
+flow	فلو
+with	ويذ
+Undo	أندو
+Ctrl	كنترول
+View	فيو
+Step	ستيب
+File	فايل
+your	يور
+code	كود
+type	تايب
+save	سيف
+xlsm	إكس إل إس إم
+look	لوك
+Take	تيك
+csv	سي إس في
+Run	ران
+for	فور
+you	يو
+iOS	آي أو إس
+VBA	في بي إيه
+all	أول
+Jul	جولاي
+OLE	أو إل إي
+RGB	آر جي بي
+the	ذا
+and	آند
+key	كي
+Yes	يس
+Mac	ماك
+Alt	ألت
+web	ويب
+tab	تاب
+COM	سي أو إم
+as	أز
+OK	أوكي
+My	ماي
+As	آز
+to	تو
+To	تو
+No	نو
+at	آت
+or	أور
+in	إن
+if	إف
+M	إم
+F	إف
+A	إيه
+a	إيه
+W	دبليو
+R	آر
+B	بي
+L	إل
+Z	زد
+T	تي
+AddTotal	أد توتال
+Authenticode	أوثنتيكود
+Selfcert.exe	سيلف سيرت دوت إكس إي
+Macro Security Settings	ماكرو سكيوريتي سيتنجز
+Macro Security	ماكرو سكيوريتي
+Trust Center	تراست سينتر
+Microsoft 365	مايكروسوفت تلتمية وخمسة وستين
+Content	كونتنت
+Outlook	أوتلوك
+Control	كونترول
+Security	سكيوريتي
+Settings	سيتنجز
+Center	سينتر
+Enable	إنابل
+Change	تشينج
+Action	أكشن
+Trust	تراست
+Selfcert	سيلف سيرت
+disable	ديسابل
+files	فايلز
+security	سكيوريتي
+settings	سيتنجز
+xlsx	إكس إل إس إكس
+exe	إكس إي
+CSV	سي إس في
+IT	آي تي
+A2:A4	إيه اتنين لحد إيه أربعة
+A2:A5	إيه اتنين لحد إيه خمسة
+B2:B4	بي اتنين لحد بي أربعة
+A1	إيه واحد
+A2	إيه اتنين
+A3	إيه تلاتة
+A4	إيه أربعة
+A5	إيه خمسة
+B2	بي اتنين
+B4	بي أربعة
+B6	بي ستة
+B7	بي سبعة
+F5	إف خمسة
+365	تلتمية وخمسة وستين
