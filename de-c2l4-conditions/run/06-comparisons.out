@@ -1,0 +1,17 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/comparisons.py
+3 == 3: True
+3 != 3: False
+3 > 5: False
+3 <= 3: True
+---
+'Cairo' == 'cairo': False
+'Cairo'.lower() == 'cairo': True
+---
+'10' == 10: False
+'10' < '9': True
+int('10') < 9: False
+---
+qty_text * 2: 33
+int(qty_text) * 2: 6
+[exit 0]

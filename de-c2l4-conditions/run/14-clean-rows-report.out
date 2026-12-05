@@ -1,0 +1,20 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/clean_rows_report.py
+line 1 | kept | 1001 | Cairo | 3 | 120.50
+line 2 | kept | 1002 | Giza | 1 | 45.00
+line 3 | kept | 1003 | Alexandria | 2 | 1200.00
+line 4 | rejected | not a number | 1004
+line 5 | kept | 1005 | Giza | 5 | 19.99
+line 6 | rejected | empty city | 1006
+line 7 | kept | 1007 | Alexandria | 10 | 7.50
+line 8 | kept | 1008 | Giza | 1 | 300.00
+line 9 | kept | 1009 | Cairo | 4 | 15.25
+line 10 | kept | 1010 | Giza | 2 | 88.00
+line 11 | kept | 1003 | Cairo | 2 | 1200.00
+line 12 | kept | 1011 | Luxor | 1 | 40.00
+line 13 | rejected | qty not positive | 1012
+line 14 | rejected | negative price | 1013
+---
+rows read: 14 | kept: 10 | rejected: 4
+revenue: 5958.45
+[exit 0]

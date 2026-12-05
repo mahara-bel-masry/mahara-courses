@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/gate_field_count.py
+4 fields | kept | 1001|Cairo|3|120.50
+3 fields | rejected: field count | 1002|Giza|1
+5 fields | rejected: field count | 1003|Cairo|2|1200.00|extra
+---
+the file we work on has 14 lines, all with 4 fields, so this gate rejects none of them
+[exit 0]

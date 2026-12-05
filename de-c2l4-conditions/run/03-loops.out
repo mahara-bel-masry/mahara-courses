@@ -1,0 +1,19 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/loops.py
+kept: 1001
+kept: 1002
+kept: 1004
+kept: 1005
+---
+stopped after: 3
+---
+while pass 1
+while pass 2
+while pass 3
+---
+0 1001
+1 1002
+2 1003
+3 1004
+4 1005
+[exit 0]

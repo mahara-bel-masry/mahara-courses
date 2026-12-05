@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/mutate_while_loop.py
+after removing inside the loop: ['1001', '1003', '1004', '1005']
+1003 was asked to go and stayed: True
+---
+with a new list: ['1001', '1004', '1005']
+---
+looping over a copy: ['1001', '1004', '1005']
+[exit 0]

@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/conditions.py
+qty ok: 3
+big order: 361.5
+city empty
+city is not None
+bool of empty string: False
+bool of zero: False
+[exit 0]
