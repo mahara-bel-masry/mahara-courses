@@ -1,0 +1,14 @@
+exp_all.cjs
+exp_all.out
+exp_all_fail.cjs
+exp_all_fail.out
+exp_allsettled.cjs
+exp_allsettled.out
+exp_any.cjs
+exp_any.out
+exp_race.cjs
+exp_race.out
+exp_try.cjs
+exp_try.out
+node22-promise-try.cjs
+regen.sh
