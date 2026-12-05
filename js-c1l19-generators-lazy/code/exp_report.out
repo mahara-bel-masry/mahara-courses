@@ -1,0 +1,5 @@
+ops=5 configs=4 table=20 tests=28 limits=4
+check-table=20=5*4
+check-tests=28=7*4
+top=D passed=6
+limits=4
