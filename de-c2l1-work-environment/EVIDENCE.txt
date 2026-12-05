@@ -1,0 +1,10 @@
+DE 2.1 - الأدلة
+- الخطة: de-outline-v2.4.md، صف 2.1 "Set up the work environment: Python 3.13, venv, pip or uv, first script from the command line"، المصادر: Python docs venv وuv docs.
+- المصادر اللي اتفتحت يوم ٤ ديسمبر ٢٠٢٦ الساعة ١٤:٢٨ بتوقيت القاهرة، ونسخها النصية في lesson/docs:
+  https://docs.python.org/3/library/venv.html (صفحة "3" الحالية، عنوانها وقت الفتح Python 3.15.2 documentation، مش 3.13)
+  https://docs.astral.sh/uv/pip/environments/
+- ادعاءات من التوثيق بس (مش من سجلاتنا): البيئة تُمسح وتُبنى من جديد؛ مسار الـ interpreter في سكربتات البيئة مطلق ومش قابلة للنقل؛ الـ activate يضيف bin لأول PATH؛ ما فيش لزوم للـ activate؛ venv بيعمل .gitignore من 3.13 (شفناه في سجل 03)؛ uv بيطلب بيئة افتراضيًا وترتيب البحث عن بيئة.
+- رأي إحنا (ما قسناهوش): إن الغلطة "Python غلط" بتقابل الناس الجداد؛ وإن ثبات اسم .venv بيريّح. وفي النص معلّمين «رأينا إحنا».
+- السيناريو (محلل جديد وزميل) مخترع ومكتوب كده في النص؛ ما جربناهوش على جهازين.
+- ما جربناهوش: Windows، macOS، conda، poetry، pipenv، Docker، سحابة، zsh/fish/PowerShell، سرعة uv مقابل pip، Python غير 3.13.18، نقل بطرق غير إعادة التسمية.
+- جملة الإفصاح في ج1 قسم 2: عنوان الصفحة 3.15، والنسخة اللي على الصفحة مش 3.13، ومذكور صراحة إن اللي اتغيّر في 3.13 هو gitignore بس (شفناه في سجل 03).
