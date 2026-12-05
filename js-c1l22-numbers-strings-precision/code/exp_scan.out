@@ -1,0 +1,7 @@
+safe max=9007199254740991 next=9007199254740992 next2=9007199254740992
+pow53+1=9007199254740992 pow53=9007199254740992
+third=0.3333333333333333 length=18
+str=.b*c escaped=\.b\*c
+str=x+y? escaped=\x78\+y\?
+str=(a|b) escaped=\(a\|b\)
+en=1,234.5 ar=١٬٢٣٤٫٥
