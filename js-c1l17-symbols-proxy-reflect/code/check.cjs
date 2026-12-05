@@ -3,7 +3,8 @@ const { HIDDEN, LOCKED, CONFIGS, OPS } = require('./data.cjs');
 function build(config) {
   const log = { reads: [], writes: [], has: [] };
   const target = { name: 'المستخدم', level: 1 };
-  Object.defineProperty(target, HIDDEN, { value: 'داخلي', enumerable: false });
+  if (config.define === 'string') Object.defineProperty(target, 'hidden', { value: 'داخلي', enumerable: true });
+  else if (config.define !== false) Object.defineProperty(target, HIDDEN, { value: 'داخلي', enumerable: false });
   if (!config.proxy) return { obj: target, log, target };
   const handler = {};
   if (config.read) handler.get = (t, k, r) => { log.reads.push(String(k)); return Reflect.get(t, k, r); };

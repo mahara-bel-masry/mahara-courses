@@ -1,0 +1,17 @@
+'use strict';
+const { CONFIGS, OPS } = require('./data.cjs');
+const { run, TESTS, passCount } = require('./check.cjs');
+const { words } = require('./words.cjs');
+const ON = CONFIGS[3];
+const OFF = Object.assign({}, CONFIGS[3], { lock: false });
+console.log('سطر الادعاء: الحماية هي اللي بترفض الكتابة على المقفول، ومن غيرها الكتابة بتعدي والقيمة بتتغير');
+const a = run(ON, OPS[3]);
+console.log('الكتابة على المقفول والحماية شغالة: ' + (a.ok ? 'عدت' : 'اترفضت'));
+console.log('القيمة بعد المحاولة والحماية شغالة: ' + words(a.target.level));
+const b = run(OFF, OPS[3]);
+console.log('الكتابة على المقفول والحماية مقفولة: ' + (b.ok ? 'عدت' : 'اترفضت'));
+console.log('القيمة بعد المحاولة والحماية مقفولة: ' + words(b.target.level));
+console.log('الاختبار الخامس والحماية شغالة: ' + (TESTS[4].fn(ON) ? 'عدى' : 'فشل'));
+console.log('الاختبار الخامس والحماية مقفولة: ' + (TESTS[4].fn(OFF) ? 'عدى' : 'فشل'));
+console.log('عدد الاختبارات اللي عدت والحماية شغالة: ' + words(passCount(ON)));
+console.log('عدد الاختبارات اللي عدت والحماية مقفولة: ' + words(passCount(OFF)));
