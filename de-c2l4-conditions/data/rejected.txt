@@ -1,0 +1,4 @@
+4|not a number|1004
+6|empty city|1006
+13|qty not positive|1012
+14|negative price|1013
