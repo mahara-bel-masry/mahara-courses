@@ -1,0 +1,11 @@
+iserror=function
+plain iserror=true name=Error
+type iserror=true name=TypeError
+range iserror=true name=RangeError
+app iserror=true name=AppError
+db iserror=true name=DbError
+cause iserror=true name=Error
+agg iserror=true name=AggregateError
+string iserror=false name=NA
+root=E_APP app-is-error=true
+chain=query failed <- DbError
