@@ -1,0 +1,131 @@
+{
+ "versions": {
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3"
+ },
+ "m1_lp": {
+  "x": [
+   24.0,
+   8.0
+  ],
+  "profit": 3840.0,
+  "labor_used": 80.0,
+  "wood_used": 120.0
+ },
+ "m1_duals": {
+  "labor": 42.0,
+  "wood": 4.0
+ },
+ "m1_trap_min": {
+  "x": [
+   0.0,
+   0.0
+  ],
+  "profit": 0.0
+ },
+ "m1_trap_infeasible_40_units": {
+  "status": 2,
+  "max_total_units": 32.0
+ },
+ "m1_trap_unbounded": {
+  "status": 3
+ },
+ "m1_labor_81_lp": {
+  "x": [
+   23.7,
+   8.4
+  ],
+  "profit": 3882.0
+ },
+ "m1_labor_81_int": {
+  "x": [
+   24.0,
+   8.0
+  ],
+  "profit": 3840.0
+ },
+ "m1_labor_81_bruteforce": {
+  "profit": 3840,
+  "x": [
+   24,
+   8
+  ]
+ },
+ "m1_labor_81_rounded_lp": {
+  "x": [
+   24,
+   8
+  ],
+  "feasible": true,
+  "profit": 3840
+ },
+ "m1_labor_81_rounded_nearest": {
+  "x": [
+   24,
+   8
+  ],
+  "labor": 80,
+  "wood": 120,
+  "feasible": true
+ },
+ "m1_bruteforce_80": {
+  "profit": 3840,
+  "x": [
+   24,
+   8
+  ]
+ },
+ "m2_nonlinear": {
+  "price": 82.5,
+  "profit": 14450.0,
+  "units": 340.0,
+  "closed_form_price": 82.5,
+  "closed_form_profit": 14450.0
+ },
+ "m2_starts": {
+  "45": 82.5,
+  "60": 82.5,
+  "100": 82.5,
+  "120": 82.5
+ },
+ "m3_gradient_start60": {
+  "price": 82.5,
+  "profit": 14450.0
+ },
+ "m3_evolutionary": {
+  "price": 82.5,
+  "profit": 14450.0
+ },
+ "m3_grid_check": {
+  "price": 82.5,
+  "profit": 14450.0
+ },
+ "m4_binary": {
+  "pick": [
+   "B",
+   "C",
+   "D"
+  ],
+  "benefit": 126.0,
+  "cost": 100
+ },
+ "m4_bruteforce": {
+  "benefit": 126,
+  "pick": [
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ "m4_relaxed": {
+  "x": [
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.8571
+  ],
+  "benefit": 133.5714
+ }
+}
