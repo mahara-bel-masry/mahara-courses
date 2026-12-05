@@ -1,0 +1,12 @@
+'use strict';
+const { CONFIGS } = require('./data.cjs');
+const { passCount } = require('./check.cjs');
+const { words } = require('./words.cjs');
+console.log('سطر الادعاء: القرار بياخد أعلى عدد اختبارات');
+const counts = CONFIGS.map((c) => passCount(c));
+let top = 0;
+counts.forEach((n, i) => { if (n > counts[top]) top = i; });
+counts.forEach((n, i) => console.log('اختبارات ' + CONFIGS[i].name + ': ' + words(n)));
+console.log('أعلى عدد اختبارات: ' + words(counts[top]));
+console.log('عدد الإعدادات اللي وصلت للأعلى: ' + words(counts.filter((n) => n === counts[top]).length));
+console.log('القرار: ' + CONFIGS[top].name);
