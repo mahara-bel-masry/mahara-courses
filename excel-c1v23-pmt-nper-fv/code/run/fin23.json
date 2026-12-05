@@ -1,0 +1,103 @@
+{
+ "versions": {
+  "python": "3.10.12"
+ },
+ "page": {
+  "pmt_8pct_10m_10000": -1037.03,
+  "pmt_8pct_10m_10000_type1": -1030.16,
+  "pmt_save_50000_A10_18_times_12": -129.08,
+  "pmt_save_50000_18_months": -2661.59,
+  "nper_page_type1": 59.6738657,
+  "nper_page_type_omitted": 60.0821229,
+  "nper_page_fv0": -9.578594,
+  "fv_ex1": 2581.4,
+  "fv_ex2": 12682.5,
+  "fv_ex3_monthly_rate_35": 82846.25,
+  "fv_ex4": 2301.4,
+  "card_5400_17_24": -266.99,
+  "mortgage_180000_5_360": -966.28,
+  "vacation_pmt_8500": -230.99,
+  "vacation_pv_175": -1969.62,
+  "personal_loan_nper": 17.0451,
+  "car_down_payment": 6946.48,
+  "savings_fv_500_200": 2517.57
+ },
+ "loan": {
+  "amount": 120000,
+  "rate": 0.09,
+  "months": 36,
+  "payment": -3815.97,
+  "total_paid": 137374.85,
+  "interest": 17374.85,
+  "payment_type1": -3787.56,
+  "wrong_rate_not_divided": -11308.21,
+  "wrong_years_as_nper": -40601.49,
+  "wrong_percent_9": -90000.0,
+  "positive_pv_sign": -3815.97
+ },
+ "loan_table": {
+  "7|24": -5372.71,
+  "7|36": -3705.25,
+  "7|48": -2873.55,
+  "9|24": -5482.17,
+  "9|36": -3815.97,
+  "9|48": -2986.21,
+  "12|24": -5648.82,
+  "12|36": -3985.72,
+  "12|48": -3160.06
+ },
+ "nper_loan": {
+  "pay_4000": 34.1129,
+  "pay_3500": 39.782,
+  "pay_3000": 47.7348,
+  "pay_3000_check_pmt_at_ceil": -2986.21,
+  "pay_below_interest": "math domain error (payment 800 < monthly interest 900)"
+ },
+ "interest_first_month": 900.0,
+ "savings": {
+  "deposit_1500_5y_fv": 104655.05,
+  "total_deposited": 90000,
+  "gain": 14655.05,
+  "target_100000_pmt": -1433.28,
+  "nper_to_100000_at_1500": 57.6801,
+  "start_10000_fv": 118143.55,
+  "fv_type1": 105178.32,
+  "fv_wrong_annual_rate": 799692.27,
+  "fv_sign_positive": -104655.05,
+  "fv_zero_rate": 90000.0
+ },
+ "savings_table": {
+  "3|3": 56430.84,
+  "3|5": 96970.07,
+  "3|10": 209612.13,
+  "6|3": 59004.16,
+  "6|5": 104655.05,
+  "6|10": 245819.02,
+  "9|3": 61729.07,
+  "9|5": 113136.21,
+  "9|10": 290271.42
+ },
+ "narration": {
+  "goal8500_12m_1p5": -703.48,
+  "goal8500_24m_1p5": -349.1,
+  "goal8500_36m_1p5": -230.99,
+  "goal8500_12m_6pct": -689.06,
+  "goal8500_24m_6pct": -334.23,
+  "goal8500_36m_6pct": -216.09,
+  "interest_pct_of_principal": 14.48,
+  "simple_9pct_3y": 32400.0,
+  "type1_total_gap": 1022.64,
+  "type1_total": 136352.2,
+  "wrong_percent_9_no_divide": -1080000.0,
+  "wrong_percent_9_divided": -90000.0,
+  "nper_4000": 34.1129,
+  "nper_4000_ceil_pmt": -3911.0,
+  "balance_after_34_payments": -449.81,
+  "final_payment_after_34": 453.18,
+  "target_100000_in_48": -1848.5,
+  "gap_48_vs_60": -415.22,
+  "nper_to_100000_at_1500": 57.6801,
+  "fv_at_58_months": 100638.64,
+  "nper_to_100000_at_2000": 44.7402
+ }
+}
