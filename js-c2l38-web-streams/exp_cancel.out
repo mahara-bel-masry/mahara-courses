@@ -1,0 +1,4 @@
+chunks 8
+bytes 131072
+cancelled true
+read after cancel done true

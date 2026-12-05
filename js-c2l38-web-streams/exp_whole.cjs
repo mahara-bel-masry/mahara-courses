@@ -1,0 +1,12 @@
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'l38-'));
+const file = path.join(dir, 'big.txt');
+fs.writeFileSync(file, Buffer.alloc(1024 * 1024, 97));
+const buf = fs.readFileSync(file);
+console.log('bytes ' + buf.length);
+console.log('buffers 1');
+console.log('first byte ' + buf[0]);
+console.log('preview ' + buf.subarray(0, 4).toString());
+fs.rmSync(dir, { recursive: true, force: true });

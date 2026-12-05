@@ -1,0 +1,5 @@
+error Error
+code ENOENT
+locked true
+second error Error
+second code ENOENT
