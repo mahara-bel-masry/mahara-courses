@@ -1,0 +1,19 @@
+DE 2.2 - EVIDENCE: كل ادعاء في السكربت وسجله (run/NN-*.out)
+جزء 1:
+- 8 سطور في raw_lines.txt، العيوب (مسافات، فاصلة في 1,200.00، x في الكمية، اسم فاضي، cairo/CAIRO/giza): 01-make-sample (أمرين).
+- أنواع int/float/str/bool/NoneType/list/tuple/dict: 02-types-tour.
+- int('42')=42، int('4.5') و int('12,5') و int('') و int('abc') ValueError، int(' 7 ')=7، float('4.5')، str(42)+'1'='421'، 42+'1' TypeError: 03-conversions.
+- int('1,200.00') و float('1,200.00') الاتنين ValueError (اتضافوا في v2 عشان الجملة اللي بتقول إن الفاصلة هتوقّع التحويل)، والسكربت فيه حلقة على النص ده (مذكورة في وصف الكود في فصل «نحوّل نص لرقم»): 03-conversions.
+- 7/2=3.5 و type(7/2)=float (سطر النوع اتضاف في v2)، 7//2=3، 7%2=1، 0.1+0.2 وناتجه، المقارنة False، round(...,2)==0.3 True، round(2.5)=2 وround(3.5)=4، bool('False') True، bool('') False، bool(0) False، None==0 False، None is None True، math.isclose True: 04-numbers.
+- len=10، s[0]، s[-1]، s[0:5]، s[0]='K' TypeError، replace لا يغيّر s، in/find: 05-text-basics.
+- split عند ';' كله str، بعد التحويل int/str/str/int/float، 1*45=45.0 float: 06-field-types.
+- bool('')/bool(' ')/bool('0')/bool(None)/bool(0)/bool(0.0)/bool([]) وname=='' / is None / not name: 07-empties.
+- صفحة التوثيق (نسخة 3.15.2، اتفتحت 5 ديسمبر 2026): docs/python-floatingpoint-doc.txt. الادعاءات منها: الأعداد العشرية بتتخزن كسور اتنينية ومعظم الكسور العشرية ما بتتمثلش بالظبط؛ مثال جمع تلات 0.1 من التوثيق (ما اتشغّلش عندنا).
+جزء 2:
+- split(';') ثم strip لكل خانة، split() مقابل split(' ')، strip الأطراف بس، title/lower/upper، join، startswith/endswith، replace(',',''): 08-clean-line.
+- 6 good و2 bad، سطر 4 ValueError على 'x'، سطر 6 empty name، الإجمالي 3,281.45، شكل الأعمدة: 09-parse-orders (والكود: script/parse_orders.py).
+- f-strings وتنسيقاتها و ValueError Unknown format code 'f' for object of type 'str': 10-fstrings.
+- ex1: strip().title()='Hala   Samir' مقابل join/split='Hala Samir'، ex2=3600.0، ex3: good 1 bad 1 على 'two' والإجمالي 10.00: 11-exercises.
+الحساب باليد: 5*19.99=99.95، 10*7.5=75، والإجمالي 361.50+45+2400+99.95+75+300=3281.45.
+آراء إحنا (معلّمة كده في النص): ترتيب التحويل في أول الطريق، أهمية القسمة الصحيحة والباقي، تجنب == على العشري، وإن مشاكل الأنواع بتقابل الجداد.
+ما جربناهوش (معلّم في النص): Windows وmacOS، النص العربي في أدوات النص، الأرقام بفاصلة عشرية، وحدة csv، ملف أكبر من 8 سطور، سطر فيه عيبين مع بعض، سكربت من غير try، وصفحة توثيق دالة round نفسها (اللي قلناه عن round من اللوج بس؛ صفحة الأرقام العشرية اللي في docs فيها كلام عن round، بس دي مش صفحة الدالة).
