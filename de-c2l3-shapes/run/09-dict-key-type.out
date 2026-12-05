@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/dict_key_type.py
+TypeError: unhashable type: 'list'
+keys after the try: ['1001']
+[exit 0]

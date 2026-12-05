@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/aliasing.py
+a: ['1001', 'Cairo', '3', '120.50']
+b: ['1001', 'Cairo', '3', '120.50']
+a is b: True
+a after c: ['1001', 'Cairo', '3', '120.50']
+c: ['1001', 'Cairo', '3', '120.50', 'copied']
+a is c: False
+[exit 0]

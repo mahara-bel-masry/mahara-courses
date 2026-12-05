@@ -1,0 +1,10 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/tuples_demo.py
+row: ('1001', 'Cairo', 3, 120.5)
+city: Cairo
+unpacked: 1001 Cairo 3 120.5
+TypeError: 'tuple' object does not support item assignment
+pair as dict key: {('1001', 'Cairo'): 3}
+one item without comma: <class 'str'>
+one item with comma: <class 'tuple'>
+[exit 0]

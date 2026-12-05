@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/set_case.py
+count as typed: 5
+Cairo in set: True
+cairo in set: False
+CAIRO in set: True
+count after title: 3
+sorted after title: ['Alexandria', 'Cairo', 'Giza']
+[exit 0]

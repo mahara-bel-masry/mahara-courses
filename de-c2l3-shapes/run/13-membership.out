@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/membership.py
+queries: 6
+hits with list: 3
+hits with set: 3
+same answer: True
+1001 in set: True
+9999 in set: False
+[exit 0]

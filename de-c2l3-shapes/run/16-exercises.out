@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ bash script/exercise_solutions.sh
+rows read: 12
+first row: ('1001', 'Cairo', '3', '120.50')
+
+unique ids: 11
+duplicates: ['1003']
+
+unique cities: ['', 'Alexandria', 'Cairo', 'Giza', 'Luxor']
+count: 5
+[exit 0]

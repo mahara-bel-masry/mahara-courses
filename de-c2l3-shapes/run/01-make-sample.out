@@ -1,0 +1,18 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/make_sample.py
+wrote 12 rows
+[exit 0]
+$ cat -A data/rows.txt
+1001|Cairo|3|120.50$
+1002|Giza|1|45.00$
+ 1003 | Alexandria | 2 | 1200.00 $
+1004|CAIRO|x|80.00$
+1005|Giza|5|19.99$
+1006||2|60.00$
+1007|Alexandria|10|7.50$
+1008|giza|1|300.00$
+1009|Cairo|4|15.25$
+1010|Giza|2|88.00$
+1003|Cairo|2|1200.00$
+1011|Luxor|1|40.00$
+[exit 0]

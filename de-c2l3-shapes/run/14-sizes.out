@@ -1,0 +1,10 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/sizes.py
+tuple of 4: 72
+list of the same 4: 88
+list of 11 ids: 144
+set of the same 11: 728
+dict of the same 11: 464
+list of 11 tuples: 144
+tuple of 11 tuples: 128
+[exit 0]

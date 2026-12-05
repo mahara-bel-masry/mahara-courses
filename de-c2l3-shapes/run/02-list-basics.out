@@ -1,0 +1,13 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/list_basics.py
+fields: ['1001', 'Cairo', '3', '120.50']
+len: 4
+first: 1001
+last: 120.50
+middle: ['Cairo', '3']
+count of Cairo: 1
+index of 3: 2
+after append: ['1001', 'Cairo', '3', '120.50', 'EGP']
+len now: 5
+after change: ['1001', 'Giza', '3', '120.50', 'EGP']
+[exit 0]

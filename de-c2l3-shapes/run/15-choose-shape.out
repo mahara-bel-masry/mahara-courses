@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/choose_shape.py
+one row as tuple: ('1001', 'Cairo', 3, 120.5)
+lookup by id: ('1003', 'Alexandria', 2, 1200.0)
+unique cities: ['Alexandria', 'Cairo', 'Giza']
+total revenue: 2886.5
+revenue per city:
+  Alexandria 2400.0
+  Cairo 441.5
+  Giza 45.0
+[exit 0]
