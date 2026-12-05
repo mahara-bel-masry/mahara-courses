@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f10_summarize.py
+revenue: 5206.5
+distinct: 3
+[exit 0]

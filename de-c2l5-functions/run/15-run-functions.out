@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/clean_orders.py
+rows read: 14
+kept: 10
+rejected: 4
+revenue: 5958.45
+  rejected (4, 'not a number', '1004')
+  rejected (6, 'empty city', '1006')
+  rejected (13, 'qty not positive', '1012')
+  rejected (14, 'negative price', '1013')
+[exit 0]

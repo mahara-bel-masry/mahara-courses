@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f09_clean_rows_fn.py
+lines: 14
+kept: 10
+rejected: 4
+first kept: ('1001', 'Cairo', 3, 120.5)
+last rejected: (14, 'negative price', '1013')
+[exit 0]

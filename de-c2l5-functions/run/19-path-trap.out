@@ -1,0 +1,15 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/step2/nested/run_from_here.py
+     1	from cleaning import clean_rows
+     2	
+     3	print("import ok")
+[exit 0]
+$ python3.13 script/step2/nested/run_from_here.py
+Traceback (most recent call last):
+  File "~/de25/script/step2/nested/run_from_here.py", line 1, in <module>
+    from cleaning import clean_rows
+ModuleNotFoundError: No module named 'cleaning'
+[exit 1]
+$ PYTHONPATH=script/step2 python3.13 script/step2/nested/run_from_here.py
+import ok
+[exit 0]

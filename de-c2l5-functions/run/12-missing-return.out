@@ -1,0 +1,5 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f11_missing_return.py
+total: 361.5
+TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'
+[exit 0]

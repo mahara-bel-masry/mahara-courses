@@ -1,0 +1,7 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f08_parse_row.py
+1001|Cairo|3|120.50 -> (('1001', 'Cairo', 3, 120.5), None)
+1004|CAIRO|x|80.00 -> (None, 'not a number')
+1006||2|60.00 -> (None, 'empty city')
+1012|Aswan|0|50.00 -> (None, 'qty not positive')
+[exit 0]

@@ -1,0 +1,11 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/step2/test_one_function.py
+     1	from cleaning import parse_row
+     2	
+     3	for line in ["1001|Cairo|3|120.50", "1013|Cairo|2|-15.00"]:
+     4	    print(line, "->", parse_row(line))
+[exit 0]
+$ python3.13 script/step2/test_one_function.py
+1001|Cairo|3|120.50 -> (('1001', 'Cairo', 3, 120.5), None)
+1013|Cairo|2|-15.00 -> (None, 'negative price')
+[exit 0]

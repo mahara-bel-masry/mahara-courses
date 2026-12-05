@@ -1,0 +1,15 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/step2/shadow/random.py
+     1	def pick(items):
+     2	    return items[0]
+[exit 0]
+$ python3.13 script/step2/shadow/use_random.py
+random.randint is missing; random came from: ~/de25/script/step2/shadow/random.py
+[exit 0]
+$ cat -n script/step2/shadow/pick_one.py
+     1	def pick(items):
+     2	    return items[0]
+[exit 0]
+$ python3.13 script/step2/shadow/use_pick.py
+Cairo
+[exit 0]

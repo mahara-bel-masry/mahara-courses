@@ -1,0 +1,9 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f04_multi_return.py
+order: ('1001', 'Cairo', '3', '120.50')
+reason: None
+order: ('1004', 'CAIRO', 'x', '80.00')
+reason: None
+order: None
+reason: field count
+[exit 0]

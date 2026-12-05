@@ -1,0 +1,6 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f02_params.py
+1001 - Cairo
+Cairo - 1001
+1002 - Giza
+[exit 0]

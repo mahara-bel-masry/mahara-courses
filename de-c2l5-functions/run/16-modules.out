@@ -1,0 +1,87 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/step2/cleaning.py
+     1	"""Cleaning functions for the orders file: parse, clean, summarize."""
+     2	
+     3	def parse_row(line):
+     4	    """Return (order, None) for a clean row, or (None, reason) for a rejected one."""
+     5	    parts = [p.strip() for p in line.strip().split("|")]
+     6	    if len(parts) != 4:
+     7	        return None, "field count"
+     8	    order_id, city, qty_text, price_text = parts
+     9	    if not city:
+    10	        return None, "empty city"
+    11	    try:
+    12	        qty = int(qty_text)
+    13	        price = float(price_text)
+    14	    except ValueError:
+    15	        return None, "not a number"
+    16	    if qty <= 0:
+    17	        return None, "qty not positive"
+    18	    if price < 0:
+    19	        return None, "negative price"
+    20	    return (order_id, city.title(), qty, price), None
+    21	
+    22	def clean_rows(lines):
+    23	    """Return (kept, rejected); each rejected row is (lineno, reason, order_id)."""
+    24	    kept = []
+    25	    rejected = []
+    26	    for lineno, line in enumerate(lines, 1):
+    27	        order, reason = parse_row(line)
+    28	        if order is None:
+    29	            order_id = line.strip().split("|")[0].strip()
+    30	            rejected.append((lineno, reason, order_id))
+    31	            continue
+    32	        kept.append(order)
+    33	    return kept, rejected
+    34	
+    35	def summarize(kept):
+    36	    """Return (revenue, distinct order ids) for the kept rows."""
+    37	    distinct = set()
+    38	    total = 0
+    39	    for order_id, city, qty, price in kept:
+    40	        distinct.add(order_id)
+    41	        total += qty * price
+    42	    return round(total, 2), len(distinct)
+[exit 0]
+$ cat -n script/step2/clean_orders.py
+     1	from cleaning import clean_rows, summarize
+     2	
+     3	if __name__ == "__main__":
+     4	    with open("data/rows.txt", encoding="utf-8") as f:
+     5	        lines = f.readlines()
+     6	    kept, rejected = clean_rows(lines)
+     7	    revenue, distinct = summarize(kept)
+     8	    print("rows read:", len(lines))
+     9	    print("kept:", len(kept))
+    10	    print("rejected:", len(rejected))
+    11	    print("revenue:", revenue)
+    12	    for row in rejected:
+    13	        print("  rejected", row)
+[exit 0]
+$ python3.13 script/step2/clean_orders.py
+rows read: 14
+kept: 10
+rejected: 4
+revenue: 5958.45
+  rejected (4, 'not a number', '1004')
+  rejected (6, 'empty city', '1006')
+  rejected (13, 'qty not positive', '1012')
+  rejected (14, 'negative price', '1013')
+[exit 0]
+$ cat -n script/step2/import_test.py
+     1	import clean_orders
+     2	
+     3	print("import done")
+[exit 0]
+$ python3.13 script/step2/import_test.py
+import done
+[exit 0]
+$ python3.13 script/step2/module_info.py
+cleaning
+~/de25/script/step2/cleaning.py
+Return (order, None) for a clean row, or (None, reason) for a rejected one.
+[exit 0]
+$ ls script/step2/__pycache__
+clean_orders.cpython-313.pyc
+cleaning.cpython-313.pyc
+[exit 0]

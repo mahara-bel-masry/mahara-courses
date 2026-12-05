@@ -1,0 +1,13 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/step2/import_style.py
+     1	import cleaning
+     2	
+     3	lines = ["1001|Cairo|3|120.50", "1004|CAIRO|x|80.00"]
+     4	kept, rejected = cleaning.clean_rows(lines)
+     5	print("kept:", kept)
+     6	print("rejected:", rejected)
+[exit 0]
+$ python3.13 script/step2/import_style.py
+kept: [('1001', 'Cairo', 3, 120.5)]
+rejected: [(2, 'not a number', '1004')]
+[exit 0]

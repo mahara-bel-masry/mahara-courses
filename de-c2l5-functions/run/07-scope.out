@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f06_scope.py
+read outside: 10
+inside value: 99
+outside after: 10
+NameError: name 'row' is not defined
+reasons: ['empty city', 'not a number']
+[exit 0]

@@ -1,0 +1,12 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f05_defaults.py
+default: 114.0
+positional: 105.0
+by name: 105.0
+[exit 0]
+$ python3.13 -c "def bad(price=100, rate): pass"
+  File "<string>", line 1
+    def bad(price=100, rate): pass
+                       ^^^^
+SyntaxError: parameter without a default follows parameter with a default
+[exit 1]

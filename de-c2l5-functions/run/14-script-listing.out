@@ -1,0 +1,55 @@
+python 3.13.18 | sqlite 3.53.1
+$ cat -n script/clean_orders.py
+     1	def parse_row(line):
+     2	    """Return (order, None) for a clean row, or (None, reason) for a rejected one."""
+     3	    parts = [p.strip() for p in line.strip().split("|")]
+     4	    if len(parts) != 4:
+     5	        return None, "field count"
+     6	    order_id, city, qty_text, price_text = parts
+     7	    if not city:
+     8	        return None, "empty city"
+     9	    try:
+    10	        qty = int(qty_text)
+    11	        price = float(price_text)
+    12	    except ValueError:
+    13	        return None, "not a number"
+    14	    if qty <= 0:
+    15	        return None, "qty not positive"
+    16	    if price < 0:
+    17	        return None, "negative price"
+    18	    return (order_id, city.title(), qty, price), None
+    19	
+    20	def clean_rows(lines):
+    21	    """Return (kept, rejected); each rejected row is (lineno, reason, order_id)."""
+    22	    kept = []
+    23	    rejected = []
+    24	    for lineno, line in enumerate(lines, 1):
+    25	        order, reason = parse_row(line)
+    26	        if order is None:
+    27	            order_id = line.strip().split("|")[0].strip()
+    28	            rejected.append((lineno, reason, order_id))
+    29	            continue
+    30	        kept.append(order)
+    31	    return kept, rejected
+    32	
+    33	def summarize(kept):
+    34	    """Return (revenue, distinct order ids) for the kept rows."""
+    35	    distinct = set()
+    36	    total = 0
+    37	    for order_id, city, qty, price in kept:
+    38	        distinct.add(order_id)
+    39	        total += qty * price
+    40	    return round(total, 2), len(distinct)
+    41	
+    42	if __name__ == "__main__":
+    43	    with open("data/rows.txt", encoding="utf-8") as f:
+    44	        lines = f.readlines()
+    45	    kept, rejected = clean_rows(lines)
+    46	    revenue, distinct = summarize(kept)
+    47	    print("rows read:", len(lines))
+    48	    print("kept:", len(kept))
+    49	    print("rejected:", len(rejected))
+    50	    print("revenue:", revenue)
+    51	    for row in rejected:
+    52	        print("  rejected", row)
+[exit 0]

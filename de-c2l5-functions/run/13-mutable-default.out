@@ -1,0 +1,8 @@
+python 3.13.18 | sqlite 3.53.1
+$ python3.13 script/f12_mutable_default.py
+['empty city']
+['empty city', 'not a number']
+['empty city', 'not a number', 'qty not positive']
+['empty city']
+['not a number']
+[exit 0]
