@@ -1,0 +1,6 @@
+sync start
+sync end
+promise then
+queueMicrotask
+timeout zero
+steps: 5

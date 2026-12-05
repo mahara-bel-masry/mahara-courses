@@ -1,0 +1,4 @@
+sync first
+nextTick before promise
+promise after nextTick
+timeout last
