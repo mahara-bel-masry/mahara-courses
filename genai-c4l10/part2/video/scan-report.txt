@@ -1,0 +1,32 @@
+L27 P2 card scan (14 sections, 185 cards)
+
+A) code card scan: file exists, window inside the file, printed lines read from the source
+  OK  mr_build.cjs 1-12 of 13 | نسخة مؤقتة، الكاتالوج كله عليها، وبعدين التقرير
+  OK  mr_read.cjs 1-14 of 15 | بيعيد بناء التقرير وبيقراه وبيطلّع أسطر الفرز
+  OK  mr_ops.cjs 1-15 of 16 | بيعد العمليات من الكاتالوج من غير ما يشغّل تست واحد
+  OK  dm_mark.cjs 1-14 of 15 | بيشغّل الكاتالوج ويكتب ملف الاستبعاد بالسبب
+  OK  dm_delta.cjs 1-13 of 14 | بياخد قايمة المتغير ويشغّل ميوتنتس الملفات دي بس
+  OK  mt_gate.cjs 1-18 of 19 | بوابة بتفشل البناء لما السكور العادل ينزل
+violations: 0
+
+B) banned-word scan on card text (titles, rows, captions, header, footer, chapters)
+words checked: كتير، احسن، الاحسن، قوي، جدا، غالب، تقريب، دايما، تماما، خريطه، مهم، في الغالب، ممكن، اكتر، أكتر، أهم، اهم
+texts scanned: 111; hits: 1
+  HIT تقريب | تقريب: واحدة
+
+C) structure
+sections 14, cards 87, words 3081
+  s01 part1 cards 3 {'map': 3}
+  s02 part1 cards 7 {'code': 4, 'card': 3}
+  s03 part1 cards 7 {'code': 4, 'card': 3}
+  s04 part2 cards 6 {'code': 3, 'card': 3}
+  s05 part2 cards 6 {'code': 3, 'card': 3}
+  s06 part2 cards 6 {'code': 3, 'card': 3}
+  s07 part2 cards 6 {'code': 3, 'card': 3}
+  s08 part3 cards 7 {'card': 7}
+  s09 part3 cards 7 {'card': 7}
+  s10 part4 cards 8 {'card': 8}
+  s11 part4 cards 8 {'card': 8}
+  s12 part5 cards 6 {'card': 6}
+  s13 part5 cards 7 {'card': 7}
+  s14 part5 cards 3 {'card': 3}
