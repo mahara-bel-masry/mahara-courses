@@ -1,0 +1,13 @@
+exp_batches.cjs
+exp_batches.out
+exp_max.cjs
+exp_max.out
+exp_parallel.cjs
+exp_parallel.out
+exp_pool.cjs
+exp_pool.out
+exp_queue.cjs
+exp_queue.out
+exp_seq.cjs
+exp_seq.out
+regen.sh

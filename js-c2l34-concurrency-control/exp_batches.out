@@ -1,0 +1,4 @@
+tasks 50
+max concurrent 5
+batches 10
+done 50
