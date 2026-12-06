@@ -1,0 +1,10 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const head = "export {};\ntype Level = 'low' | 'mid' | 'high';\nfunction label(level: Level): string {\n  switch (level) {\n    case 'low': return 'l';\n    case 'mid': return 'm';\n";
+const full = { 'main.ts': head + "    case 'high': return 'h';\n  }\n}\nconsole.log(label('low'));\n" };
+const part = { 'main.ts': head + "  }\n}\nconsole.log(label('low'));\n" };
+const a = runTsc('exfull', full);
+const b = runTsc('expart', part);
+console.log('errors all cases', a.errors);
+console.log('errors missing case', b.errors);
+console.log('message has undefined', b.out.includes('undefined'));
+clean(a.dir); clean(b.dir);

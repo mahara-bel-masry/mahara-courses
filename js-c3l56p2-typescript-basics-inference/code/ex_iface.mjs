@@ -1,0 +1,10 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const base = "export interface User {\n  id: number;\n  name: string;\n}\n";
+const good = { 'types.ts': base, 'main.ts': "import type { User } from './types.js';\nconst u: User = { id: 1, name: 'sara' };\nconsole.log(u.id);\n" };
+const bad = { 'types.ts': base, 'main.ts': "import type { User } from './types.js';\nconst u: User = { id: '1', name: 'sara' };\nconsole.log(u.id);\n" };
+const a = runTsc('ifgood', good);
+const b = runTsc('ifbad', bad);
+console.log('errors correct shape', a.errors);
+console.log('errors wrong type', b.errors);
+console.log('message has not assignable', b.out.includes('not assignable'));
+clean(a.dir); clean(b.dir);
