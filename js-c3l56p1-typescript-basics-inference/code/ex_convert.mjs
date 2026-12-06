@@ -1,0 +1,11 @@
+import { runTsc, clean, bytes } from './tools/tsrun.mjs';
+import fs from 'node:fs';
+const before = { 'main.js': "function area(width, height) {\n  return width * height;\n}\nconst size = area('3', 4);\nconsole.log(size);\n" };
+const after = { 'main.ts': "function area(width: number, height: number): number {\n  return width * height;\n}\nconst size: number = area(3, 4);\nconsole.log(size);\n" };
+const a = runTsc('convbefore', before, { compilerOptions: { allowJs: true, checkJs: true, noEmit: false, outDir: 'out' } });
+const b = runTsc('convafter', after, { compilerOptions: { noEmit: false, outDir: 'out' } });
+console.log('errors before', a.errors);
+console.log('errors after', b.errors);
+console.log('emitted bytes after', bytes('exp-convafter/out/main.js'));
+console.log('emitted has annotation', fs.readFileSync('exp-convafter/out/main.js', 'utf8').includes(': number'));
+clean(a.dir); clean(b.dir);

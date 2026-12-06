@@ -1,0 +1,3 @@
+errors checkJs off 0
+errors checkJs on 2
+message has implicit true

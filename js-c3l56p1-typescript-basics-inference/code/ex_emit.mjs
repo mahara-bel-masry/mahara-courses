@@ -1,0 +1,11 @@
+import { runTsc, clean, bytes } from './tools/tsrun.mjs';
+import fs from 'node:fs';
+const src = "type Item = { id: number; label: string };\nconst item: Item = { id: 1, label: 'one' };\nexport function show(value: Item): string {\n  return value.id + ':' + value.label;\n}\nconsole.log(show(item));\n";
+const r = runTsc('emit', { 'main.ts': src }, { compilerOptions: { noEmit: false, outDir: 'out' } });
+const out = fs.readFileSync(`exp-emit/out/main.js`, 'utf8');
+console.log('errors', r.errors);
+console.log('source bytes', Buffer.byteLength(src));
+console.log('emitted bytes', Buffer.byteLength(out));
+console.log('annotation kept', out.includes(': Item'));
+console.log('type keyword kept', out.includes('type Item'));
+clean(r.dir);

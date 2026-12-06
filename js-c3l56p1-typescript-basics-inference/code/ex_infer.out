@@ -1,0 +1,3 @@
+let errors 0
+const errors 1
+let exit 0

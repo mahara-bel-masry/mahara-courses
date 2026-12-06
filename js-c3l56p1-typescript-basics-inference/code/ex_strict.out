@@ -1,0 +1,3 @@
+errors without null check 0
+errors with null check 1
+message has null true
