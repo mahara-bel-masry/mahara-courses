@@ -1,0 +1,7 @@
+before bytes 168
+after bytes 66
+difference 102
+before gzip 148
+after gzip 86
+gzip difference 62
+same build twice true

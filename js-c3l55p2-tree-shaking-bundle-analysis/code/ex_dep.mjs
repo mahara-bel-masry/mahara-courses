@@ -1,0 +1,11 @@
+import { buildEntry, clean } from './tools/build2.mjs';
+const one = "import { heavy } from './lib/heavy.js';\nconsole.log(heavy([1]));\n";
+const all = "import * as lib from './lib/heavy.js';\nconsole.log(lib.heavy([1]), lib.heavyReport([1]));\n";
+const a = buildEntry('depone', one);
+const b = buildEntry('depall', all);
+console.log('bytes one function', a.bytes);
+console.log('bytes two functions', b.bytes);
+console.log('difference', b.bytes - a.bytes);
+console.log('report marker in one', a.js.includes('heavy-report-marker'));
+console.log('report marker in two', b.js.includes('heavy-report-marker'));
+clean(a.dir); clean(b.dir);

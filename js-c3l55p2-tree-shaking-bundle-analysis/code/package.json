@@ -1,0 +1,1 @@
+{"name":"shake-demo","private":true,"type":"module","version":"1.0.0","scripts":{"build":"vite build"},"dependencies":{"vite":"^8.4.1"}}

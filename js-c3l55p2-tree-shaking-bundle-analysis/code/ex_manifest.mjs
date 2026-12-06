@@ -1,0 +1,11 @@
+import { buildEntry, clean } from './tools/build2.mjs';
+const src = "import { add } from './lib/math.js';\nconsole.log(add(1, 2));\nimport('./lib/heavy.js').then((m) => console.log(m.heavy([1])));\n";
+const b = buildEntry('manifest', src, { manifest: true });
+const keys = Object.keys(b.manifest);
+console.log('manifest entries', keys.length);
+console.log('manifest has bundle', keys.some((k) => b.manifest[k].file === 'bundle.js'));
+const sizes = keys.map((k) => [k, b.manifest[k].file]);
+console.log('files listed', sizes.length);
+console.log('chunk files on disk', b.chunks.length);
+console.log('main bytes', b.bytes);
+clean(b.dir);

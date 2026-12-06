@@ -1,0 +1,14 @@
+import { buildEntry, clean } from './tools/build2.mjs';
+const before = "import { add } from './lib/math.js';\nimport { heavy } from './lib/heavy.js';\nconsole.log(add(1, 2), heavy([4, 5]));\n";
+const after = "import { add } from './lib/math.js';\nconsole.log(add(1, 2));\n";
+const a = buildEntry('cmpbefore', before);
+const b = buildEntry('cmpafter', after);
+const a2 = buildEntry('cmpbefore2', before);
+console.log('before bytes', a.bytes);
+console.log('after bytes', b.bytes);
+console.log('difference', a.bytes - b.bytes);
+console.log('before gzip', a.gzip);
+console.log('after gzip', b.gzip);
+console.log('gzip difference', a.gzip - b.gzip);
+console.log('same build twice', a.bytes === a2.bytes);
+clean(a.dir); clean(b.dir); clean(a2.dir);

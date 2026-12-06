@@ -1,0 +1,10 @@
+import { buildEntry, clean } from './tools/build2.mjs';
+const src = "import { add } from './lib/math.js';\nimport { pad } from './lib/format.js';\nconsole.log(pad('x', add(1, 2)));\n";
+const on = buildEntry('minon', src, { minify: true });
+const off = buildEntry('minoff', src, { minify: false });
+console.log('bytes minified', on.bytes);
+console.log('bytes unminified', off.bytes);
+console.log('increase percent', Math.round(((off.bytes - on.bytes) / on.bytes) * 100));
+console.log('gzip minified', on.gzip);
+console.log('gzip unminified', off.gzip);
+clean(on.dir); clean(off.dir);

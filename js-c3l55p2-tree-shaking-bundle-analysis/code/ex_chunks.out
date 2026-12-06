@@ -1,0 +1,5 @@
+static chunks 1
+dynamic chunks 2
+static main bytes 115
+dynamic main bytes 1774
+dynamic total bytes 1886

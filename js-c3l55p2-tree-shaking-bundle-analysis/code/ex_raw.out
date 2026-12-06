@@ -1,0 +1,4 @@
+bytes raw 170
+bytes gzip 149
+bytes brotli 120
+gzip percent of raw 88
