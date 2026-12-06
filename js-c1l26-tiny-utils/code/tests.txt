@@ -1,4 +1,0 @@
-tests: 14
-passed: 14
-failed: 0
-suites: 2
