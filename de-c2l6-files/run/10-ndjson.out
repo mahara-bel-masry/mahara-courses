@@ -1,0 +1,9 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a09_ndjson.py
+ndjson_bytes: 14981313
+array_bytes: 15931313
+ndjson_first_line: {"order_id": 100001, "store_code": "001", "city": "Giza", "qty": 2, "p
+stream_rows: 100000 peak_kb: 46
+load_all_rows: 100000 peak_kb: 68307
+peak_ratio: 1488.1
+[exit 0]

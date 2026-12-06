@@ -1,0 +1,8 @@
+python 3.13.18 | lab de26
+$ python3.13 -m venv .venv
+[exit 0]
+$ .venv/bin/pip install --quiet --disable-pip-version-check pandas openpyxl pyarrow
+[exit 0]
+$ .venv/bin/python script/versions.py
+pandas 3.1.2 | openpyxl 3.1.5 | pyarrow 26.0.1
+[exit 0]

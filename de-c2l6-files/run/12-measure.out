@@ -1,0 +1,11 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a10_measure.py
+rows: 100000
+format          bytes      MB  write_s  read_s  records
+csv           6131367    6.13    0.178   0.144   100000
+json         15931313   15.93    0.408    0.11   100000
+ndjson       14981313   14.98    0.227   0.201   100000
+csv bytes_per_row: 61.3
+json bytes_per_row: 159.3
+ndjson bytes_per_row: 149.8
+[exit 0]

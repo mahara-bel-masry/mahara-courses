@@ -1,0 +1,11 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a04_encoding.py
+utf-8 bytes: 60 first8: b'city,qty'
+utf-8-sig bytes: 63 first8: b'\xef\xbb\xbfcity,'
+cp1256 bytes: 43 first8: b'city,qty'
+latin-1 write_error: UnicodeEncodeError | ordinal not in range(256) | char: 'القاهرة'
+utf8_read_ok: city,qty | القاهرة,3
+utf8_read_as_cp1256: city,qty | ط§ظ„ظ‚ط§ظ‡ط±ط©,3
+cp1256_read_as_utf8_error: UnicodeDecodeError | invalid continuation byte | byte: c7
+utf8_sig_read_ok: city,qty
+[exit 0]

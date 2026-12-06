@@ -1,0 +1,8 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b06_compress.py
+parquet_none: bytes=1801929 write_s=0.029 read_s=0.014
+parquet_snappy: bytes=1029027 write_s=0.02 read_s=0.01
+parquet_gzip: bytes=685514 write_s=0.701 read_s=0.012
+csv_gzip: bytes= 1072146 write_s= 0.569 read_s= 0.044
+csv_plain_bytes: 6131367
+[exit 0]

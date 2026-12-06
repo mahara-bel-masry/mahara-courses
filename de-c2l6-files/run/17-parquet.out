@@ -1,0 +1,27 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b04_parquet.py
+to_parquet_seconds: 0.022
+parquet_bytes: 1029284
+csv_bytes: 6131367
+read_parquet_seconds: 0.014
+shape: (100000, 7)
+dtypes:
+order_id               int64
+store_code               str
+city                     str
+qty                    int64
+price                float64
+created_at    datetime64[us]
+status                   str
+store_code_first3: ['001', '002', '003']
+schema:
+order_id: int64
+store_code: large_string
+city: large_string
+qty: int64
+price: double
+created_at: timestamp[us]
+status: large_string
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 877
+[exit 0]

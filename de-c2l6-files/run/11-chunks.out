@@ -1,0 +1,9 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a11_chunks.py
+full_rows: 100000 full_total: 63063927.37
+full_seconds: 0.882 full_peak_kb: 56850
+chunk_rows: 100000 chunk_total: 63063927.37 chunks: 20
+chunk_seconds: 0.791 chunk_peak_kb: 2894
+same_total: True
+peak_ratio: 19.6
+[exit 0]

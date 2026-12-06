@@ -1,0 +1,21 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b01_read_csv.py
+pandas_version: 3.1.2
+default_shape: (100000, 7)
+default_store_code_dtype: int64
+default_store_code_first3: [1, 2, 3]
+default_created_at_dtype: str
+typed_shape: (100000, 7)
+typed_dtypes:
+order_id               int64
+store_code               str
+city                     str
+qty                    int64
+price                float64
+created_at    datetime64[us]
+status                   str
+typed_store_code_first3: ['001', '002', '003']
+typed_created_at_first: 2026-11-02 01:07:00
+typed_qty_mean: 3.007
+typed_price_sum: 20982424.89
+[exit 0]

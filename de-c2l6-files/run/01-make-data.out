@@ -1,0 +1,8 @@
+python 3.13.18 | lab de26
+$ python3.13 script/make_data.py
+rows: 100000
+columns: 7 -> order_id,store_code,city,qty,price,created_at,status
+clean_file: orders.csv size_bytes: 6131367
+dirty_file: orders_dirty.csv size_bytes: 6131652
+dirty_bad_rows: 6
+[exit 0]

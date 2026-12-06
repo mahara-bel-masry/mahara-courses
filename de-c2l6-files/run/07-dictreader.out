@@ -1,0 +1,9 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a06_dictreader.py
+fieldnames: ['order_id', 'store_code', 'city', 'qty', 'price', 'created_at', 'status']
+first_record: {'order_id': '100001', 'store_code': '001', 'city': 'Giza'}
+city_by_name: Giza | qty_by_name: 2
+written: ['city,order_id,qty', 'Cairo,1,2', 'Giza,2,']
+unknown_field_error: dict contains fields not in fieldnames: 'oops'
+after_ignore: Giza,3,1
+[exit 0]

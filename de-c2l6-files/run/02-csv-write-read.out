@@ -1,0 +1,11 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a01_write_read.py
+header: ['order_id', 'store_code', 'city', 'qty', 'price', 'created_at', 'status']
+columns: 7
+rows: 100000
+first_row: ['order_id', 'store_code', 'city']
+src_bytes: 6131367
+dst_bytes: 6131367
+identical_size: True
+seconds_copy: 0.151
+[exit 0]

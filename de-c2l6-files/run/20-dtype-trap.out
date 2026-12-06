@@ -1,0 +1,17 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b07_dtype_trap.py
+naive_rows: 100006
+naive_qty_dtype: float64
+naive_price_dtype: str
+naive_created_at_dtype: str
+naive_bad_qty_rows: 1
+fixed_qty_dtype: float64
+fixed_price_dtype: float64
+fixed_null_qty_rows: 1
+fixed_null_price_rows: 1
+float_trap: 0.30000000000000004
+loop_sum_of_ten: 0.9999999999999999
+decimal_sum_of_ten: 1.0
+round_2_675: 2.67
+price_float_sum: 20982607.38
+[exit 0]

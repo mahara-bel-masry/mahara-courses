@@ -1,0 +1,9 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a05_newline.py
+file_head_repr: b'order_id,store_code,city,qty,price,created_at,status\r\n100001'
+notes_bytes: 68
+notes_raw: b'order_id,note\r\n1,call before 6pm\r\n2,"first line\nsecond line"\r\n3,ok\r\n'
+newline_empty_rows: 4
+newline_empty_note2: 'first line\nsecond line'
+tiny_bytes_repr: b'a,b\r\n1,2\r\n'
+[exit 0]

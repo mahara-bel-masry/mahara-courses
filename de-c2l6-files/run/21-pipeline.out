@@ -1,0 +1,17 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b08_pipeline.py
+read_seconds: 0.052
+rows_total: 100006 | rows_kept: 100000 | rows_rejected: 6
+revenue: 63063927.37
+revenue_from_clean_file: 63063927.37 | same: True
+clean_parquet_bytes: 1029297 write_s: 0.03
+clean_csv_bytes: 6231366 write_s: 0.202
+parquet_dtypes:
+order_id               int64
+store_code               str
+city                     str
+qty                  float64
+price                float64
+created_at    datetime64[us]
+status                   str
+[exit 0]

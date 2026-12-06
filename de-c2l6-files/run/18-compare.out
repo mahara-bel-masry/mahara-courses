@@ -1,0 +1,12 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b05_compare.py
+rows: 100000
+format          bytes      MB  write_s  read_s  records
+csv           6131367    6.13    0.178   0.147   100000
+json         15931313   15.93    0.412   0.106   100000
+ndjson       14981313   14.98    0.222   0.199   100000
+xlsx          3927541    3.93    8.214   4.214   100000
+parquet       1029284    1.03    0.019   0.008   100000
+smallest: parquet 1029284 bytes
+csv_over_parquet: 6.0
+[exit 0]

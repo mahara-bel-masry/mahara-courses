@@ -1,0 +1,10 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a08_json_traps.py
+nan_written_as: True
+json_loads_accepts_it: nan
+strict_parser_error: not valid JSON: NaN
+ensure_ascii_true_bytes: 15931313
+ensure_ascii_false_bytes: 15081313
+ascii_head: [{"order_id": 100001, "store_code": "001", "city": "Giza", "qty": 2, "
+utf8_head: [{"order_id": 100001, "store_code": "001", "city": "Giza", "qty": 2, "
+[exit 0]

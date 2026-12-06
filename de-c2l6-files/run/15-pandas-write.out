@@ -1,0 +1,9 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b02_write.py
+to_csv_seconds: 0.137
+pandas_csv_bytes: 6031366
+stdlib_csv_bytes: 6131367
+to_json_seconds: 0.124
+pandas_json_bytes: 13681314
+stdlib_rows: 100000 | pandas_rows: 100000
+[exit 0]

@@ -1,0 +1,12 @@
+python 3.13.18 | lab de26
+$ .venv/bin/python script/b03_excel.py
+to_excel_seconds: 8.498
+xlsx_bytes: 3927541
+csv_bytes: 6131367
+read_excel_seconds: 3.643
+shape: (100000, 7)
+store_code_dtype: int64
+store_code_first3: [1, 2, 3]
+created_at_dtype: datetime64[us]
+excel_row_limit_2_pow_20: 1048576
+[exit 0]

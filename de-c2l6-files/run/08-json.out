@@ -1,0 +1,12 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a07_json.py
+rows: 100000
+first_row_types: {'order_id': 'int', 'store_code': 'str', 'city': 'str'}
+json_bytes: 15931313
+csv_bytes: 6131367
+json_head: [{"order_id": 100001, "store_code": "001", "city": "Giza", "
+read_back_rows: 100000
+read_back_types: {'order_id': 'int', 'store_code': 'str', 'city': 'str'}
+same_first_row: True
+null_roundtrip: {'a': None}
+[exit 0]

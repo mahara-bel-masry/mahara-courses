@@ -1,0 +1,11 @@
+python 3.13.18 | lab de26
+$ python3.13 script/a03_quoting.py
+raw: 100005,005,"El Sheikh Zayed, Giza",5,211.04,2026-11-06 05:35:00,paid
+raw: 100006,006,"Sayeda ""Zeinab""",4,382.42,2026-11-07 06:42:00,shipped
+minimal bytes: 108
+minimal line3: 2,"El Sheikh Zayed, Giza",comma inside
+minimal line4: 3,"Sayeda ""Zeinab""",quote inside
+all bytes: 128
+all line3: "2","El Sheikh Zayed, Giza","comma inside"
+all line4: "3","Sayeda ""Zeinab""","quote inside"
+[exit 0]
