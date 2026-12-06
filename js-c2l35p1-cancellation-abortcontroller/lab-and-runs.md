@@ -2,7 +2,7 @@
 
 الملف ده بيجمع كود كل ملف في الحزمة مع الناتج بتاعه زي ما طلع من التشغيل، وحزمة الجزء الأول متجمّدة لوحدها.
 
-الحزمة فيها ست ملفات تجارب: الأول للتجميع الكامل، والتاني للفشل في التجميع، والتالت لحالة كل نتيجة، والرابع للسباق، والخامس لأول نتيجة ناجحة، والسادس للدالة اللي بتحول الخطأ المتزامن لرفض، ومعاهم سكريبت توليد وملف أسماء وملف بصمات.
+الحزمة فيها ست ملفات تجارب، وكلها عن الإلغاء بـ AbortController: حالة الإشارة والسبب، وتحويل الإلغاء لخطأ، والمستمعين على الإشارة، والمهلة اللي بتحمي الشغل، والسباق بين وعدين، ومجموعة أوعاد كل واحد بإشارته. ومعاهم سكريبت توليد وملف بصمات.
 
 أمر التحقق من البصمات من جوه مجلد التشغيل:
 
@@ -12,7 +12,16 @@ sh regen.sh && echo REGENOK
 
 المطلوب سطر واحد فيه REGENOK. ولو السطر مش موجود، أي حكم بعده مش مسند. وخد نسخة من مجلد النواتج قبل إعادة التوليد، وبعدها قارن الملفات بالنسخة.
 
-ملف قايمة الملفات فيه تلتاشر سطر، والمجلد كله فيه أربعتاشر مدخل في المستوى الأول، والناقص في القايمة ملف البصمات.
+## الناتج المتوقع لكل تجربة
+
+| الملف | بيعمل إيه | الناتج المتوقع |
+| --- | --- | --- |
+| `exp_signal.cjs` | بيسأل عن حالة الإشارة قبل الإلغاء وبعده، وبيقبض السبب اللي اتبعت مع الإلغاء. | `before abort: false` / `after abort: true` / `reason: user left` |
+| `exp_abort_err.cjs` | بيحوّل الإلغاء لخطأ اسمه AbortError، والوعد بيترفض بيه وبيستقر بعد كده. | `caught name: AbortError` / `settled` |
+| `exp_listener.cjs` | بيسجل مستمعين اتنين على نفس الإشارة، والاتنين بيشتغلوا مع بعض في نفس اللحظة. | `fired before: 0` / `fired after: 11` / `aborted: true` |
+| `exp_timeout.cjs` | بيولّد إشارة بمهلة، والشغل بيكمل لآخره حتى بعد ما المهلة تتشال. | `guard aborted: timeout` / `guard cleared` / `work value: finished` |
+| `exp_race.cjs` | بيسابق وعد بطيء مع تايمر سريع، والخاسر بيكمل شغله برضه. | `winner: timer` / `slow still finished` |
+| `exp_many.cjs` | بيشغّل خمس شغلانات، وبيلغي اتنين منهم بس، والنتيجة بتتجمع في قايمة واحدة. | `results: ok,AbortError,ok,AbortError,ok` / `ok count: 3` / `abort count: 2` |
 
 ## خطوات اللاب
 
@@ -33,6 +42,24 @@ sh regen.sh && echo REGENOK
 8. شغّل سكريبت التوليد من جوه المجلد، واتأكد إن سطر REGENOK اطبع، وقارن البصمات.
 
 9. اكتب في ملف التسليم جدول فيه كل تجربة، والخطأ اللي طلع، وهل الشغل كمل، وعدد المستمعين.
+
+## exp_signal.cjs
+
+```
+const c = new AbortController();
+console.log('before abort:', c.signal.aborted);
+c.abort('user left');
+console.log('after abort:', c.signal.aborted);
+console.log('reason:', String(c.signal.reason));
+```
+
+## exp_signal.out
+
+```
+before abort: false
+after abort: true
+reason: user left
+```
 
 ## exp_abort_err.cjs
 
@@ -82,6 +109,44 @@ fired after: 11
 aborted: true
 ```
 
+## exp_timeout.cjs
+
+```
+function withTimeout(ms) {
+  const c = new AbortController();
+  const t = setTimeout(() => c.abort('timeout'), ms);
+  return { signal: c.signal, done: () => clearTimeout(t) };
+}
+const guard = withTimeout(60);
+const work = new Promise((resolve) => setTimeout(() => resolve('finished'), 200));
+work.then((v) => console.log('work value:', v));
+guard.signal.addEventListener('abort', () => console.log('guard aborted:', String(guard.signal.reason)));
+setTimeout(() => { guard.done(); console.log('guard cleared'); }, 150);
+```
+
+## exp_timeout.out
+
+```
+guard aborted: timeout
+guard cleared
+work value: finished
+```
+
+## exp_race.cjs
+
+```
+const slow = new Promise((resolve) => setTimeout(() => { console.log('slow still finished'); resolve('slow'); }, 150));
+const timer = new Promise((resolve) => setTimeout(() => resolve('timer'), 50));
+Promise.race([slow, timer]).then((winner) => console.log('winner:', winner));
+```
+
+## exp_race.out
+
+```
+winner: timer
+slow still finished
+```
+
 ## exp_many.cjs
 
 ```
@@ -112,62 +177,6 @@ Promise.all(jobs).then((r) => {
 results: ok,AbortError,ok,AbortError,ok
 ok count: 3
 abort count: 2
-```
-
-## exp_race.cjs
-
-```
-const slow = new Promise((resolve) => setTimeout(() => { console.log('slow still finished'); resolve('slow'); }, 150));
-const timer = new Promise((resolve) => setTimeout(() => resolve('timer'), 50));
-Promise.race([slow, timer]).then((winner) => console.log('winner:', winner));
-```
-
-## exp_race.out
-
-```
-winner: timer
-slow still finished
-```
-
-## exp_signal.cjs
-
-```
-const c = new AbortController();
-console.log('before abort:', c.signal.aborted);
-c.abort('user left');
-console.log('after abort:', c.signal.aborted);
-console.log('reason:', String(c.signal.reason));
-```
-
-## exp_signal.out
-
-```
-before abort: false
-after abort: true
-reason: user left
-```
-
-## exp_timeout.cjs
-
-```
-function withTimeout(ms) {
-  const c = new AbortController();
-  const t = setTimeout(() => c.abort('timeout'), ms);
-  return { signal: c.signal, done: () => clearTimeout(t) };
-}
-const guard = withTimeout(60);
-const work = new Promise((resolve) => setTimeout(() => resolve('finished'), 200));
-work.then((v) => console.log('work value:', v));
-guard.signal.addEventListener('abort', () => console.log('guard aborted:', String(guard.signal.reason)));
-setTimeout(() => { guard.done(); console.log('guard cleared'); }, 150);
-```
-
-## exp_timeout.out
-
-```
-guard aborted: timeout
-guard cleared
-work value: finished
 ```
 
 ## regen.sh
