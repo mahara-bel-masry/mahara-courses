@@ -1,0 +1,11 @@
+regen 2026-12-06T21:40:18Z
+node v22.23.5
+typescript Version 5.9.3
+platform Linux x86_64
+tz Africa/Cairo
+ex_anyparam same
+ex_exactopt same
+ex_fallthrough same
+ex_nullcheck same
+ex_unused same
+ex_variance same

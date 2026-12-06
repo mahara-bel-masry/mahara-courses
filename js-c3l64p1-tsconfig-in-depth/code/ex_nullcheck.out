@@ -1,0 +1,3 @@
+errors with the null check off 0
+errors with the null check on 1
+the null check caught the missing guard true
