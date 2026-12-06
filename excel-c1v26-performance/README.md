@@ -2,8 +2,8 @@
 
 كورس: Data Analysis & BI، Excel (الكورس 1) — الدرس 26 من سلسلة الدبلومة.
 
-- الجزء 1 من 2: هيضاف بعد النشر
-- الجزء 2 من 2: هيضاف بعد النشر
+- الجزء 1 من 2: https://www.youtube.com/watch?v=JSRhL7oNoyU
+- الجزء 2 من 2: https://www.youtube.com/watch?v=s4YiWXrsIAY
 
 ## اللي جوه الحزمة
 - `script/part1-script.txt` و`script/part2-script.txt`: نص الحلقتين زي ما اتسجل.
