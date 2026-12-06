@@ -1,0 +1,3 @@
+errors without readonly 0
+errors with readonly 1
+message has readonly true

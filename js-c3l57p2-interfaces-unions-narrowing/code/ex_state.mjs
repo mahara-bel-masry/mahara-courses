@@ -1,0 +1,10 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const head = "export {};\ntype Ev = { t: 'load' } | { t: 'ok'; data: string } | { t: 'fail'; code: number };\ntype St = 'idle' | 'busy' | 'done' | 'error';\nfunction assertNever(x: never): never {\n  throw new Error('unhandled');\n}\nfunction next(s: St, e: Ev): St {\n  if (e.t === 'load') return 'busy';\n  if (e.t === 'ok') return 'done';\n";
+const full = { 'main.ts': head + "  if (e.t === 'fail') return 'error';\n  return assertNever(e);\n}\nconsole.log(next('idle', { t: 'load' }));\n" };
+const half = { 'main.ts': head + "  return assertNever(e);\n}\nconsole.log(next('idle', { t: 'load' }));\n" };
+const a = runTsc('stfull', full);
+const b = runTsc('sthalf', half);
+console.log('errors all events', a.errors);
+console.log('errors missing event', b.errors);
+console.log('message has code', b.out.includes('never'));
+clean(a.dir); clean(b.dir);

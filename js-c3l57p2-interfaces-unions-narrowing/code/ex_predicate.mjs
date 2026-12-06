@@ -1,0 +1,10 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const head = "export {};\ntype Shape = { kind: 'circle'; r: number } | { kind: 'square'; s: number };\n";
+const withPred = head + "function isCircle(v: Shape): v is { kind: 'circle'; r: number } {\n  return v.kind === 'circle';\n}\nconst list: Shape[] = [{ kind: 'circle', r: 1 }];\nfor (const v of list) {\n  if (isCircle(v)) console.log(v.r * 2);\n}\n";
+const plain = head + "function isCircle(v: Shape): boolean {\n  return v.kind === 'circle';\n}\nconst list: Shape[] = [{ kind: 'circle', r: 1 }];\nfor (const v of list) {\n  if (isCircle(v)) console.log(v.r * 2);\n}\n";
+const a = runTsc('predyes', { 'main.ts': withPred });
+const b = runTsc('predno', { 'main.ts': plain });
+console.log('errors with predicate', a.errors);
+console.log('errors with boolean', b.errors);
+console.log('message has predicate', b.out.includes('does not exist'));
+clean(a.dir); clean(b.dir);

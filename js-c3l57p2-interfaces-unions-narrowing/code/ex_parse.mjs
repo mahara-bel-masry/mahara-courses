@@ -1,0 +1,11 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const head = "export {};\ntype Role = 'admin' | 'editor' | 'viewer';\nfunction parseRole(s: string): Role {\n";
+const cast = { 'main.ts': head + "  return s as Role;\n}\nconsole.log(parseRole('admin'));\n" };
+const check = { 'main.ts': head + "  if (s === 'admin' || s === 'editor' || s === 'viewer') return s;\n  throw new Error('bad role');\n}\nconsole.log(parseRole('admin'));\n" };
+const a = runTsc('parseok', cast);
+const b = runTsc('parsebad', { 'main.ts': head + "  return s;\n}\nconsole.log(parseRole('admin'));\n" });
+const c = runTsc('parsefull', check);
+console.log('errors cast', a.errors);
+console.log('errors unchecked return', b.errors);
+console.log('errors validated', c.errors);
+clean(a.dir); clean(b.dir); clean(c.dir);
