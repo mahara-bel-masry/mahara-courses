@@ -1,0 +1,5 @@
+bytes one export 66
+bytes two exports 119
+difference 53
+sub marker in one false
+sub marker in both true

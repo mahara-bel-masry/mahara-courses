@@ -1,0 +1,5 @@
+pure call dropped true
+impure call kept true
+bytes pure 26
+bytes impure 79
+difference 53

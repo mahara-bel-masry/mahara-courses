@@ -1,0 +1,5 @@
+side effect import kept true
+unused export keeps effect true
+pure module dropped true
+bytes with effect 50
+bytes without effect 23
