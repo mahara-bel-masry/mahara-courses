@@ -1,0 +1,59 @@
+Lesson 26 voice notes. The chunk files are the final spoken text: every English term, name and code word is written in Arabic letters, and there are no digits. This table shows how each one was written, so the voice reads it the same way in every chunk.
+
+WORDS (written form	spoken)
+support.microsoft.com	سابورت دوت مايكروسوفت دوت كوم
+learn.microsoft.com	ليرن دوت مايكروسوفت دوت كوم
+Change formula recalculation, iteration, or precision in Excel	تشانج فورميولا ريكالكوليشن إتريشن أور بريسيجن إن إكسل
+Save an Excel workbook for compatibility with earlier versions of Excel	سيف إن إكسل ووركبوك فور كومباتيبيليتي ويذ إيرليير فيرجنز أوف إكسل
+Overview of formulas in Excel	أوفر فيو أوف فورميولاز إن إكسل
+Excel performance: Improving calculation performance	إكسل بيرفورمانس إمبروفينج كالكوليشن بيرفورمانس
+Microsoft	مايكروسوفت
+LibreOffice	ليبر أوفيس
+Compatibility Checker	كومباتيبيليتي تشيكر
+Compatibility	كومباتيبيليتي
+Checker	تشيكر
+workbook volatility	ووركبوك فولاتيليتي
+volatility	فولاتيليتي
+Maximum Iterations	ماكسيموم إتريشنز
+Maximum Change	ماكسيموم تشانج
+Iterations	إتريشنز
+Calculate Now	كالكوليت ناو
+Calculate Sheet	كالكوليت شيت
+Calculate	كالكوليت
+Formulas	فورميولاز
+Calculation	كالكوليشن
+Data Model	داتا موديل
+Python	بايثون
+Excel	إكسل
+Shift	شيفت
+Ctrl	كنترول
+Alt	ألت
+F9	إف تسعة
+R1C1	آر واحد سي واحد
+A1	إيه واحد
+A9	إيه تسعة
+RAND	راند
+NOW	ناو
+TODAY	توداي
+OFFSET	أوفست
+INDIRECT	إنديركت
+CELL	سيل
+INFO	إنفو
+INDEX	إندكس
+ROWS	رووز
+COLUMNS	كولومز
+AREAS	إيرياز
+COUNTA	كاونت إيه
+XLOOKUP	إكس لوك أب
+LAA	إل إيه إيه
+xlsx	إكس إل إس إكس
+xls	إكس إل إس
+NOTES	نوتس
+Change File Type	تشانج فايل تايب
+File Type	فايل تايب
+File	فايل
+Save	سيف
+Type	تايب
+Export	إكسبورت
+Sheet	شيت
+Now	ناو
