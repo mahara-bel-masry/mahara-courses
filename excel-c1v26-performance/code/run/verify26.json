@@ -1,0 +1,22 @@
+{
+ "nonvol_ms_per_recalc": 0.6291946308724832,
+ "vol_ms_per_recalc": 1.153846153846154,
+ "vol_over_nonvol_ratio": 1.8338461538461541,
+ "sum_check_expected": 200010000,
+ "sum_check_lo": 200010000,
+ "sum_check_match": true,
+ "sum_after_edit_expected": 201009998,
+ "sum_after_edit_lo": 201009998,
+ "sum_after_edit_match": true,
+ "manual_stale_value_equals_initial": true,
+ "nonvol_stable": true,
+ "rand_changed": true,
+ "conv100_value": 19.9998474121094,
+ "conv100_gap_to_20": 0.000152587890600131,
+ "conv100_within_epsilon": true,
+ "conv5_error": 523,
+ "circ_noiter_error": 522,
+ "circ_iter_error": 523,
+ "iter_enabled_readback": "True",
+ "fill_40000_cells_s": 2.0
+}
