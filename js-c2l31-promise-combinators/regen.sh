@@ -6,4 +6,4 @@ done
 # Promise.try is native in Node 24+; on older Node we load the shim so the output is identical.
 node -r ./node22-promise-try.cjs exp_try.cjs > exp_try.out
 ls -1 *.cjs *.out regen.sh | sort > file_list.txt
-sha256sum *.cjs *.out file_list.txt regen.sh > sha256sums.txt
+sha256sum *.cjs *.out file_list.txt regen.sh README.md > sha256sums.txt
