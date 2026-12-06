@@ -25,3 +25,7 @@ sh regen.sh
 cd code
 sha256sum -c sha256sums.txt
 ```
+
+## ملاحظة على التشغيل
+
+الحزمة دي مش بتيجي بـ`package-lock.json`، فـ`npm install` بيولّد واحد. و`regen.sh` بيحسب كل ملفات الفولدر، فبيضيف سطر الـlock في `sha256sums.txt`. يعني بعد التشغيل `git status` بيبان فيه `node_modules/` و`package-lock.json` و`sha256sums.txt`، والملفات المسلّمة نفسها (السكربتات والنواتج) ما بتتغيرش ولا بايت.
