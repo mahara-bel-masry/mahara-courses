@@ -1,51 +1,21 @@
-# DE 2.6 — قراءة وكتابة الملفات: CSV وJSON وExcel وParquet
+# مهارة بالمصري | Mahara Bel Masry
 
-كورس هندسة البيانات — الكورس التاني، الدرس السادس. الجزء الأول والجزء التاني.
+مكتبة ملفات الدروس لقناة «مهارة بالمصري» على يوتيوب.
 
-الدرس بيقيس خمس صور لنفس البيانات (CSV، JSON، NDJSON، Excel، Parquet): الحجم بالبايت، ووقت الكتابة، ووقت القراءة. وكل رقم في الفيديو طالع من اللوجات اللي في فولدر `run`.
+القناة: https://www.youtube.com/channel/UCQG0by_yczax52siCm0i8cA
 
-## التشغيل
+## الكورسات
 
-```bash
-bash lab.sh
-```
+| الكورس | الدروس المنشورة | قائمة التشغيل |
+|---|---|---|
+| [الذكاء الاصطناعي للشغل من الصفر](./ai-course/) | 18 | [يوتيوب](https://www.youtube.com/playlist?list=PLRyboCcG9HUw) |
+| [تراك هندسة البيانات من الصفر](./data-engineering/) | 13 | [يوتيوب](https://www.youtube.com/playlist?list=PLd1v_Eand3P0) |
+| [تراك Forward Deployed Engineer FDE](./fde/) | قيد التحديث | — |
+| [دبلومة Generative AI](./genai/) | 27 | [يوتيوب](https://www.youtube.com/playlist?list=PLDqrxUtbW-pw) |
+| [دبلومة Data Analysis & BI](./dabi/) | 30 | [يوتيوب](https://www.youtube.com/playlist?list=PLcJxM4KHPMEA) |
+| [دبلومة Advanced JavaScript](./js/) | 46 | [يوتيوب](https://www.youtube.com/playlist?list=PLRgN0MRehRg8) |
+| [دبلومة Front End](./fe/) | 2 | [يوتيوب](https://www.youtube.com/playlist?list=PLc6q0-QWtb2s) |
 
-- محتاج Python 3.13.
-- الخطوات من 13 لـ21 بتعمل venv وتركّب `pandas` و `openpyxl` و `pyarrow`، فمحتاجة إنترنت مرة واحدة.
-- كل خطوة بتكتب لوجها في `run/NN-اسم-الخطوة.out`، ونفس اللوجات دي هي اللي في الفيديو.
+الفيديوهات على يوتيوب بس. هنا روابط الدروس وملفات PDF والكود لكل درس بعد نزوله.
 
-## الخطوات (21)
-
-| # | الخطوة | اللي بتثبته |
-|---|--------|-------------|
-| 01 | make-data | 100,000 صف، 7 أعمدة، 6,131,367 بايت، ونسخة فيها 6 صفوف بايظة |
-| 02 | csv-write-read | قراية وكتابة CSV، نفس المقاس بالبايت |
-| 03 | naive-split | 12,500 سطر بعدد أعمدة غلط لما تقسم على الفاصلة |
-| 04 | quoting | التنصيص، ومقاس QUOTE_ALL مقابل QUOTE_MINIMAL |
-| 05 | encoding | utf-8 و utf-8-sig و cp1256 و latin-1 |
-| 06 | newline | خانة فيها سطر مكسور، و `newline=''` |
-| 07 | dictreader | DictReader و DictWriter، والأعمدة الغلط |
-| 08 | json | نفس البيانات كـ JSON، والأنواع محفوظة |
-| 09 | json-traps | NaN مش رقم قانوني، و `ensure_ascii` |
-| 10 | ndjson | صف في كل سطر، وفرق الذاكرة |
-| 11 | chunks | قراية ملف كبير على دفعات |
-| 12 | measure | جدول CSV و JSON و NDJSON |
-| 13 | venv | تركيب pandas و openpyxl و pyarrow |
-| 14 | read-csv | الأنواع، وكود الفرع اللي بيضيع صفره |
-| 15 | pandas-write | to_csv و to_json |
-| 16 | excel | to_excel و read_excel، وضياع الأصفار |
-| 17 | parquet | to_parquet و read_parquet، والأنواع محفوظة |
-| 18 | compare | جدول الخمس صور |
-| 19 | compress | none و snappy و gzip و csv.gz |
-| 20 | dtype-trap | عمود نصي بسبب صف واحد، والفلوس بالـ float |
-| 21 | pipeline | الخط كامل: اقرا، نظّف، اكتب، وقيس |
-
-## الأرقام الأساسية (من `run/`)
-
-- CSV: 6.13MB · JSON: 15.93MB · NDJSON: 14.98MB · XLSX: 3.93MB · Parquet: 1.03MB — نفس الـ100,000 صف.
-- Parquet أصغر من CSV بست مرات، وأسرع في القراية والكتابة.
-- الخط الكامل: 100,006 صف دخلوا، 100,000 طلعوا، 6 اترفضوا، والإيراد 63,063,927.37 مطابق للملف النضيف.
-
-## فيديوهات الدرس
-
-هيضاف بعد النشر.
+الشرح في الفيديوهات بصوت مولّد بالذكاء الاصطناعي.
