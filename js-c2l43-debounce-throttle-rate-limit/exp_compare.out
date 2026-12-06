@@ -1,0 +1,4 @@
+raw 5
+debounce 1
+throttle 3
+ratelimit 2
