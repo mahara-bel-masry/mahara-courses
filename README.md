@@ -6,9 +6,15 @@
 
 ## الكورسات
 
-- [الذكاء الاصطناعي للشغل من الصفر](./ai-course/)
-- [تراك هندسة البيانات من الصفر](./data-engineering/)
-- [تراك Forward Deployed Engineer FDE](./fde/)
+| الكورس | الدروس المنشورة | قائمة التشغيل |
+|---|---|---|
+| [الذكاء الاصطناعي للشغل من الصفر](./ai-course/) | 18 | [يوتيوب](https://www.youtube.com/playlist?list=PLRyboCcG9HUw) |
+| [تراك هندسة البيانات من الصفر](./data-engineering/) | 13 | [يوتيوب](https://www.youtube.com/playlist?list=PLd1v_Eand3P0) |
+| [تراك Forward Deployed Engineer FDE](./fde/) | قيد التحديث | — |
+| [دبلومة Generative AI](./genai/) | 27 | [يوتيوب](https://www.youtube.com/playlist?list=PLDqrxUtbW-pw) |
+| [دبلومة Data Analysis & BI](./dabi/) | 30 | [يوتيوب](https://www.youtube.com/playlist?list=PLcJxM4KHPMEA) |
+| [دبلومة Advanced JavaScript](./js/) | 46 | [يوتيوب](https://www.youtube.com/playlist?list=PLRgN0MRehRg8) |
+| [دبلومة Front End](./fe/) | 2 | [يوتيوب](https://www.youtube.com/playlist?list=PLc6q0-QWtb2s) |
 
 الفيديوهات على يوتيوب بس. هنا روابط الدروس وملفات PDF والكود لكل درس بعد نزوله.
 
