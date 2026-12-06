@@ -1,0 +1,54 @@
+# دبلومة Advanced JavaScript
+
+قائمة التشغيل: https://www.youtube.com/playlist?list=PLRgN0MRehRg8
+
+الملفات هنا في الريبو، والفيديوهات على يوتيوب بس.
+
+| الدرس | الفولدر | الفيديو |
+|---|---|---|
+| مقدمة الدبلومة | [advjs-diploma-intro](../advjs-diploma-intro/) | [فيديو](https://www.youtube.com/watch?v=qkCYc1EXt_c) |
+| مدخل الكورس 1 | [advjs-c1l0-course-intro](../advjs-c1l0-course-intro/) | [فيديو](https://www.youtube.com/watch?v=CzXTu0SXkxI) |
+| الدرس 1 | [advjs-c1l1-how-js-runs](../advjs-c1l1-how-js-runs/) | [فيديو](https://www.youtube.com/watch?v=LX8b8hAtB14) |
+| الدرس 2 | [advjs-c1l2-execution-context-lexical-environment](../advjs-c1l2-execution-context-lexical-environment/) | [فيديو](https://www.youtube.com/watch?v=heMa-AP0ScY) |
+| الدرس 3 | [advjs-c1l3-values-copies-comparison](../advjs-c1l3-values-copies-comparison/) | [فيديو](https://www.youtube.com/watch?v=lU1oucLwhOM) |
+| الدرس 4 | [advjs-c1l4-type-conversion](../advjs-c1l4-type-conversion/) | [فيديو](https://www.youtube.com/watch?v=SEV-tTxtx1o) |
+| الدرس 5 | [advjs-c1l5-scope-and-tdz](../advjs-c1l5-scope-and-tdz/) | [فيديو](https://www.youtube.com/watch?v=X7YCXC-1noc) |
+| الدرس 6 | [advjs-c1l6-hoisting-execution-order](../advjs-c1l6-hoisting-execution-order/) | [فيديو](https://www.youtube.com/watch?v=IkI_jWbLzkw) |
+| الدرس 7 | [advjs-c1l7-closures](../advjs-c1l7-closures/) | [فيديو](https://www.youtube.com/watch?v=UnK48YL3RtY) |
+| الدرس 8 | [advjs-c1l8-closures-in-practice](../advjs-c1l8-closures-in-practice/) | [فيديو](https://www.youtube.com/watch?v=fTuKNRZUOhU) |
+| الدرس 9 | [advjs-c1l9-this-four-rules](../advjs-c1l9-this-four-rules/) | [فيديو](https://www.youtube.com/watch?v=9Ppvc0P5cPM) |
+| الدرس 10 | [js-c1l10-call-apply-bind](../js-c1l10-call-apply-bind/) | [فيديو](https://www.youtube.com/watch?v=HumOxofyGyY) |
+| الدرس 11 | [js-c1l11-arrow-functions](../js-c1l11-arrow-functions/) | [فيديو](https://www.youtube.com/watch?v=47J9VrLsXQk) |
+| الدرس 12 | [js-c1l12-prototype-chain](../js-c1l12-prototype-chain/) | [فيديو](https://www.youtube.com/watch?v=f4Q--RI3qPM) |
+| الدرس 13 | [js-c1l13-classes](../js-c1l13-classes/) | [فيديو](https://www.youtube.com/watch?v=8VpFSQOJrmo) |
+| الدرس 14 | [js-c1l14-private-fields](../js-c1l14-private-fields/) | [فيديو](https://www.youtube.com/watch?v=e3wBUhJRT_k) |
+| الدرس 15 | [js-c1l15-property-descriptors](../js-c1l15-property-descriptors/) | [فيديو](https://www.youtube.com/watch?v=q1UHW5QBn50) |
+| الدرس 16 | [js-c1l16-immutability](../js-c1l16-immutability/) | [فيديو](https://www.youtube.com/watch?v=XY5h7pZ5cYk) |
+| الدرس 17 | [js-c1l17-symbols-proxy-reflect](../js-c1l17-symbols-proxy-reflect/) | [فيديو](https://www.youtube.com/watch?v=lRuad9xChoc) |
+| الدرس 18 | [js-c1l18-iterables-iterators](../js-c1l18-iterables-iterators/) | [فيديو](https://www.youtube.com/watch?v=qtkpGXGqSmA) |
+| الدرس 19 | [js-c1l19-generators-lazy](../js-c1l19-generators-lazy/) | [فيديو](https://www.youtube.com/watch?v=MEE5DFRpNYM) |
+| الدرس 20 | [js-c1l20-iterator-helpers](../js-c1l20-iterator-helpers/) | [فيديو](https://www.youtube.com/watch?v=K7qziEnoVR8) |
+| الدرس 21 | [js-c1l21-map-set-weak](../js-c1l21-map-set-weak/) | [فيديو](https://www.youtube.com/watch?v=9qohbozLJF8) |
+| الدرس 22 | [js-c1l22-numbers-strings-precision](../js-c1l22-numbers-strings-precision/) | [فيديو](https://www.youtube.com/watch?v=uQ6259rJP9I) |
+| الدرس 23 | [js-c1l23-date-temporal](../js-c1l23-date-temporal/) | [فيديو](https://www.youtube.com/watch?v=5IAAAUuyMMc) |
+| الدرس 24 | [js-c1l24-errors-hierarchy-causes](../js-c1l24-errors-hierarchy-causes/) | [فيديو](https://www.youtube.com/watch?v=HrpQsOQkkJw) |
+| الدرس 25 | [js-c1l25-json-serialization-traps](../js-c1l25-json-serialization-traps/) | [فيديو](https://www.youtube.com/watch?v=-VqXsxmvn5U) |
+| الدرس 26 | [js-c1l26-tiny-utils](../js-c1l26-tiny-utils/) | [فيديو](https://www.youtube.com/watch?v=_FRRKWXnDUE) |
+| الدرس 27 | [js-c2l27-event-loop-microtasks](../js-c2l27-event-loop-microtasks/) | [فيديو](https://www.youtube.com/watch?v=5fSCyOVJg1Q) |
+| الدرس 28 | [js-c2l28p1-timers](../js-c2l28p1-timers/) | [فيديو](https://www.youtube.com/watch?v=puiiKQKMZ_o) |
+| الدرس 29 | [js-c2l29-callbacks](../js-c2l29-callbacks/) | [فيديو](https://www.youtube.com/watch?v=rtVeDuf6ILk) |
+| الدرس 30 | [js-c2l30-promises-states](../js-c2l30-promises-states/) | [فيديو](https://www.youtube.com/watch?v=tlQ9RECm2WE) |
+| الدرس 31 | [js-c2l31-promise-combinators](../js-c2l31-promise-combinators/) | [فيديو](https://www.youtube.com/watch?v=6iwR_4zyP1M) |
+| الدرس 32 | [js-c2l32-async-await-under-the-hood](../js-c2l32-async-await-under-the-hood/) | [فيديو](https://www.youtube.com/watch?v=E6fupk-WB2o) |
+| الدرس 33 | [js-c2l33-async-error-handling](../js-c2l33-async-error-handling/) | [فيديو](https://www.youtube.com/watch?v=lIXCFMtuSJQ) |
+| الدرس 34 | [js-c2l34-concurrency-control](../js-c2l34-concurrency-control/) | [فيديو](https://www.youtube.com/watch?v=xPVtsCik2zA) |
+| الدرس 35 | [js-c2l35p1-cancellation-abortcontroller](../js-c2l35p1-cancellation-abortcontroller/) | [فيديو](https://www.youtube.com/watch?v=5_KvIvqWclM) |
+| الدرس 36 | [js-c2l36-retry-backoff-jitter](../js-c2l36-retry-backoff-jitter/) | [فيديو](https://www.youtube.com/watch?v=T5T9JYXUV9s) |
+| الدرس 37 | [js-c2l37-fetch-http](../js-c2l37-fetch-http/) | [فيديو](https://www.youtube.com/watch?v=WYCGx1Rt4Uc) |
+| الدرس 38 | [js-c2l38-web-streams](../js-c2l38-web-streams/) | [فيديو](https://www.youtube.com/watch?v=T0pwIRKSwpw) |
+| الدرس 40 | [js-c2l40-worker-threads-web-workers](../js-c2l40-worker-threads-web-workers/) | [فيديو](https://www.youtube.com/watch?v=t-qwgq7ewbY) |
+| الدرس 41 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=t1-03_CCi4I) |
+| الدرس 42 | [js-c2l42-reactive-patterns](../js-c2l42-reactive-patterns/) | [فيديو](https://www.youtube.com/watch?v=8tPg15T44ug) |
+| الدرس 43 | [js-c2l43-debounce-throttle-rate-limit](../js-c2l43-debounce-throttle-rate-limit/) | [فيديو](https://www.youtube.com/watch?v=6Fn2MaMRXTM) |
+| الدرس 48 | [js-c2l48-resilient-network-client](../js-c2l48-resilient-network-client/) | [فيديو](https://www.youtube.com/watch?v=dxDopG9xH44) |
+| الدرس 49 | [js-c3l49-modules-esm-commonjs](../js-c3l49-modules-esm-commonjs/) | [فيديو](https://www.youtube.com/watch?v=9kQAPa--Pzc) |
