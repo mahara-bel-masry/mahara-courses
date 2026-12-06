@@ -33,6 +33,6 @@
 | الدرس 23 | [excel-c1v23-pmt-nper-fv](../excel-c1v23-pmt-nper-fv/) | [فيديو](https://www.youtube.com/watch?v=ScxVo75zNUc) |
 | الدرس 24 | [excel-c1v24-macros](../excel-c1v24-macros/) | [فيديو](https://www.youtube.com/watch?v=0Zxv6qbSrwE) |
 | الدرس 25 | [excel-c1v25-dashboard](../excel-c1v25-dashboard/) | [فيديو](https://www.youtube.com/watch?v=iCzXa8BpC88) |
-| الدرس 26 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=JSRhL7oNoyU) |
+| الدرس 26 | [excel-c1v26-performance](../excel-c1v26-performance/) | [فيديو](https://www.youtube.com/watch?v=JSRhL7oNoyU) |
 | الدرس 29 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=qRzl_z7RdqA) |
 | الدرس 30 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=6pLks3lhDMk) |
