@@ -1,0 +1,12 @@
+3dd58ee3c8e3634b2265831bd2e32a7d197051cc4b91be4d2c67dc9248bc3345  ./README.md
+7b4e2911e4323cb11e08784f61e889e55aa84a157b39833a2d44069ae4213cfb  ./chapters-part1.txt
+9d7d3b7e90690605cffaf9839fdeee50443955164c04f25cd4f2a0b1ccdf38c3  ./chapters-part2.txt
+dcf8e6bd00fd3d3b65dcaeacfe7153c926ab41bfb9dcbd690d959e6e89be11a2  ./code/PRONUNCIATION-26.txt
+f5b04f06e7cf29e7dca6d3ff914839f8eb589446e84b49f5f71ac7bfa237e3ca  ./code/gen_perf.py
+ab000460026b8cbe3d00951c777157746ddb7d47ae9bfec4312e3cf8befe2093  ./code/run/basic_out26.txt
+7e8ef1d90555424a27a47f6c6c5b0f003c9204bb100e9b1e384008bb06b89275  ./code/run/perf26.json
+e2d45fff78e12a5e35ab9115d3d62bc53b1880a31cefa3079dbb4ebf0decc786  ./code/run/verify26.json
+fc7d10e9c680e1924d1ffe31f40208102efe23df6564235dfd9b91f41fd5e117  ./code/verify_perf.py
+c51d026afe40cab2207a6429b2276c99a7d11d1ef3d1c58b16692480ea7636dd  ./description-p1-p2.pdf
+b9766f7be54a0c4069d58f0cefd866bd8f7b93183d921ae0ad38d5110eeeda9b  ./script/part1-script.txt
+b1fc8ba519b62961b83c0417c91324a3a7ec951d128a9732a90a31225b8cb972  ./script/part2-script.txt
