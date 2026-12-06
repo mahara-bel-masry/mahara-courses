@@ -1,0 +1,9 @@
+groups: web,api
+web count: 2
+api count: 1
+first web name: sara
+odd list: 1,3,5
+even list: 2,4
+letter keys: a,b
+a words: 2
+empty input keys: 0

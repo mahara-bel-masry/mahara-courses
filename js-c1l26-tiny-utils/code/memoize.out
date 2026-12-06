@@ -1,0 +1,21 @@
+memo first: 16
+memo second: 16
+calls after two calls: 1
+memo other arg: 25
+calls after three calls: 2
+cache size: 2
+cache keys: 4,5
+pair one: 3
+pair two: 4
+pair cache size: 2
+first only one: 3
+first only two: 3
+first only cache size: 1
+first only calls: 1
+object one: 1
+object two: 1
+object cache size: 2
+json key first: 1
+json key second: 1
+json key calls: 1
+json key cache size: 1

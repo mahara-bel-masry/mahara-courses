@@ -1,0 +1,13 @@
+pick keys: id,name
+pick name: sara
+pick has password: false
+omit keys: id,name,email
+omit has password: false
+omit keeps email: sara@example.com
+missing keys: id
+missing has phone: false
+original name: sara
+copy name: changed
+original length: 4
+filled keys: phone,id
+filled phone: null

@@ -1,0 +1,13 @@
+after first read: 9
+after second read: 3
+after cache size: 2
+after form tags: a,b,a
+after kept tags: a,b,a,c
+after page size type: number
+after page count: 1
+after last page: a,b,a
+after clamp: 5
+after group order: api,web
+after web count: 2
+after unique teams: web,api
+after unique first name: sara

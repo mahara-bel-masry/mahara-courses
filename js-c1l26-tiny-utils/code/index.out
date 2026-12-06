@@ -1,0 +1,7 @@
+export count: 10
+export names: chunk,clamp,debounce,deepClone,groupBy,memoize,omit,pick,pipe,uniqueBy
+all functions: true
+memoize type: function
+chunk works: 2
+clamp works: 10
+same module: true

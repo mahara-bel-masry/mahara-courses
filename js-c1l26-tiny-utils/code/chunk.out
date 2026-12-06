@@ -1,0 +1,10 @@
+chunk count: 3
+first chunk: 1,2,3
+last chunk: 7
+last length: 1
+exact split: 1-2|3-4
+bigger than list: 1
+bigger first length: 2
+empty: 0
+zero name: RangeError
+zero message: size must be a positive integer

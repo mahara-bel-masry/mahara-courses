@@ -1,0 +1,6 @@
+pipe result: value 8
+single function: 15
+pipe with limit: 20
+empty pipe name: TypeError
+empty pipe message: pipe needs at least one function
+order result: 3

@@ -1,4 +1,13 @@
-tests: 14
-passed: 14
-failed: 0
-suites: 2
+
+ RUN  v5.1.2 /downloads/l26/project
+
+ ✓ test/functions.test.js (8 tests) 5ms
+ ✓ test/objects.test.js (7 tests) 4ms
+ ✓ test/arrays.test.js (6 tests) 4ms
+ ✓ test/memoize.test.js (3 tests) 2ms
+
+ Test Files  4 passed (4)
+      Tests  24 passed (24)
+   Start at  02:51:15
+   Duration  360ms (import 44%, worker 21%, tests 19%, transform 15%)
+

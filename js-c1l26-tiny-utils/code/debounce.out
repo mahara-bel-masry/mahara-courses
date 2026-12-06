@@ -1,0 +1,6 @@
+calls before wait: 0
+debounced call with: third
+calls after wait: 1
+value kept: third
+cancelled calls: 0
+two separate waits: third,one,two

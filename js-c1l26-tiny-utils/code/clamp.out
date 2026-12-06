@@ -1,0 +1,10 @@
+inside: 5
+below: 1
+above: 10
+equal min: 1
+equal max: 10
+fraction: 0.5
+nan: NaN
+nan is nan: true
+reversed name: RangeError
+reversed message: min is bigger than max

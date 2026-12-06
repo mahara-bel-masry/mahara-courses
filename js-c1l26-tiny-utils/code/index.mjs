@@ -1,0 +1,10 @@
+import * as lib from '../project/src/index.js';
+const names = Object.keys(lib).sort();
+console.log('export count:', names.length);
+console.log('export names:', names.join(','));
+console.log('all functions:', names.every((name) => typeof lib[name] === 'function'));
+console.log('memoize type:', typeof lib.memoize);
+console.log('chunk works:', lib.chunk([1, 2, 3], 2).length);
+console.log('clamp works:', lib.clamp(99, 1, 10));
+const viaDefault = await import('../project/src/index.js');
+console.log('same module:', viaDefault === lib);

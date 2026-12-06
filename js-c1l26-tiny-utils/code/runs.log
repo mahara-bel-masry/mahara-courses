@@ -1,0 +1,8 @@
+$ /tmp/node-v26.13.1-linux-x64/bin/node --version
+v26.13.1
+$ uname -srm
+Linux 7.3.4 x86_64
+$ echo "$TZ"
+Africa/Cairo
+$ date
+Mon Nov 30 02:51:15 EET 2026
