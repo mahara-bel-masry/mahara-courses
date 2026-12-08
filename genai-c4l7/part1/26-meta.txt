@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التالت والتمانين في الكورس الرابع: فيتست من الصفر، الجزء الأول من اتنين
+artist=مهارة بالمصري
+album=الكورس الرابع
+comment=الجزء الأول من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=130760
+title=افتتاحية الجزء الأول من الدرس التالت والتمانين: من الخطة لأول ملف اختبار
+[CHAPTER]
+TIMEBASE=1/1000
+START=130760
+END=241200
+title=فيتست: الأداة اللي بتشغّل ملفات الاختبار
+[CHAPTER]
+TIMEBASE=1/1000
+START=241200
+END=346840
+title=الملفات اللي بتتولد مع المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=346840
+END=441840
+title=شكل ملف الاختبار: وصف ومجموعة وتأكيد
+[CHAPTER]
+TIMEBASE=1/1000
+START=441840
+END=579400
+title=تجربة: اختيار أول سلوك يتكتب له اختبار
+[CHAPTER]
+TIMEBASE=1/1000
+START=579400
+END=679760
+title=من السلوك لملف الاختبار: الاسم والمسار
+[CHAPTER]
+TIMEBASE=1/1000
+START=679760
+END=812080
+title=تجربة: قياس شكل الملف قبل التشغيل
+[CHAPTER]
+TIMEBASE=1/1000
+START=812080
+END=928320
+title=التأكيد الأول: المدخل والمخرج المتوقع
+[CHAPTER]
+TIMEBASE=1/1000
+START=928320
+END=1033680
+title=تجربة: الحالات الحدية على التأكيد
+[CHAPTER]
+TIMEBASE=1/1000
+START=1033680
+END=1152440
+title=أول تشغيل: من ملف النتايج لملخص السويت
+[CHAPTER]
+TIMEBASE=1/1000
+START=1152440
+END=1272520
+title=تجربة: بوابة القبول: نجاح ولا منع
+[CHAPTER]
+TIMEBASE=1/1000
+START=1272520
+END=1411880
+title=الأخطاء الشائعة في أول سويت
+[CHAPTER]
+TIMEBASE=1/1000
+START=1411880
+END=1513080
+title=اللي بيتقاس في أول سويت
+[CHAPTER]
+TIMEBASE=1/1000
+START=1513080
+END=1601240
+title=الخلاصة: أول اختبار بيشتغل مش أول ملف
