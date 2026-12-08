@@ -1,0 +1,4 @@
+a1 advance=500 fired=1 pending=2
+a2 advance=1000 fired=2 pending=1
+a3 advance=3000 fired=3 pending=0
+advances=3 fired=6
