@@ -1,0 +1,15 @@
+from common import versions, rule, sqlite_con
+
+versions()
+rule("the five aggregate functions")
+con = sqlite_con()
+q = ("SELECT count(*), count(qty), sum(qty), avg(qty), min(price), max(price) FROM orders")
+c, cq, sq, aq, mn, mx = con.execute(q).fetchone()
+print("count star", c)
+print("count qty", cq)
+print("sum qty", sq)
+print("avg qty", aq)
+print("min price", mn)
+print("max price", mx)
+print("revenue", con.execute("SELECT sum(price * qty) FROM orders").fetchone()[0])
+con.close()
