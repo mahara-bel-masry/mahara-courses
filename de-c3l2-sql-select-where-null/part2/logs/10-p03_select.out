@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== select everything and select columns
+columns returned by star 6
+rows returned by star 20
+columns returned by two named columns 2
+rows returned by two named columns 20
+first row by id (1, 'Cairo', 3, 25.0, '2025-01-04', 'paid')
