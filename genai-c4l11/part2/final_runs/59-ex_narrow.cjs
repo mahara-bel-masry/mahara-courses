@@ -1,0 +1,11 @@
+const fs = require('fs');
+const { makeService } = require('../proj/service.js');
+const { makeStore } = require('../proj/store-adapter.js');
+const clock = JSON.parse(fs.readFileSync('../proj/clock.json', 'utf8')).clock;
+const client = JSON.parse(fs.readFileSync('../proj/client.json', 'utf8')).client;
+const storeData = JSON.parse(fs.readFileSync('../proj/store.json', 'utf8'));
+const store = makeStore(storeData);
+makeService({ clock, client, store }).run();
+const used = [...new Set(store.used())];
+console.log(`methods=${used.join(',')}`);
+console.log(`count=${used.length} rows=${store.count()}`);
