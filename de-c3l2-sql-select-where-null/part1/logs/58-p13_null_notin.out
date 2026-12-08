@@ -1,0 +1,6 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== not in with and without a null in the list
+city not in cairo 10
+city not in cairo and giza 6
+city not in cairo and null 0
+city is not null and not cairo 10
