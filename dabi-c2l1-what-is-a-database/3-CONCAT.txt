@@ -1,0 +1,4 @@
+# الجزء 1
+cat C2-SQL1-P1_v3.mp4.part00 C2-SQL1-P1_v3.mp4.part01 C2-SQL1-P1_v3.mp4.part02 > C2-SQL1-P1_v3.mp4
+# الجزء 2
+cat C2-SQL1-P2_v3.mp4.part00 C2-SQL1-P2_v3.mp4.part01 C2-SQL1-P2_v3.mp4.part02 > C2-SQL1-P2_v3.mp4
