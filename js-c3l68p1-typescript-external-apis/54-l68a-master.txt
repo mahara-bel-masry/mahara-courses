@@ -1,0 +1,7 @@
+الماستر: master-final.mp4
+الحجم: 48313168 بايت
+sha256: 98376d7e2cad9f67f6d98f2ede11c5b6c082806d1ef5e5f65071e4d66947439e
+الفريمات: 41023 على شبكة 0.04 (فيديو 1640.920 ث = غلاف 4 ث + 274 كارت)
+قبل الفصول (master-plain.mp4): 48310407 بايت · sha256 b90375fced8408d0d8755a3a3b708126018cbfaa6e9d3bff71940fafe54369b1
+القياس: −14.74 LUFS · TP −1.58 · LRA 2.50 (volume=3.2dB, alimiter=limit=0.737)
+إعادة البناء: sh rebuild-master.sh (من الأجزاء التلاتة + CONCAT-parts-l68a.txt + meta.txt) وبيطلع نفس البصمتين اللي فوق
