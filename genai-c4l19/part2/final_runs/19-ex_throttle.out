@@ -1,0 +1,6 @@
+exit_code=0
+latency_added=400
+baseline_under_600=yes
+throttled_over_1200=yes
+slower=yes
+extra_wait_ge_600=yes

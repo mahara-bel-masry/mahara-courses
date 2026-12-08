@@ -1,0 +1,8 @@
+exit_code=0
+blocked_urls=1
+failed_requests=1
+blocked_requests=1
+blocked_reason=inspector
+ok_requests=4
+status_unchanged=yes
+count_value=42

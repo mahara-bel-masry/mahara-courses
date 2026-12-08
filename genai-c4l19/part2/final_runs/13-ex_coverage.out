@@ -1,0 +1,6 @@
+exit_code=0
+scripts_measured=2
+total_bytes=1959
+used_bytes=1959
+used_ratio_ge_half=yes
+scripts_with_unused=0

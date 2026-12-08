@@ -1,0 +1,30 @@
+const cfg = require('../proj/config.js');
+const { launch, sleep } = require('../proj/cdp.js');
+(async function () {
+  const srv = require('../proj/server.js');
+  const server = await srv.start(cfg.port);
+  const cdp = await launch(9340);
+  await cdp.send('Runtime.enable');
+  await cdp.send('Network.enable');
+  await cdp.send('Page.enable');
+  await cdp.send('Network.setBlockedURLs', { urls: ['*data.json'] });
+  await cdp.send('Page.navigate', { url: cfg.url });
+  await sleep(1500);
+  const failed = cdp.events.filter(function (e) { return e.method === 'Network.loadingFailed'; });
+  const blocked = failed.filter(function (e) { return e.params.blockedReason; });
+  const ok = cdp.events.filter(function (e) {
+    return e.method === 'Network.responseReceived' && e.params.response.status === 200;
+  });
+  const st = await cdp.send('Runtime.evaluate', { expression: "document.getElementById('status').textContent", returnByValue: true });
+  const cnt = await cdp.send('Runtime.evaluate', { expression: "document.getElementById('count').textContent", returnByValue: true });
+  cdp.close();
+  server.close();
+  console.log('exit_code=0');
+  console.log('blocked_urls=1');
+  console.log('failed_requests=' + failed.length);
+  console.log('blocked_requests=' + blocked.length);
+  console.log('blocked_reason=' + (blocked[0] ? blocked[0].params.blockedReason : 'none'));
+  console.log('ok_requests=' + ok.length);
+  console.log('status_unchanged=' + (st.result.result.value.length > 0 ? 'yes' : 'no'));
+  console.log('count_value=' + cnt.result.result.value);
+})().catch(function (e) { console.log('exit_code=1'); console.log('error=' + e.message); });

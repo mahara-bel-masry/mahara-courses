@@ -1,0 +1,8 @@
+exit_code=0
+metric_names=36
+has_nodes=yes
+has_heap=yes
+dom_nodes_ge_4=yes
+task_duration_positive=yes
+layout_count_ge_1=yes
+browser=Chrome/157.0.8103.78

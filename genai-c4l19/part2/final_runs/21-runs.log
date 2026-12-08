@@ -1,0 +1,13 @@
+# regen: bash regen.sh
+# node: v22.23.5
+# chrome: Google Chrome 157.0.8103.78 
+# packages: none (no npm install, no network)
+# platform: Linux 7.3.4 x86_64
+# tz: Africa/Cairo
+# project: ../proj/app.js, probe.js, page.html, data.json, slow.json, config.js, server.js, cdp.js, expected.json; outputs printed to stdout
+# order: perf, block, throttle, coverage, report
+same  ex_perf.out
+same  ex_block.out
+same  ex_throttle.out
+same  ex_coverage.out
+same  ex_report.out

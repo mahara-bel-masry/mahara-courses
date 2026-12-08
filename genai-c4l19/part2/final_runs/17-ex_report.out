@@ -1,0 +1,9 @@
+report_files=4
+report_lines=28
+perf_metrics=36
+block_blocked=1
+block_status_unchanged=yes
+throttle_slower=yes
+cover_scripts=2
+cover_unused=0
+all_exit_zero=yes

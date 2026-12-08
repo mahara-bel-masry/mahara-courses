@@ -1,0 +1,26 @@
+const cfg = require('../proj/config.js');
+const { launch, sleep } = require('../proj/cdp.js');
+(async function () {
+  const srv = require('../proj/server.js');
+  const server = await srv.start(cfg.port);
+  const cdp = await launch(9339);
+  await cdp.send('Runtime.enable');
+  await cdp.send('Page.enable');
+  await cdp.send('Performance.enable');
+  await cdp.send('Page.navigate', { url: cfg.url });
+  await sleep(1200);
+  const m = await cdp.send('Performance.getMetrics');
+  const map = {};
+  m.result.metrics.forEach(function (x) { map[x.name] = x.value; });
+  const names = Object.keys(map).sort();
+  cdp.close();
+  server.close();
+  console.log('exit_code=0');
+  console.log('metric_names=' + names.length);
+  console.log('has_nodes=' + (map.Nodes > 0 ? 'yes' : 'no'));
+  console.log('has_heap=' + (map.JSHeapUsedSize > 0 ? 'yes' : 'no'));
+  console.log('dom_nodes_ge_4=' + (map.Nodes >= 4 ? 'yes' : 'no'));
+  console.log('task_duration_positive=' + (map.TaskDuration > 0 ? 'yes' : 'no'));
+  console.log('layout_count_ge_1=' + (map.LayoutCount >= 1 ? 'yes' : 'no'));
+  console.log('browser=' + cdp.browser);
+})().catch(function (e) { console.log('exit_code=1'); console.log('error=' + e.message); });
