@@ -1,0 +1,9 @@
+{
+  "store": {
+    "rows": [
+      { "id": "a1", "saved": true },
+      { "id": "a2", "saved": true },
+      { "id": "a3", "saved": false }
+    ]
+  }
+}

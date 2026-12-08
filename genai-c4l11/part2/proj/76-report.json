@@ -1,0 +1,9 @@
+{
+  "report": {
+    "legacyTouches": 4,
+    "serviceTouches": 1,
+    "seamParams": 3,
+    "methods": 3,
+    "equal": true
+  }
+}
