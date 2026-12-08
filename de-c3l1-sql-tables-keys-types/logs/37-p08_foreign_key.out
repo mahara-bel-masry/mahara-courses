@@ -1,0 +1,11 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== a child row with no parent
+sqlite foreign_keys setting before 0
+orphan order accepted while the setting is off
+orders in the file now 13
+orders after removing it 12
+sqlite foreign_keys setting after 1
+orphan order rejected: IntegrityError: FOREIGN KEY constraint failed
+the duckdb check runs in memory
+duckdb orphan order rejected: ConstraintException
+duckdb orders in the file 0
