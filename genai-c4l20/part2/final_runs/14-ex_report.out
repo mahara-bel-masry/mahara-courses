@@ -1,0 +1,9 @@
+report_files=4
+report_lines=36
+attach_node=v22.23.5
+break_line=6
+break_frames=6
+watch_reads=3
+watch_third=30
+exception_class=RangeError
+all_exit_zero=yes

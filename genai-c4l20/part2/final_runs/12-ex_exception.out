@@ -1,0 +1,8 @@
+exit_code=0
+paused_reason=exception
+exception_class=RangeError
+exception_text=RangeError: divisor is zero
+frames=6
+top_function=ratio
+status=500
+body_error=yes

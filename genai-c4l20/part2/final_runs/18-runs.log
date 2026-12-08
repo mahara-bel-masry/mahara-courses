@@ -1,0 +1,13 @@
+# regen: bash regen.sh
+# node: v22.23.5
+# browser: none (the inspector is inside node itself, no browser is opened)
+# packages: none (no npm install, no network)
+# platform: Linux 7.3.4 x86_64
+# tz: Africa/Cairo
+# project: ../proj/config.js, data.json, expected.json, handler.js, server.js, cdp.js; outputs printed to stdout
+# order: attach, break, watch, exception, report
+same  ex_attach.out
+same  ex_break.out
+same  ex_watch.out
+same  ex_exception.out
+same  ex_report.out
