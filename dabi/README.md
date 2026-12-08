@@ -36,3 +36,5 @@
 | الدرس 26 | [excel-c1v26-performance](../excel-c1v26-performance/) | [فيديو](https://www.youtube.com/watch?v=JSRhL7oNoyU) |
 | الدرس 29 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=qRzl_z7RdqA) |
 | الدرس 30 | قيد التحديث | [فيديو](https://www.youtube.com/watch?v=6pLks3lhDMk) |
+| الدرس 31 | [excel-c1v31-docs-and-release](../excel-c1v31-docs-and-release/) | [فيديو](https://www.youtube.com/watch?v=rYudpW6byCY) |
+| SQL — الدرس 1 | [dabi-c2l1-what-is-a-database](../dabi-c2l1-what-is-a-database/) | [فيديو](https://www.youtube.com/watch?v=kAmgOag4Slk) |
