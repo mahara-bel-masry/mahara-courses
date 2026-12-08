@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== order by one column and by two
+cheapest first [(13, 8.0), (2, 12.5), (8, 15.0)]
+most expensive first [(3, 240.0), (11, 240.0), (5, 180.0)]
+by city then by qty [(None, 7), (None, 4), (None, 3), (None, 2)]
+where does a null city sort None
+where does a null city sort when descending Giza
