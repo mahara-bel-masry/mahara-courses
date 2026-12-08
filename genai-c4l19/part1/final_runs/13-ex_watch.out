@@ -1,0 +1,14 @@
+exit_code=0
+watch_count=4
+watch_1_expr=n + 1
+watch_1_value=42
+watch_1_type=number
+watch_2_expr=n
+watch_2_value=41
+watch_2_type=number
+watch_3_expr=typeof n
+watch_3_value=number
+watch_3_type=string
+watch_4_expr=document.title
+watch_4_value=صفحة العد
+watch_4_type=string

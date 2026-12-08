@@ -1,0 +1,6 @@
+exit_code=0
+parsed_count=2
+script_url=http://127.0.0.1:8126/app.js
+script_has_id=yes
+script_lines=17
+script_chars=395

@@ -1,0 +1,5 @@
+exit_code=0
+console_count=3
+console_1=log probe ready
+console_2=info probe waiting
+console_3=warning probe items 9
