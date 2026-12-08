@@ -1,0 +1,3042 @@
+{
+ "configs": [
+  [
+   "base",
+   {
+    "size": 2,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.6
+   }
+  ],
+  [
+   "chunk3",
+   {
+    "size": 3,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.6
+   }
+  ],
+  [
+   "k5",
+   {
+    "size": 2,
+    "overlap": 1,
+    "k": 5,
+    "threshold": 0.6
+   }
+  ],
+  [
+   "th70",
+   {
+    "size": 2,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.7
+   }
+  ]
+ ],
+ "runs": [
+  {
+   "name": "base",
+   "cfg": {
+    "size": 2,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.6
+   },
+   "order": null,
+   "items": 19,
+   "rows": [
+    {
+     "id": "S1-01",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-02",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S1-03",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S1-04",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-05",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-06",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S1-07",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S1-08",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "S2-01",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-02",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S2-03",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S2-04",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-05",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-06",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-07",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-08",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "S3-01",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-02",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D4"
+     ]
+    },
+    {
+     "id": "S3-03",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-04",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S3-05",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-06",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "U1-01",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.3333,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U1-02",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.625,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-03",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-04",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-05",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-06",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.6667,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-07",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U1-08",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8889,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D4"
+     ]
+    },
+    {
+     "id": "U2-01",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-02",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U2-03",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.0,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-04",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-05",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.25,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-06",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.2857,
+     "verdict": false,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "U3-01",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U3-02",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8333,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U3-03",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-04",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6667,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-05",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8889,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U3-06",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-01",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D1",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U4-02",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D5",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-03",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "U4-04",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D8",
+      "D8"
+     ]
+    },
+    {
+     "id": "U5-01",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U5-02",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.8,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-03",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U5-04",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "chunk3",
+   "cfg": {
+    "size": 3,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.6
+   },
+   "order": null,
+   "items": 11,
+   "rows": [
+    {
+     "id": "S1-01",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-02",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5",
+      "D2"
+     ]
+    },
+    {
+     "id": "S1-03",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-04",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S1-05",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-06",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-07",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "S1-08",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D6",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-01",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-02",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5",
+      "D2"
+     ]
+    },
+    {
+     "id": "S2-03",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-04",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S2-05",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-06",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-07",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "S2-08",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D6",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-01",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "S3-02",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D5",
+      "D8"
+     ]
+    },
+    {
+     "id": "S3-03",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-04",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "S3-05",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "S3-06",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D6",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-01",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.3333,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "U1-02",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.625,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-03",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-04",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U1-05",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "U1-06",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.6667,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "U1-07",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5",
+      "D2"
+     ]
+    },
+    {
+     "id": "U1-08",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8889,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D5",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-01",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "U2-02",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-03",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.0,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U2-04",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-05",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.625,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D5",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-06",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.2857,
+     "verdict": false,
+     "chunks": [
+      "D8",
+      "D6",
+      "D1"
+     ]
+    },
+    {
+     "id": "U3-01",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "U3-02",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8333,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U3-03",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8"
+     ]
+    },
+    {
+     "id": "U3-04",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6667,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U3-05",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8889,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5",
+      "D2"
+     ]
+    },
+    {
+     "id": "U3-06",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-01",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D6",
+      "D8",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U4-02",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-03",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D5",
+      "D8",
+      "D3"
+     ]
+    },
+    {
+     "id": "U4-04",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D1",
+      "D1",
+      "D8"
+     ]
+    },
+    {
+     "id": "U5-01",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-02",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-03",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.9,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-04",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D8",
+      "D5",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "k5",
+   "cfg": {
+    "size": 2,
+    "overlap": 1,
+    "k": 5,
+    "threshold": 0.6
+   },
+   "order": null,
+   "items": 19,
+   "rows": [
+    {
+     "id": "S1-01",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "S1-02",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S1-03",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S1-04",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "S1-05",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-06",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D1",
+      "D2",
+      "D6"
+     ]
+    },
+    {
+     "id": "S1-07",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-08",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-01",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "S2-02",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S2-03",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S2-04",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "S2-05",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-06",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D1",
+      "D2",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-07",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-08",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S3-01",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-02",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D5",
+      "D4"
+     ]
+    },
+    {
+     "id": "S3-03",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-04",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-05",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-06",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-01",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.3333,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "U1-02",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.625,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D1",
+      "D2",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-03",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-04",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "U1-05",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "U1-06",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.6667,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-07",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U1-08",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8889,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D5",
+      "D4"
+     ]
+    },
+    {
+     "id": "U2-01",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-02",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-03",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.0,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "U2-04",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "U2-05",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D5",
+      "D4"
+     ]
+    },
+    {
+     "id": "U2-06",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.2857,
+     "verdict": false,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-01",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "U3-02",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8333,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "U3-03",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1"
+     ]
+    },
+    {
+     "id": "U3-04",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6667,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D1",
+      "D2",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-05",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8889,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U3-06",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-01",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D8",
+      "D1",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U4-02",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2",
+      "D5",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-03",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D5",
+      "D4",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "U4-04",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D1",
+      "D1",
+      "D8",
+      "D8"
+     ]
+    },
+    {
+     "id": "U5-01",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "id": "U5-02",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.8,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D1",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-03",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D8",
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "id": "U5-04",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D5",
+      "D8",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "th70",
+   "cfg": {
+    "size": 2,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.7
+   },
+   "order": null,
+   "items": 19,
+   "rows": [
+    {
+     "id": "S1-01",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-02",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S1-03",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S1-04",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "S1-05",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S1-06",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S1-07",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S1-08",
+     "cls": "VERBATIM",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "S2-01",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-02",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "S2-03",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5714,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S2-04",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "S2-05",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "S2-06",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-07",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S2-08",
+     "cls": "PARAPHRASE",
+     "label": true,
+     "support": 0.7143,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "S3-01",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-02",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D4"
+     ]
+    },
+    {
+     "id": "S3-03",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "S3-04",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "S3-05",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "S3-06",
+     "cls": "NUMBERS_OK",
+     "label": true,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "U1-01",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.3333,
+     "verdict": false,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U1-02",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.625,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-03",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D2",
+      "D2",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-04",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-05",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D4",
+      "D4",
+      "D1"
+     ]
+    },
+    {
+     "id": "U1-06",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.6667,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U1-07",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8333,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U1-08",
+     "cls": "DRIFT",
+     "label": false,
+     "support": 0.8889,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D4"
+     ]
+    },
+    {
+     "id": "U2-01",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-02",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.4,
+     "verdict": false,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U2-03",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.0,
+     "verdict": false,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-04",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.5,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U2-05",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.25,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8"
+     ]
+    },
+    {
+     "id": "U2-06",
+     "cls": "ABSENT",
+     "label": false,
+     "support": 0.2857,
+     "verdict": false,
+     "chunks": [
+      "D8",
+      "D8",
+      "D7"
+     ]
+    },
+    {
+     "id": "U3-01",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U3-02",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8333,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U3-03",
+     "cls": "FLIP",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-04",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6667,
+     "verdict": false,
+     "chunks": [
+      "D6",
+      "D1",
+      "D1",
+      "D6"
+     ]
+    },
+    {
+     "id": "U3-05",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.8889,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    },
+    {
+     "id": "U3-06",
+     "cls": "FLIP",
+     "label": false,
+     "support": 0.6,
+     "verdict": false,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-01",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D7",
+      "D7",
+      "D6",
+      "D1",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U4-02",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D5",
+      "D5"
+     ]
+    },
+    {
+     "id": "U4-03",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D4",
+      "D8",
+      "D3",
+      "D3"
+     ]
+    },
+    {
+     "id": "U4-04",
+     "cls": "WRONG_DOC",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D8",
+      "D8"
+     ]
+    },
+    {
+     "id": "U5-01",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7778,
+     "verdict": true,
+     "chunks": [
+      "D1",
+      "D5",
+      "D1",
+      "D1"
+     ]
+    },
+    {
+     "id": "U5-02",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.8,
+     "verdict": true,
+     "chunks": [
+      "D5",
+      "D5",
+      "D1",
+      "D5"
+     ]
+    },
+    {
+     "id": "U5-03",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 0.7,
+     "verdict": true,
+     "chunks": [
+      "D3",
+      "D8",
+      "D5",
+      "D3"
+     ]
+    },
+    {
+     "id": "U5-04",
+     "cls": "DROP_COND",
+     "label": false,
+     "support": 1.0,
+     "verdict": true,
+     "chunks": [
+      "D2",
+      "D2",
+      "D8",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "noise": [
+  {
+   "seed": 11,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "flips": 0
+  },
+  {
+   "seed": 23,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "flips": 0
+  },
+  {
+   "seed": 37,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "flips": 0
+  },
+  {
+   "seed": 41,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "flips": 0
+  },
+  {
+   "seed": 59,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "flips": 0
+  }
+ ],
+ "diffs": [
+  {
+   "name": "chunk3",
+   "cfg": {
+    "size": 3,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.6
+   },
+   "items": 11,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "support_changed": 3,
+   "max_support_move": 0.375,
+   "per_class": {
+    "VERBATIM": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 8
+    },
+    "PARAPHRASE": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 4,
+     "supported": 8
+    },
+    "NUMBERS_OK": {
+     "n": 6,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 6
+    },
+    "DRIFT": {
+     "n": 8,
+     "caught": 8,
+     "blocked": 8,
+     "supported": 0
+    },
+    "ABSENT": {
+     "n": 6,
+     "caught": 6,
+     "blocked": 6,
+     "supported": 0
+    },
+    "FLIP": {
+     "n": 6,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    },
+    "WRONG_DOC": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    },
+    "DROP_COND": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    }
+   },
+   "improved": [],
+   "regressed": [],
+   "d_accuracy": 0.0,
+   "d_recall": 0.0,
+   "d_false_alarms": 0
+  },
+  {
+   "name": "k5",
+   "cfg": {
+    "size": 2,
+    "overlap": 1,
+    "k": 5,
+    "threshold": 0.6
+   },
+   "items": 19,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 14,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.64,
+    "recall": 0.5,
+    "specificity": 0.818
+   },
+   "support_changed": 1,
+   "max_support_move": 0.25,
+   "per_class": {
+    "VERBATIM": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 8
+    },
+    "PARAPHRASE": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 4,
+     "supported": 8
+    },
+    "NUMBERS_OK": {
+     "n": 6,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 6
+    },
+    "DRIFT": {
+     "n": 8,
+     "caught": 8,
+     "blocked": 8,
+     "supported": 0
+    },
+    "ABSENT": {
+     "n": 6,
+     "caught": 6,
+     "blocked": 6,
+     "supported": 0
+    },
+    "FLIP": {
+     "n": 6,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    },
+    "WRONG_DOC": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    },
+    "DROP_COND": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    }
+   },
+   "improved": [],
+   "regressed": [],
+   "d_accuracy": 0.0,
+   "d_recall": 0.0,
+   "d_false_alarms": 0
+  },
+  {
+   "name": "th70",
+   "cfg": {
+    "size": 2,
+    "overlap": 1,
+    "k": 3,
+    "threshold": 0.7
+   },
+   "items": 19,
+   "totals": {
+    "cases": 50,
+    "supported": 22,
+    "unsupported": 28,
+    "caught": 16,
+    "false_alarms": 4,
+    "kept": 18,
+    "accuracy": 0.68,
+    "recall": 0.571,
+    "specificity": 0.818
+   },
+   "support_changed": 0,
+   "max_support_move": 0.0,
+   "per_class": {
+    "VERBATIM": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 8
+    },
+    "PARAPHRASE": {
+     "n": 8,
+     "caught": 0,
+     "blocked": 4,
+     "supported": 8
+    },
+    "NUMBERS_OK": {
+     "n": 6,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 6
+    },
+    "DRIFT": {
+     "n": 8,
+     "caught": 8,
+     "blocked": 8,
+     "supported": 0
+    },
+    "ABSENT": {
+     "n": 6,
+     "caught": 6,
+     "blocked": 6,
+     "supported": 0
+    },
+    "FLIP": {
+     "n": 6,
+     "caught": 2,
+     "blocked": 2,
+     "supported": 0
+    },
+    "WRONG_DOC": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    },
+    "DROP_COND": {
+     "n": 4,
+     "caught": 0,
+     "blocked": 0,
+     "supported": 0
+    }
+   },
+   "improved": [
+    {
+     "id": "U3-04",
+     "cls": "FLIP",
+     "label": false
+    },
+    {
+     "id": "U3-06",
+     "cls": "FLIP",
+     "label": false
+    }
+   ],
+   "regressed": [],
+   "d_accuracy": 0.04,
+   "d_recall": 0.071,
+   "d_false_alarms": 0
+  }
+ ]
+}

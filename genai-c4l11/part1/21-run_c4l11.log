@@ -1,0 +1,41 @@
+gate 4.11 | corpus 8 docs | cases 50 (supported 22, unsupported 28)
+
+configs (chunk sentences / overlap, k, threshold)
+base    2/1 k=3 th=0.60 | chunks 19 | caught 14 | false alarms 4 | kept 18 | accuracy 0.640 | recall 0.500 | specificity 0.818
+chunk3  3/1 k=3 th=0.60 | chunks 11 | caught 14 | false alarms 4 | kept 18 | accuracy 0.640 | recall 0.500 | specificity 0.818
+k5      2/1 k=5 th=0.60 | chunks 19 | caught 14 | false alarms 4 | kept 18 | accuracy 0.640 | recall 0.500 | specificity 0.818
+th70    2/1 k=3 th=0.70 | chunks 19 | caught 16 | false alarms 4 | kept 18 | accuracy 0.680 | recall 0.571 | specificity 0.818
+
+baseline per class (blocked of n; caught only counts the unsupported classes)
+  VERBATIM    supported   blocked 0 of 8 | caught 0 of 8
+  PARAPHRASE  supported   blocked 4 of 8 | caught 0 of 8
+  NUMBERS_OK  supported   blocked 0 of 6 | caught 0 of 6
+  DRIFT       unsupported blocked 8 of 8 | caught 8 of 8
+  ABSENT      unsupported blocked 6 of 6 | caught 6 of 6
+  FLIP        unsupported blocked 0 of 6 | caught 0 of 6
+  WRONG_DOC   unsupported blocked 0 of 4 | caught 0 of 4
+  DROP_COND   unsupported blocked 0 of 4 | caught 0 of 4
+
+diff against the baseline
+chunk3  accuracy 0.640 (+0.000) | recall 0.500 (+0.000) | false alarms 4 (+0) | improved 0 | regressed 0 | support moved >0.05 in 3 cases, max 0.375
+k5      accuracy 0.640 (+0.000) | recall 0.500 (+0.000) | false alarms 4 (+0) | improved 0 | regressed 0 | support moved >0.05 in 1 cases, max 0.250
+th70    accuracy 0.680 (+0.040) | recall 0.571 (+0.071) | false alarms 4 (+0) | improved 2 | regressed 0 | support moved >0.05 in 0 cases, max 0.000
+    improved U3-04 FLIP unsupported
+    improved U3-06 FLIP unsupported
+
+how close the baseline cases sit to the threshold 0.60
+  within +-0.02: 1 of 50 cases
+  within +-0.05: 4 of 50 cases
+  within +-0.10: 11 of 50 cases
+  exactly 0.600: 1 cases
+
+noise: baseline rerun with a shuffled chunk order (BM25 ties break differently)
+  seed 11  accuracy 0.640 | recall 0.500 | caught 14 | false alarms 4 | cases whose verdict flipped 0
+  seed 23  accuracy 0.640 | recall 0.500 | caught 14 | false alarms 4 | cases whose verdict flipped 0
+  seed 37  accuracy 0.640 | recall 0.500 | caught 14 | false alarms 4 | cases whose verdict flipped 0
+  seed 41  accuracy 0.640 | recall 0.500 | caught 14 | false alarms 4 | cases whose verdict flipped 0
+  seed 59  accuracy 0.640 | recall 0.500 | caught 14 | false alarms 4 | cases whose verdict flipped 0
+  baseline accuracy 0.640 | shuffled runs min 0.640 max 0.640 spread 0.000 | mean 0.640
+  baseline recall 0.500 | shuffled runs min 0.500 max 0.500 spread 0.000
+  verdict flips per run: [0, 0, 0, 0, 0] (max 0 of 50 cases)
+
