@@ -1,0 +1,3 @@
+  39 pack/logs/rows.log
+  17 pack/logs/smoke_sql.log
+  56 total

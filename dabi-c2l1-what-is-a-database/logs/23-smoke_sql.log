@@ -1,0 +1,17 @@
+rows_loaded|10
+q1_rows|10
+q1_first|(1001, datetime.date(2026, 1, 4), 'Cairo', 'Desk Lamp', 2, 450)
+q2_top3|[(1001, 'Desk Lamp', 2), (1002, 'Office Chair', 1), (1003, 'Notebook Set', 5)]
+q3_cities|[('Cairo', 4), ('Alexandria', 2), ('Aswan', 2), ('Giza', 2)]
+q4_total|12700
+q5_columns|6|['order_id', 'order_date', 'city', 'product', 'quantity', 'unit_price']
+q6_range|2026-01-04|2026-01-08
+refusal_dup_primary_key|Constraint Error: Duplicate key "order_id: 1001" violates primary key constraint.
+refusal_null_not_allowed|Constraint Error: NOT NULL constraint failed: orders.city
+refusal_wrong_type|Conversion Error: invalid date field format: "not a date", expected format is (YYYY-MM-DD)
+refusal_unknown_column|Binder Error: table orders has 6 columns but 7 values were supplied
+after_refusals_count|10
+sqlite_count|10
+sqlite_cities|[('Cairo', 4), ('Alexandria', 2), ('Aswan', 2), ('Giza', 2)]
+sqlite_total|12700
+versions|duckdb 1.5.6|sqlite 3.37.2|python 3.10.12
