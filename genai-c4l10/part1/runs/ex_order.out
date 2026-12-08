@@ -1,5 +1,0 @@
-q1 delay=100 order=1
-q2 delay=100 order=2
-q3 delay=100 order=3
-q4 delay=100 order=4
-queue=4 ordered=yes
