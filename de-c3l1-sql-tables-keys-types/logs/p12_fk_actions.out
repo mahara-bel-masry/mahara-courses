@@ -1,8 +1,0 @@
-python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
-== what happens to the children when the parent goes
-foreign keys setting 1
-orders for customer one before 4
-customer delete rejected: IntegrityError: FOREIGN KEY constraint failed
-orders for customer one after 4
-children before the delete 3
-children after the delete 0
