@@ -1,0 +1,10 @@
+{
+  "refactor": {
+    "legacyTouches": 4,
+    "serviceTouches": 1,
+    "seamParams": ["clock", "client", "store"],
+    "storeMethods": ["rows", "save", "count"],
+    "swappedStart": 0,
+    "swappedSteps": [10, 20, 30]
+  }
+}

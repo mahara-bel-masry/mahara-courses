@@ -1,0 +1,10 @@
+{
+  "client": {
+    "endpoint": "/orders",
+    "responses": [
+      { "status": 200 },
+      { "status": 200 },
+      { "status": 500 }
+    ]
+  }
+}
