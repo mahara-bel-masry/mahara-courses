@@ -1,0 +1,5 @@
+exit_code=0
+tests=3
+passed=3
+worker_setups=1,1,1
+test_setups=1,2,3
