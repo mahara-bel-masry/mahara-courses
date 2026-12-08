@@ -1,0 +1,14 @@
+# regen: bash regen.sh
+# node: v22.23.5
+# packages: @playwright/test 1.49.1 from npm, browser download skipped
+# browser: Google Chrome 157.0.8103.78
+# platform: Linux 7.3.4 x86_64
+# tz: Africa/Cairo
+# project: ../proj/ has six files: page.html, server.js, config.js, race.spec.js, stable.spec.js and scope.spec.js
+# processes: four experiments start the Playwright runner as a child process and the delay experiment starts the server itself; one run repeats every case three times with one retry; the config keeps the trace only when a case fails; one experiment measures the server delay itself
+# order: repeat, tracefail, delay, scope, stable
+same  ex_repeat.out
+same  ex_tracefail.out
+same  ex_delay.out
+same  ex_scope.out
+same  ex_stable.out
