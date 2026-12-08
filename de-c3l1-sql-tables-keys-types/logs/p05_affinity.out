@@ -1,7 +1,0 @@
-python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
-== the same values in a column declared integer
-sent 123     stored 123     type integer
-sent '123'   stored 123     type integer
-sent 'abc'   stored 'abc'   type text
-sent 12.5    stored 12.5    type real
-sent '12.5'  stored 12.5    type real
