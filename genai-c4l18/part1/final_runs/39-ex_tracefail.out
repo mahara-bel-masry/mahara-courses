@@ -1,0 +1,11 @@
+exit_code=1
+tests=1
+failed=1
+trace_zips=1
+trace_has_steps=true
+trace_has_error=true
+network_has_items=true
+network_pending=1
+wait_ms=200
+expected=5
+received=0
