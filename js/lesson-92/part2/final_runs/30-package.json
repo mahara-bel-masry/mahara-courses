@@ -1,0 +1,9 @@
+{
+  "name": "dom-multi-lesson",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local DOM testing lesson project, multiple elements and run comparison, no dependencies",
+  "scripts": {
+    "regen": "bash regen.sh"
+  }
+}

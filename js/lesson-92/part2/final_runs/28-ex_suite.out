@@ -1,0 +1,4 @@
+tests=5
+passed=5
+failed=0
+first_test=list_has_five_rows

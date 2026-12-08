@@ -1,0 +1,11 @@
+const { el } = require('../proj/dom');
+const { list } = require('../proj/list');
+const first = el('section', { 'data-testid': 'group' }, [list('list', ['one', 'two', 'three'])]);
+const second = el('section', { 'data-testid': 'group' }, [list('list', ['four', 'five', 'six'])]);
+const root = el('div', { 'data-testid': 'page' }, [first, second]);
+const rows = root.findAll('row');
+console.log('groups=' + root.findAll('group').length);
+console.log('lists=' + root.findAll('list').length);
+console.log('total_rows=' + rows.length);
+console.log('row_parent=' + rows[0].parent.getAttribute('data-testid'));
+console.log('row_group=' + rows[0].parent.parent.getAttribute('data-testid'));

@@ -1,0 +1,13 @@
+# regen: bash regen.sh
+# node: v22.23.5
+# packages: none (no npm install, no network)
+# platform: Linux 7.3.4 x86_64
+# tz: Africa/Cairo
+# project: ../proj/ has four files: dom.js, list.js, suite.js and report.js; the shim is local code, outputs printed to stdout
+# timers: none; no experiment sets a timer, opens a server, makes a network call or starts a child process
+# order: many, findall, nest, diff, suite
+same  ex_many.out
+same  ex_findall.out
+same  ex_nest.out
+same  ex_diff.out
+same  ex_suite.out

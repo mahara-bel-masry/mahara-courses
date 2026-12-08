@@ -1,0 +1,9 @@
+const { list } = require('../proj/list');
+const { suite } = require('../proj/suite');
+const root = list('list', ['one', 'two', 'three', 'four', 'five']);
+const tests = suite(root);
+const passed = tests.filter(function (t) { return t.run(); }).length;
+console.log('tests=' + tests.length);
+console.log('passed=' + passed);
+console.log('failed=' + (tests.length - passed));
+console.log('first_test=' + tests[0].name);
