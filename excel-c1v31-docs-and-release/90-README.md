@@ -1,0 +1,2 @@
+Data Analysis & BI, Excel course 1, lesson 31: capstone workbook - wider check sheet, documentation images, a CI template and release. Card text for both parts in lesson-31-part1.pdf and lesson-31-part2.pdf (generated from the card sheets, section by section).
+The package is the publishing material (cards in csv/xlsx, cardmap, chapters, descriptions, covers, SHA256, MANIFEST); no runnable workbook code ships with it.
