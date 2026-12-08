@@ -1,0 +1,16 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== the same tables in the two engines
+duckdb customers       rows 5
+duckdb customer_profile rows 5
+duckdb products        rows 6
+duckdb orders          rows 12
+duckdb order_items     rows 18
+duckdb types in the catalog
+   customers    customer_id INTEGER, name VARCHAR, city VARCHAR
+   orders       order_id INTEGER, customer_id INTEGER, order_date VARCHAR, total FLOAT
+   order_items  order_id INTEGER, product_id INTEGER, qty INTEGER
+sqlite declared types for the same tables
+   customers    customer_id INTEGER, name TEXT, city TEXT
+   orders       order_id INTEGER, customer_id INTEGER, order_date TEXT, total REAL
+   order_items  order_id INTEGER, product_id INTEGER, qty INTEGER
+sqlite row counts customers 5, customer_profile 5, products 6, orders 12, order_items 18

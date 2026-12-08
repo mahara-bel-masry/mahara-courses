@@ -1,0 +1,23 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== create the tables
+tables 5
+customers       columns 3
+   customer_id  INTEGER  notnull 0 pk 1
+   name         TEXT     notnull 1 pk 0
+   city         TEXT     notnull 0 pk 0
+customer_profile columns 2
+   customer_id  INTEGER  notnull 0 pk 1
+   phone        TEXT     notnull 1 pk 0
+products        columns 3
+   product_id   INTEGER  notnull 0 pk 1
+   name         TEXT     notnull 1 pk 0
+   price        REAL     notnull 1 pk 0
+orders          columns 4
+   order_id     INTEGER  notnull 0 pk 1
+   customer_id  INTEGER  notnull 1 pk 0
+   order_date   TEXT     notnull 1 pk 0
+   total        REAL     notnull 1 pk 0
+order_items     columns 3
+   order_id     INTEGER  notnull 1 pk 1
+   product_id   INTEGER  notnull 1 pk 2
+   qty          INTEGER  notnull 1 pk 0
