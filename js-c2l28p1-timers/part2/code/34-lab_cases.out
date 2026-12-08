@@ -1,0 +1,9 @@
+stage zero delay ms: 1
+stage loaded delay ms: 30
+stage interval ticks: 3
+stage cleared timer fired: false
+stage unref has ref: false
+stage args passed: first second
+stage this name: Timeout
+stage same delay order: ab
+stage cases run: 9
