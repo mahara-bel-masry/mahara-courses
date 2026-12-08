@@ -1,0 +1,8 @@
+python 3.10.12 | lab de213
+$ python3 assets/p08_computed.py
+revenue column sum 2198191.54
+loop sum 2198191.54
+both agree True
+mean order revenue 2389.34
+rows 920
+[exit 0]

@@ -1,0 +1,19 @@
+python 3.10.12 | lab de213
+$ python3 assets/p09_groupby.py
+city     orders  money        mean      share
+cairo       195  472978.29    2425.53    21.52%
+tanta       183  458165.25    2503.64    20.84%
+asyut       183  456989.85    2497.21    20.79%
+alex        171  434025.44    2538.16    19.74%
+giza        188  376032.71    2000.17    17.11%
+totals      920  2198191.54   2389.34    100.00%
+cities 5
+status counts:
+  refunded  319
+  paid      307
+  shipped   294
+orders by qty bucket:
+bucket
+5 and up    521
+under 5     399
+[exit 0]

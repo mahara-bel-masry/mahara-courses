@@ -1,0 +1,11 @@
+python 3.10.12 | lab de213
+$ python3 assets/p18_chunks.py
+piece 1 rows 250 empty city in piece 5 memory 77051
+piece 2 rows 250 empty city in piece 7 memory 77111
+piece 3 rows 250 empty city in piece 15 memory 77087
+piece 4 rows 250 empty city in piece 8 memory 77079
+pieces 4 | rows 1000 | empty city 35
+same rows as one read True
+same empty city count True
+whole memory 307932
+[exit 0]

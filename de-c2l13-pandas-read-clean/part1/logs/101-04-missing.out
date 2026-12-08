@@ -1,0 +1,18 @@
+python 3.10.12 | lab de213
+$ python3 assets/p04_missing.py
+NaN per column:
+order_id    0
+city        0
+qty         0
+price       0
+status      0
+city empty string 35 | city NaN 0
+city not empty 965
+qty is a number 975
+city not empty and qty is a number 940
+rejected by those two rules 60
+dropna on city keeps 1000 | drops 0
+dropna on city and qty_num keeps 975 | drops 25
+empty city rows that dropna left behind 35
+after replacing empty with unknown, empty city rows 0
+[exit 0]

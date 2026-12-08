@@ -1,0 +1,12 @@
+python 3.10.12 | lab de213
+$ python3 assets/p01_reproduce.py
+seed: 212
+rows written: 1000
+injected: empty city 35 | qty word 25 | qty negative 20 | price comma 18 | status case 12
+bad total: 110
+expected clean: 890
+exit 0
+shipped sha256 340ecf8a14cf8e0c
+rebuilt sha256 340ecf8a14cf8e0c
+identical True
+[exit 0]

@@ -1,0 +1,24 @@
+python 3.10.12 | lab de213
+$ python3 assets/p02_read.py
+shape (1000, 5)
+columns order_id, city, qty, price, status
+head 3:
+order_id  city qty  price  status
+   30001 tanta   1 640.68    paid
+   30002  alex   9 134.85    paid
+   30003  alex   3 888.32 shipped
+dtypes:
+order_id    object
+city        object
+qty         object
+price       object
+status      object
+all object True
+memory deep bytes 307932
+memory deep KiB 300
+prices with a comma 18
+examples 1,539.09 1,292.49
+city empty string 35
+city NaN 0
+qty not a number rows 25
+[exit 0]

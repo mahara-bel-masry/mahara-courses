@@ -1,0 +1,27 @@
+python 3.10.12 | lab de213
+$ python3 assets/p05_clean.py
+rows          1000
+empty_city    35
+qty_word      25
+qty_negative  20
+price_comma   18
+status_case   12
+dropped 80
+repaired 30
+kept 920
+kept == rows - dropped True
+NaN left in the result 0
+dtypes:
+order_id      int64
+city         object
+qty           int64
+price       float64
+status       object
+revenue     float64
+money 2198191.54
+first 3 cleaned rows:
+ order_id  city  qty  price  status  revenue
+    30001 tanta    1 640.68    paid   640.68
+    30002  alex    9 134.85    paid  1213.65
+    30003  alex    3 888.32 shipped  2664.96
+[exit 0]

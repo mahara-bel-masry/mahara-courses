@@ -1,0 +1,16 @@
+python 3.10.12 | lab de213
+$ python3 assets/p11_compare.py
+database rows 890
+pandas kept 920
+in both 890
+only in pandas 30
+only in database 0
+pandas money over the database rows 2028371.00
+database money from the rows 2028371.00
+match True
+pandas money over all kept rows 2198191.54
+difference 169820.54
+repaired rows 30 | their money 169820.54
+repaired cities alex, asyut, cairo, giza, tanta
+repaired statuses paid, refunded, shipped
+[exit 0]

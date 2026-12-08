@@ -1,0 +1,9 @@
+python 3.10.12 | lab de213
+$ python3 assets/p13_before_after.py
+before  rows 1000  columns 5  NaN cells 0  money 0.00
+after   rows 920  columns 6  NaN cells 0  money 2198191.54
+dropped 80 | repaired 30 | kept 920
+cairo money 472978.29 | mean order 2389.34
+kept == 890 + 30 -> True
+cities 5 | money 2198191.54
+[exit 0]

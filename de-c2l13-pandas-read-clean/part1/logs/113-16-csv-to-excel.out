@@ -1,0 +1,17 @@
+python 3.10.12 | lab de213
+$ python3 assets/p16_csv_to_excel.py
+rows written 1000 | rows read back 1000
+dtypes after Excel:
+order_id     int64
+city        object
+qty         object
+price       object
+status      object
+order_id dtype before Excel object | after int64
+qty dtype before Excel object | after object
+price dtype before Excel object | after object
+city NaN before 0 | after 35
+city empty before 35 | after 0
+qty word rows before 25 | after 25
+first order_id back 30001 type int64
+[exit 0]

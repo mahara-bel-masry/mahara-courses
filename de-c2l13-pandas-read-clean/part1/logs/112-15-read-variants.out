@@ -1,0 +1,18 @@
+python 3.10.12 | lab de213
+$ python3 assets/p15_read_variants.py
+guessed dtypes:
+order_id     int64
+city        object
+qty         object
+price       object
+status      object
+guessed non-object columns 1
+guessed memory deep bytes 253057
+explicit dtypes all object True
+explicit memory deep bytes 307932
+order_id dtype guessed int64 | explicit object
+qty dtype guessed object | explicit object
+city NaN guessed 35 | explicit 0
+city empty guessed 0 | explicit 35
+guessed qty sum with the word in it: 19337148349184454558926629-1693484981829
+[exit 0]
