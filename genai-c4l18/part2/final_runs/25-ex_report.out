@@ -1,0 +1,6 @@
+exit_code=0
+report_bytes_positive=true
+suites=1
+tests=3
+passed=3
+titles=first page opens|second page opens|third page opens
