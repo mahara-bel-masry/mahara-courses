@@ -1,0 +1,10 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p12_tests.py
+raw rows are 1000                      OK    1000
+empty city counted 35                  OK    35
+qty word counted 25                    OK    25
+kept rows are 920                      OK    920
+no NaN in the result                   OK    0
+revenue equals qty times price         OK    max gap 0.000000
+passed 6 of 6
+[exit 0]

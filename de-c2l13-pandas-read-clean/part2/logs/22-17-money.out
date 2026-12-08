@@ -1,0 +1,12 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p17_money.py
+float sum 2198191.54
+float sum at two decimals 2198191.54
+decimal sum 2198191.54
+they agree at two decimals True
+raw gap 0.0000000000
+rows where the product has more than two decimals 134
+rows 920
+mean from float 2389.34
+mean from decimal 2389.34
+[exit 0]
