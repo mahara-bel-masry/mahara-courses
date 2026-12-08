@@ -1,0 +1,12 @@
+'use strict';
+const { FakeClock } = require('../proj/clock.js');
+const c = new FakeClock(0);
+const log = [];
+const ids = [10, 20, 30, 40].map((ms) => c.setTimeout(() => log.push(ms), ms));
+c.clear(ids[0]);
+c.clear(ids[3]);
+const fired = c.advance(100);
+console.log(`scheduled=4 (أربعة) cancelled=${c.cancelled} (اتنين) advance_ms=100 (مية)`);
+console.log(`fired=${fired} (اتنين) log=${log.join(',')}`);
+console.log(`times_ms=10,20,30,40 (عشرة وعشرين وتلاتين وأربعين)`);
+console.log(`pending=${c.pendingCount()} (صفر)`);
