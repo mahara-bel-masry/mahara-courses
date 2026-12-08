@@ -1,0 +1,5 @@
+exit_code=0
+specs=1
+tags=smoke,quality
+has_smoke=true
+has_quality=true

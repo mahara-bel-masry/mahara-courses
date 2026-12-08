@@ -1,0 +1,8 @@
+{
+  "name": "lesson-94-part1-runs",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@playwright/test": "^1.49.1"
+  }
+}

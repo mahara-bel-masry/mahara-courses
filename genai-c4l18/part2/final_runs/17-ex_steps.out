@@ -1,0 +1,6 @@
+exit_code=0
+trace_zips=1
+step_names_found=2
+has_open_step=true
+has_load_step=true
+has_title=true

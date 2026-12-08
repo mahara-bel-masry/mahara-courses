@@ -1,0 +1,6 @@
+exit_code=0
+config_retries=0
+cli_retries=1
+attempts=2
+flaky=1
+statuses=failed,passed

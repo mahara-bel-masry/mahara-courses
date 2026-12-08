@@ -1,0 +1,7 @@
+exit_code=1
+trace_zips=1
+has_open_step=true
+has_count_step=true
+has_error=true
+mentions_toHaveCount=true
+has_error_step=true
