@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التالت والتمانين في الكورس الرابع: فيتست من الصفر، الجزء التاني من اتنين
+artist=مهارة بالمصري
+album=الكورس الرابع
+comment=الجزء التاني من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=152000
+title=افتتاحية الجزء التاني: من ملف واحد لسويت كاملة
+[CHAPTER]
+TIMEBASE=1/1000
+START=152000
+END=290440
+title=تجربة: اللي مكتوب واللي ناقص
+[CHAPTER]
+TIMEBASE=1/1000
+START=290440
+END=417240
+title=اسم الملف ومساره جوه السويت
+[CHAPTER]
+TIMEBASE=1/1000
+START=417240
+END=537800
+title=تجربة: نطاق التشغيل: إيه اللي بيشتغل دلوقتي
+[CHAPTER]
+TIMEBASE=1/1000
+START=537800
+END=670600
+title=تجربة: الترشيح بالاسم على نتيجة التشغيل
+[CHAPTER]
+TIMEBASE=1/1000
+START=670600
+END=780560
+title=قراءة الفشل: من الرسالة للسبب
+[CHAPTER]
+TIMEBASE=1/1000
+START=780560
+END=901320
+title=تجربة: إعادة التشغيل بعد الإصلاح
+[CHAPTER]
+TIMEBASE=1/1000
+START=901320
+END=1021880
+title=تجربة: التغطية بالسلوك مش بعدد الملفات
+[CHAPTER]
+TIMEBASE=1/1000
+START=1021880
+END=1136960
+title=إيه اللي بيمنع السويت من إنها تبقى جدية
+[CHAPTER]
+TIMEBASE=1/1000
+START=1136960
+END=1225520
+title=تجربة: الجاهزية للتسليم
+[CHAPTER]
+TIMEBASE=1/1000
+START=1225520
+END=1319480
+title=التشغيل التلقائي: إمتى السويت بتشتغل لوحدها
+[CHAPTER]
+TIMEBASE=1/1000
+START=1319480
+END=1429040
+title=الأخطاء الشائعة لما السويت بتكبر
+[CHAPTER]
+TIMEBASE=1/1000
+START=1429040
+END=1511880
+title=اللي بيتقاس قبل تسليم السويت
+[CHAPTER]
+TIMEBASE=1/1000
+START=1511880
+END=1605880
+title=الخلاصة: السويت قرار مش عدد ملفات
