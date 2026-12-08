@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التمانية والستين في الكورس التالت: TypeScript مع APIs خارجية، الجزء التاني من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء التاني من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=129480
+title=افتتاحية الدرس التمانية والستين، الجزء التاني
+[CHAPTER]
+TIMEBASE=1/1000
+START=129480
+END=259960
+title=المشروع: العميل والأنواع
+[CHAPTER]
+TIMEBASE=1/1000
+START=259960
+END=386880
+title=التوليد على مشروع كامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=386880
+END=501160
+title=الحالة الأولى العميل المولّد
+[CHAPTER]
+TIMEBASE=1/1000
+START=501160
+END=614000
+title=الحالة التانية المسارات
+[CHAPTER]
+TIMEBASE=1/1000
+START=614000
+END=727240
+title=الحالة التالتة جسم الطلب
+[CHAPTER]
+TIMEBASE=1/1000
+START=727240
+END=837840
+title=الحالة الرابعة شكل الخطأ
+[CHAPTER]
+TIMEBASE=1/1000
+START=837840
+END=942800
+title=الحالة الخامسة الحقل الفاضي
+[CHAPTER]
+TIMEBASE=1/1000
+START=942800
+END=1056240
+title=الحالة السادسة مفاتيح السجلات
+[CHAPTER]
+TIMEBASE=1/1000
+START=1056240
+END=1187480
+title=الغلطات اللي بتتكرر في المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=1187480
+END=1297680
+title=الشغل مع الفريق
+[CHAPTER]
+TIMEBASE=1/1000
+START=1297680
+END=1416560
+title=السيناريو الكامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1416560
+END=1542880
+title=الملخص
+[CHAPTER]
+TIMEBASE=1/1000
+START=1542880
+END=1635360
+title=ختام الدرس التمانية والستين، الجزء التاني
