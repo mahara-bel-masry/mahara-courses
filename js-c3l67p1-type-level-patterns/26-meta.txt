@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس السابعة والستين في الكورس التالت: Type-level patterns، الجزء الأول من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء الأول من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=129160
+title=افتتاحية الدرس السابعة والستين، الجزء الأول
+[CHAPTER]
+TIMEBASE=1/1000
+START=129160
+END=262480
+title=المشكلة: كل حاجة نص
+[CHAPTER]
+TIMEBASE=1/1000
+START=262480
+END=376240
+title=العلامة على النوع
+[CHAPTER]
+TIMEBASE=1/1000
+START=376240
+END=497360
+title=العلامة بتتشال وقت التشغيل
+[CHAPTER]
+TIMEBASE=1/1000
+START=497360
+END=603080
+title=الحالة الأولى علامة على نص
+[CHAPTER]
+TIMEBASE=1/1000
+START=603080
+END=717640
+title=الحالة التانية العلامة الخاصة
+[CHAPTER]
+TIMEBASE=1/1000
+START=717640
+END=827560
+title=الحالة التالتة دالة التحويل
+[CHAPTER]
+TIMEBASE=1/1000
+START=827560
+END=946720
+title=الحالة الرابعة الاتحاد المميز
+[CHAPTER]
+TIMEBASE=1/1000
+START=946720
+END=1065480
+title=الحالة الخامسة التقليص بالحقل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1065480
+END=1182160
+title=الحالة السادسة الحالة اللي مالهاش وجود
+[CHAPTER]
+TIMEBASE=1/1000
+START=1182160
+END=1305200
+title=الغلطات المتقاسة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1305200
+END=1438920
+title=السيناريو الكامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1438920
+END=1554760
+title=الملخص
+[CHAPTER]
+TIMEBASE=1/1000
+START=1554760
+END=1637680
+title=ختام الدرس السابعة والستين، الجزء الأول
