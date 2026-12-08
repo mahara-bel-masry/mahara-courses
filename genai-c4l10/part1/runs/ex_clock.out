@@ -1,8 +1,0 @@
-t1 timeout
-t2 timeout
-t3 interval
-t4 interval
-t5 timeout
-t6 date
-timers=6 timeout=3 interval=2 date=1
-fakeable=5
