@@ -1,0 +1,2 @@
+JS course 3, lesson 67, part 2: Type-level patterns. Card text in lesson-67-part2.pdf (generated from the lesson card sheet, section by section).
+No runnable code package exists in Drive for this lesson (searched by lesson id and by folder name): the material is the card sheet, master text, chapters, counts, manifest and plan; rebuild-master.sh regenerates the master text. description.md is the publishing description.
