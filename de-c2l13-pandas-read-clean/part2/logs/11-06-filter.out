@@ -1,0 +1,10 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p06_filter.py
+cairo rows 195 | money 472978.29
+paid with a unit price over 500 140 | money 522336.84
+cairo with a unit price over 500 92
+query() gives 140 | identical True
+statuses paid, refunded, shipped
+cities alex, asyut, cairo, giza, tanta
+rows 920 | columns 6
+[exit 0]

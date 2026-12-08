@@ -1,0 +1,10 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p03_numeric.py
+price NaN with the comma left in 18
+price NaN after removing the comma 0
+sample 640.68 -> 640.68
+qty NaN (a word where a number belongs) 25
+qty negative 20
+qty positive 955
+qty min -9 qty max 9
+[exit 0]

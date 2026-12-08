@@ -1,0 +1,16 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p10_excel.py
+written 920 | read back 920
+same money True 2198191.54
+same columns True
+dtypes after the trip:
+order_id      int64
+city         object
+qty           int64
+price       float64
+status       object
+revenue     float64
+order_id dtype in pandas int64 | after Excel int64
+price dtype in pandas float64 | after Excel float64
+first row back 30001 640.68
+[exit 0]

@@ -1,0 +1,8 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p08_computed.py
+revenue column sum 2198191.54
+loop sum 2198191.54
+both agree True
+mean order revenue 2389.34
+rows 920
+[exit 0]

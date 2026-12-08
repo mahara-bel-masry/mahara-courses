@@ -1,0 +1,11 @@
+python 3.10.12 | sqlite 3.37.2 | pandas 2.3.3 | openpyxl 3.1.5
+$ python3 assets/p07_sort.py
+top 5 by revenue:
+  30501 tanta  16287.48
+  30683 cairo  15240.15
+  30515 alex   13040.88
+  30919 alex   11383.33
+  30517 giza   10723.44
+cheapest row 30790 revenue 31.85
+rows 920 | sorted ascending first id 30790
+[exit 0]
