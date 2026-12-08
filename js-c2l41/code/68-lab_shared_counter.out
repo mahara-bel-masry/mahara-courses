@@ -1,0 +1,5 @@
+total: 15000
+worker 1: 5000
+worker 2: 5000
+worker 3: 5000
+expected: 15000
