@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التاني والتمانين في الكورس الرابع: فلسفة الاختبار وهرم الاختبارات، الجزء الأول من اتنين
+artist=مهارة بالمصري
+album=الكورس الرابع
+comment=الجزء الأول من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=134640
+title=افتتاحية الجزء الأول: القرار اللي قبل أي أداة
+[CHAPTER]
+TIMEBASE=1/1000
+START=134640
+END=258560
+title=يعني إيه اختبار: قرار مش طقس
+[CHAPTER]
+TIMEBASE=1/1000
+START=258560
+END=375640
+title=إيه اللي يستحق اختبار وإيه اللي لأ
+[CHAPTER]
+TIMEBASE=1/1000
+START=375640
+END=486400
+title=الخطر: الاختبار اللي بيدّي أمان كدب
+[CHAPTER]
+TIMEBASE=1/1000
+START=486400
+END=605560
+title=هرم الاختبارات: تلات طبقات
+[CHAPTER]
+TIMEBASE=1/1000
+START=605560
+END=702000
+title=من الهرم للقرار: قاعدة التصنيف
+[CHAPTER]
+TIMEBASE=1/1000
+START=702000
+END=813360
+title=المشروع المخترع اللي الخطة بتتبني عليه
+[CHAPTER]
+TIMEBASE=1/1000
+START=813360
+END=922200
+title=تجربة: قراءة جرد المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=922200
+END=1013760
+title=تجربة: توزيع السلوكيات على الطبقات
+[CHAPTER]
+TIMEBASE=1/1000
+START=1013760
+END=1152840
+title=تجربة: حساب التكلفة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1152840
+END=1283200
+title=تجربة: بناء الخطة وكشف التعارض
+[CHAPTER]
+TIMEBASE=1/1000
+START=1283200
+END=1395800
+title=تجربة: الفجوات والتحقق النهائي
+[CHAPTER]
+TIMEBASE=1/1000
+START=1395800
+END=1526360
+title=اللاب: خطة اختبار لمشروع كامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1526360
+END=1611360
+title=الخلاصة: خطة قبل أداة
