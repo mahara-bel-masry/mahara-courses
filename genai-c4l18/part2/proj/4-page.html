@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Items</title>
+</head>
+<body>
+  <h1 data-testid="title">Items</h1>
+  <button data-testid="load">Load</button>
+  <p data-testid="status">idle</p>
+  <ul data-testid="list"></ul>
+  <script>
+    document.querySelector('[data-testid="load"]').addEventListener('click', function () {
+      document.querySelector('[data-testid="status"]').textContent = 'loading';
+      fetch('/items').then(function (r) { return r.json(); }).then(function (items) {
+        var list = document.querySelector('[data-testid="list"]');
+        list.innerHTML = items.map(function (t) {
+          return '<li data-testid="row">' + t + '</li>';
+        }).join('');
+        document.querySelector('[data-testid="status"]').textContent = 'ready';
+      });
+    });
+  </script>
+</body>
+</html>
