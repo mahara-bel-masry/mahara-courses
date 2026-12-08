@@ -1,0 +1,35 @@
+$ node ex_nested.cjs
+one_step fired=2 (اتنين) pending=0 (صفر) log=outer@100,inner@150
+two_steps fired=2 (اتنين) pending=0 (صفر) log=outer@100,inner@150
+outer_ms=100 (مية مللي) inner_ms=50 (خمسين مللي) inner_at=150 (مية وخمسين) fire_at=100 (مية)
+same_count=true same_log=true
+
+$ node ex_promises.cjs
+no_flush timer>after-advance
+with_flush microtask>timer>after-advance
+timer_ms=0 (صفر) promises=1 (واحد) advance_ms=0 (صفر)
+
+$ node ex_cancel.cjs
+scheduled=4 (أربعة) cancelled=2 (اتنين) advance_ms=100 (مية)
+fired=2 (اتنين) log=20,30
+times_ms=10,20,30,40 (عشرة وعشرين وتلاتين وأربعين)
+pending=0 (صفر)
+
+$ node ex_infinite.cjs
+advance_ms=1000 (ألف) period_ms=100 (مية) ticks=10 (عشرة) calc=1000/100=10 pending=1 (واحد)
+advance_ms=3000 (تلات آلاف) period_ms=100 (مية) ticks=30 (تلاتين) calc=3000/100=30 pending=1 (واحد)
+runall_cap=1000 (ألف) ran=1000 (ألف) ticks=1000 (ألف) pending=1 (واحد) stopped=true
+
+$ node ex_leak.cjs
+case=dirty timer_ms=500 (خمسمية) advance_ms=100 (مية) pending_after=1 (واحد) leak=true
+case=clean timer_ms=500 (خمسمية) advance_ms=100 (مية) pending_after=0 (صفر) leak=false
+cases=2 (اتنين) leaking=1 (واحد) clean=1 (واحد)
+
+$ node ex_report.cjs
+report_line|1|timers|4 scheduled / 2 cancelled / 2 fired / 0 pending
+report_line|2|movement|1000ms -> 10 ticks | 3000ms -> 30 ticks | runAll(1000) -> 1000 ticks, 1 pending
+report_line|3|leak|dirty -> 1 pending | clean -> 0 pending | 1 of 2 leaking
+report_lines=3 (تلاتة)
+wait_before_s=1 (ثانية) wait_now_s=0 (صفر) same_result=true
+replay_from_report timers=1 (واحد) pending=0 (صفر)
+
