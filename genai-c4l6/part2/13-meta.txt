@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التاني والتمانين في الكورس الرابع: فلسفة الاختبار وهرم الاختبارات، الجزء التاني من اتنين
+artist=مهارة بالمصري
+album=الكورس الرابع
+comment=الجزء التاني من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=136880
+title=افتتاحية الجزء التاني: من الهرم لخطة بتتنفذ
+[CHAPTER]
+TIMEBASE=1/1000
+START=136880
+END=263680
+title=الخطر: ترتيب الشغل بالخطر مش بالإحساس
+[CHAPTER]
+TIMEBASE=1/1000
+START=263680
+END=368600
+title=التصنيف بالأرقام: جدول الخطر
+[CHAPTER]
+TIMEBASE=1/1000
+START=368600
+END=485840
+title=تجربة: حساب درجة الخطر
+[CHAPTER]
+TIMEBASE=1/1000
+START=485840
+END=611920
+title=من الدرجة لترتيب السلوكيات
+[CHAPTER]
+TIMEBASE=1/1000
+START=611920
+END=741160
+title=الميزانية: إيه اللي يدخل في الوقت المتاح
+[CHAPTER]
+TIMEBASE=1/1000
+START=741160
+END=854360
+title=إيه اللي يتشال: اختبار مبيقعش أبدًا
+[CHAPTER]
+TIMEBASE=1/1000
+START=854360
+END=952800
+title=تجربة: تصنيف الاختبارات المتقلبة
+[CHAPTER]
+TIMEBASE=1/1000
+START=952800
+END=1062600
+title=مشروع قديم من غير اختبارات
+[CHAPTER]
+TIMEBASE=1/1000
+START=1062600
+END=1175880
+title=تجربة: ترتيب أول اختبار لكل موديول
+[CHAPTER]
+TIMEBASE=1/1000
+START=1175880
+END=1285200
+title=تجربة: مراجعة الخطة وحذف المكرر
+[CHAPTER]
+TIMEBASE=1/1000
+START=1285200
+END=1400360
+title=اللي بيتقاس في الخطة نفسها
+[CHAPTER]
+TIMEBASE=1/1000
+START=1400360
+END=1529360
+title=اللاب: خطة بميزانية ومراجعة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1529360
+END=1622000
+title=الخلاصة: الخطة حاجة بتتراجع
