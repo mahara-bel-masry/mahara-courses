@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== count distinct inside one query
+count distinct city 4
+count city 36
+count star 40
+distinct status 3
+count status 35

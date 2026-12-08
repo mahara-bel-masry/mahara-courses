@@ -1,0 +1,6 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== filter the groups, not the rows
+cities with more than eight orders 2
+cities with revenue above a thousand 4
+kept Cairo        orders 13
+kept Giza         orders 9

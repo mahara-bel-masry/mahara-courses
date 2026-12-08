@@ -1,0 +1,8 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== one row per city
+Cairo        orders 13  qty 63    revenue 2267.5
+Giza         orders 9   qty 50    revenue 2533.0
+Alexandria   orders 7   qty 33    revenue 2709.0
+Aswan        orders 7   qty 35    revenue 1152.0
+None         orders 4   qty 16    revenue 862.0
+groups returned 5

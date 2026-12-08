@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== the report query, ready to paste
+Alexandria   orders 7   revenue 2709.0   avg qty 4.71
+Giza         orders 7   revenue 2257.0   avg qty 6.0
+Cairo        orders 12  revenue 2092.5   avg qty 5.27
+Aswan        orders 6   revenue 1044.0   avg qty 5.8
+groups in the report 4

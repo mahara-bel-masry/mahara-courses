@@ -1,0 +1,9 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== the empty city becomes its own group
+group Cairo        orders 13
+group Giza         orders 9
+group Aswan        orders 7
+group Alexandria   orders 7
+group None         orders 4
+groups by raw city 5
+groups after coalesce 5

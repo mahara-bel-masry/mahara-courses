@@ -1,0 +1,9 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== the five aggregate functions
+count star 40
+count qty 38
+sum qty 197
+avg qty 5.184210526315789
+min price 8.0
+max price 240.0
+revenue 9523.5

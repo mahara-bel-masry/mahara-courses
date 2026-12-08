@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== distinct values and distinct pairs
+distinct cities 4
+distinct statuses 3
+distinct city and status pairs 16
+groups by city and status 16
+distinct rows of city only 5
