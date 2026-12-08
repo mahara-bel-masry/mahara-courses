@@ -1,0 +1,9 @@
+exit_code=0
+paused=1
+frame_fn=bump
+pause_line=2
+arg_n=41
+next_value=42
+expected_next=42
+dom_count=42
+browser=Chrome/157.0.8103.78
