@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Box model lab</title>
+<style>
+  html { font-size: 20px; }
+
+  /* Case 1: standard box model */
+  .std { width: 350px; height: 150px; margin: 10px; padding: 25px; border: 5px solid black; }
+
+  /* Case 2: alternative box model, same values */
+  .alt { box-sizing: border-box; width: 350px; height: 150px; margin: 10px; padding: 25px; border: 5px solid black; }
+
+  /* Case 3: margin collapsing between two paragraphs */
+  .mTop { margin-bottom: 50px; }
+  .mBottom { margin-top: 30px; }
+
+  /* Case 4: inline box ignores width and height */
+  .inl { width: 300px; height: 100px; }
+
+  /* Case 5: em font-size, then em padding on the same element */
+  .emBox { font-size: 20px; }
+  .emChild { font-size: 2em; padding-left: 1em; }
+
+  /* Case 6: rem is the root element font size */
+  .remChild { font-size: 1.5rem; }
+
+  /* Case 7: percentage width inside a fixed wrapper */
+  .wrap { width: 400px; }
+  .half { width: 50%; }
+
+  /* Exercise boxes: predictions the viewer makes, answers measured here */
+  .exA { width: 200px; padding: 20px; border: 10px solid black; }
+  .exB { box-sizing: border-box; width: 200px; padding: 20px; border: 10px solid black; }
+  .exMa { margin-bottom: 40px; }
+  .exMb { margin-top: 25px; }
+
+  /* Case 8: vw relative to the viewport width */
+  .quarter { width: 25vw; }
+</style>
+</head>
+<body>
+<main>
+  <div id="case1" class="std">standard box</div>
+  <div id="case2" class="alt">alternative box</div>
+  <p id="case3a" class="mTop">first paragraph</p>
+  <p id="case3b" class="mBottom">second paragraph</p>
+  <p>before <span id="case4" class="inl">inline span</span> <span id="case4b">inline span</span> after</p>
+  <div class="emBox"><div id="case5" class="emChild">em child</div></div>
+  <div id="case6" class="remChild">rem child</div>
+  <div class="wrap"><div id="case7" class="half">half of wrapper</div></div>
+  <div id="case8" class="quarter">quarter viewport</div>
+  <div id="exA" class="exA">exercise box A</div>
+  <div id="exB" class="exB">exercise box B</div>
+  <p id="exMa" class="exMa">exercise margin first</p>
+  <p id="exMb" class="exMb">exercise margin second</p>
+</main>
+</body>
+</html>
