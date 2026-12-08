@@ -1,0 +1,71 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=128120
+title=افتتاحية الجزء التاني
+[CHAPTER]
+TIMEBASE=1/1000
+START=128120
+END=259800
+title=مشروع أكبر بنفس الشكل
+[CHAPTER]
+TIMEBASE=1/1000
+START=259800
+END=393800
+title=البناء التاني بعد التعديل
+[CHAPTER]
+TIMEBASE=1/1000
+START=393800
+END=512960
+title=الملفات الناتجة متطابقة
+[CHAPTER]
+TIMEBASE=1/1000
+START=512960
+END=627200
+title=ملفات الإعلان المولدة
+[CHAPTER]
+TIMEBASE=1/1000
+START=627200
+END=745000
+title=إعدادات قديمة تانية
+[CHAPTER]
+TIMEBASE=1/1000
+START=745000
+END=856440
+title=الفحص الصارم ما اتغيرش
+[CHAPTER]
+TIMEBASE=1/1000
+START=856440
+END=971880
+title=الست حالات الجديدة
+[CHAPTER]
+TIMEBASE=1/1000
+START=971880
+END=1102320
+title=خطة الترقية على مشروع شغال
+[CHAPTER]
+TIMEBASE=1/1000
+START=1102320
+END=1216400
+title=إزاي تقيس عندك
+[CHAPTER]
+TIMEBASE=1/1000
+START=1216400
+END=1332280
+title=أخطاء شائعة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1332280
+END=1445320
+title=الملخص
+[CHAPTER]
+TIMEBASE=1/1000
+START=1445320
+END=1570800
+title=الأسئلة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1570800
+END=1642000
+title=ختام الدرس التلاتة والستين
