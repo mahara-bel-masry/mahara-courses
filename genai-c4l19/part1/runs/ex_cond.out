@@ -1,9 +1,0 @@
-exit_code=0
-calls=20
-cond_pauses=1
-cond_n=15
-cond_line=2
-cond_fn=bump
-plain_pauses=20
-dom_count=20
-browser=Chrome/157.0.8103.78
