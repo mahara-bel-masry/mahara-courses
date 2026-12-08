@@ -1,0 +1,3 @@
+errors with the implicit return flag off 0
+errors with the implicit return flag on 1
+the return flag caught the missing return true
