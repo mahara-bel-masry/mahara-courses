@@ -1,0 +1,6 @@
+lines=8
+info=6
+warn=1
+error=1
+messages_unique=4
+messages_list=empty order | negative total | order accepted | order received

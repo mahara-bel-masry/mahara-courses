@@ -1,0 +1,8 @@
+ex_noise.cjs: exit=0 lines=7
+ex_levels.cjs: exit=0 lines=6
+ex_context.cjs: exit=0 lines=8
+ex_filter.cjs: exit=0 lines=7
+report_exps=4
+report_lines=28
+report_info=6 report_warn=1 report_error=1
+report_all_exit_zero=true

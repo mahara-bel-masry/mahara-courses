@@ -1,0 +1,7 @@
+orders=4
+structured_lines=8
+free_text_lines=8
+structured_parseable=8
+field_keys=6
+field_keys_list=items,level,message,order_id,total,user_id
+free_text_parseable=0
