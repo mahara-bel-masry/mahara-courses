@@ -1,0 +1,28 @@
+$ node --version
+v26.13.1
+$ uname -srm
+Linux 7.3.4 x86_64
+$ echo $TZ
+Africa/Cairo
+$ date
+Tue Dec  1 05:01:12 EET 2026
+$ for f in *.mjs; do node "$f" > "${f%.mjs}.out" && node "$f" > "${f%.mjs}.second" && cmp -s "${f%.mjs}.out" "${f%.mjs}.second" && echo "same: $f"; rm -f "${f%.mjs}.second"; done
+same: atomic_update.mjs
+same: atomics_add.mjs
+same: atomics_compare_exchange.mjs
+same: atomics_exchange.mjs
+same: atomics_is_lock_free.mjs
+same: atomics_store_load.mjs
+same: lab_shared_counter.mjs
+same: lost_update.mjs
+same: sab_basic.mjs
+same: sab_layout.mjs
+same: sab_post_no_transfer.mjs
+same: sab_share_workers.mjs
+same: sab_vs_buffer.mjs
+same: scenario_before.mjs
+same: scenario_fixed.mjs
+same: wait_notify.mjs
+same: wait_on_main.mjs
+same: wait_timeout.mjs
+18/18 identical
