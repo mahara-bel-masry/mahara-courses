@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التسعة والستين في الكورس التالت: Build targets وpolyfills في ٢٠٢٦، الجزء التاني من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء التاني من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=139200
+title=افتتاحية الدرس التسعة والستين، الجزء التاني
+[CHAPTER]
+TIMEBASE=1/1000
+START=139200
+END=269120
+title=المشروع: الملفات الأربعة
+[CHAPTER]
+TIMEBASE=1/1000
+START=269120
+END=395560
+title=الإعداد الواحد للمشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=395560
+END=518160
+title=الحالة الأولى حجم المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=518160
+END=640520
+title=الحالة التانية دوال المساعدة
+[CHAPTER]
+TIMEBASE=1/1000
+START=640520
+END=757360
+title=الحالة التالتة مدخل المكتبة
+[CHAPTER]
+TIMEBASE=1/1000
+START=757360
+END=869920
+title=الحالة الرابعة صيغة الوحدات
+[CHAPTER]
+TIMEBASE=1/1000
+START=869920
+END=973800
+title=الحالة الخامسة البوليفيل
+[CHAPTER]
+TIMEBASE=1/1000
+START=973800
+END=1081440
+title=الحالة السادسة السلاسل في المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=1081440
+END=1194640
+title=القرار على مستوى المشروع
+[CHAPTER]
+TIMEBASE=1/1000
+START=1194640
+END=1305000
+title=الفحص في خط النشر
+[CHAPTER]
+TIMEBASE=1/1000
+START=1305000
+END=1413080
+title=الشغل مع الفريق
+[CHAPTER]
+TIMEBASE=1/1000
+START=1413080
+END=1541800
+title=الملفات والأرقام
+[CHAPTER]
+TIMEBASE=1/1000
+START=1541800
+END=1657280
+title=ختام الدرس التسعة والستين، الجزء التاني
