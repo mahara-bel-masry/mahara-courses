@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التسعة والستين في الكورس التالت: Build targets وpolyfills في ٢٠٢٦، الجزء الأول من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء الأول من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=136200
+title=افتتاحية الدرس التسعة والستين، الجزء الأول
+[CHAPTER]
+TIMEBASE=1/1000
+START=136200
+END=267720
+title=الكتابة والشحن
+[CHAPTER]
+TIMEBASE=1/1000
+START=267720
+END=397040
+title=الهدف في الإعداد
+[CHAPTER]
+TIMEBASE=1/1000
+START=397040
+END=514880
+title=الحالة الأولى مساعدة الانتظار
+[CHAPTER]
+TIMEBASE=1/1000
+START=514880
+END=636080
+title=الحالة التانية السلسلة الاختيارية
+[CHAPTER]
+TIMEBASE=1/1000
+START=636080
+END=747200
+title=الحالة التالتة الحقل الخاص
+[CHAPTER]
+TIMEBASE=1/1000
+START=747200
+END=857320
+title=الحالة الرابعة مدخل المكتبة
+[CHAPTER]
+TIMEBASE=1/1000
+START=857320
+END=971360
+title=الحالة الخامسة البوليفيل والبايت
+[CHAPTER]
+TIMEBASE=1/1000
+START=971360
+END=1093800
+title=الحالة السادسة حجم الناتج
+[CHAPTER]
+TIMEBASE=1/1000
+START=1093800
+END=1209200
+title=النحو والواجهة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1209200
+END=1322600
+title=تحليل دعم المتصفحات
+[CHAPTER]
+TIMEBASE=1/1000
+START=1322600
+END=1434440
+title=قرار الشحن
+[CHAPTER]
+TIMEBASE=1/1000
+START=1434440
+END=1554840
+title=الملفات والأرقام
+[CHAPTER]
+TIMEBASE=1/1000
+START=1554840
+END=1667040
+title=ختام الدرس التسعة والستين، الجزء الأول
