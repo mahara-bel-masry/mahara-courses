@@ -1,0 +1,12 @@
+# regen: bash regen.sh
+# node: v22.23.5
+# packages: none (no npm install, no network)
+# platform: Linux 7.3.4 x86_64
+# tz: Africa/Cairo
+# project: ../proj/clock.json, client.json, store.json, refactor.json, report.json, legacy.js, service.js, store-adapter.js; outputs printed to stdout
+# order: legacy, service, seam, narrow, report
+same  ex_legacy.out
+same  ex_service.out
+same  ex_seam.out
+same  ex_narrow.out
+same  ex_report.out

@@ -1,0 +1,10 @@
+{
+  "name": "dependency-injection-lesson87-part2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lesson 87 part 2 experiments: legacy code, injected service, swapped clock, narrowed store interface, comparison report",
+  "type": "commonjs",
+  "scripts": {
+    "regen": "bash regen.sh"
+  }
+}
