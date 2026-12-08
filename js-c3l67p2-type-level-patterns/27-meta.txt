@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس السابعة والستين في الكورس التالت: Type-level patterns، الجزء التاني من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء التاني من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=128560
+title=افتتاحية الدرس السابعة والستين، الجزء التاني
+[CHAPTER]
+TIMEBASE=1/1000
+START=128560
+END=261000
+title=المشكلة: العلامة لوحدها مش كفاية
+[CHAPTER]
+TIMEBASE=1/1000
+START=261000
+END=384360
+title=العلامة في السجلات والمفاتيح
+[CHAPTER]
+TIMEBASE=1/1000
+START=384360
+END=514880
+title=العلامة جوه الأنواع المركبة
+[CHAPTER]
+TIMEBASE=1/1000
+START=514880
+END=635240
+title=الحالة الأولى التنازل بين نوعين
+[CHAPTER]
+TIMEBASE=1/1000
+START=635240
+END=753240
+title=الحالة التانية المفتاح المعلّم
+[CHAPTER]
+TIMEBASE=1/1000
+START=753240
+END=866520
+title=الحالة التالتة الفلوس
+[CHAPTER]
+TIMEBASE=1/1000
+START=866520
+END=976800
+title=الحالة الرابعة القيمة اللي مالهاش تغيير
+[CHAPTER]
+TIMEBASE=1/1000
+START=976800
+END=1088520
+title=الحالة الخامسة الاتحاد المتداخل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1088520
+END=1203680
+title=الحالة السادسة الفرع الأخير في الدفع
+[CHAPTER]
+TIMEBASE=1/1000
+START=1203680
+END=1329800
+title=الغلطات المتقاسة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1329800
+END=1450600
+title=السيناريو الكامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1450600
+END=1567880
+title=الملخص
+[CHAPTER]
+TIMEBASE=1/1000
+START=1567880
+END=1655360
+title=ختام الدرس السابعة والستين، الجزء التاني
