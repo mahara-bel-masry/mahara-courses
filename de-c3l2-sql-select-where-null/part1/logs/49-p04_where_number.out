@@ -1,0 +1,8 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== filter on a number
+qty > 5              rows 7
+qty >= 5             rows 9
+qty = 5              rows 2
+qty <> 5             rows 17
+qty BETWEEN 3 AND 6  rows 9
+rows where qty is null 1

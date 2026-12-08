@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== filter on a date stored as text
+order_date >= '2025-03-01'                           rows 15
+order_date >= '2025-03-01' AND order_date < '2025-04-01' rows 3
+order_date LIKE '2025-05%'                           rows 3
+first date in the table 2025-01-04
+last date in the table 2025-07-29
