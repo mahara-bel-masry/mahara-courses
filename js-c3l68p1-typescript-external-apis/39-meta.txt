@@ -1,0 +1,75 @@
+;FFMETADATA1
+title=الدرس التمانية والستين في الكورس التالت: TypeScript مع APIs خارجية، الجزء الأول من اتنين
+artist=مهارة بالمصري
+album=الكورس التالت
+comment=الجزء الأول من اتنين
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=150040
+title=افتتاحية الدرس التمانية والستين، الجزء الأول
+[CHAPTER]
+TIMEBASE=1/1000
+START=150040
+END=280920
+title=المشكلة: الرد بييجي من بره
+[CHAPTER]
+TIMEBASE=1/1000
+START=280920
+END=407560
+title=المخطط هو المصدر
+[CHAPTER]
+TIMEBASE=1/1000
+START=407560
+END=518160
+title=التوليد: الأنواع من الملف
+[CHAPTER]
+TIMEBASE=1/1000
+START=518160
+END=634400
+title=الحالة الأولى شكل الرد
+[CHAPTER]
+TIMEBASE=1/1000
+START=634400
+END=756320
+title=الحالة التانية الملف المولّد
+[CHAPTER]
+TIMEBASE=1/1000
+START=756320
+END=857880
+title=الحالة التالتة المسارات المسموحة
+[CHAPTER]
+TIMEBASE=1/1000
+START=857880
+END=968760
+title=الحالة الرابعة الحالة في الرد
+[CHAPTER]
+TIMEBASE=1/1000
+START=968760
+END=1079240
+title=الحالة الخامسة الحقول المطلوبة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1079240
+END=1177360
+title=الحالة السادسة القيم المسموحة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1177360
+END=1308120
+title=الغلطات المتقاسة
+[CHAPTER]
+TIMEBASE=1/1000
+START=1308120
+END=1421320
+title=السيناريو الكامل
+[CHAPTER]
+TIMEBASE=1/1000
+START=1421320
+END=1553760
+title=الملخص
+[CHAPTER]
+TIMEBASE=1/1000
+START=1553760
+END=1640920
+title=ختام الدرس التمانية والستين، الجزء الأول
