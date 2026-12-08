@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== limit and offset
+first five by id [1, 2, 3, 4, 5]
+next five by id [6, 7, 8, 9, 10]
+rows with limit five 5
+rows in the table 20
+top three by price [3, 11, 5]
