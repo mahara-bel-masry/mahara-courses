@@ -1,0 +1,6 @@
+exit_code=0
+tests=3
+passed=2
+failed=0
+flaky=1
+statuses=failed,passed,passed,passed

@@ -1,0 +1,6 @@
+configured_first_ms=400
+configured_next_ms=40
+measured_first_over_300=true
+measured_second_under_200=true
+items=5
+status=200
