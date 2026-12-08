@@ -1,6 +1,0 @@
-python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
-== the same column in duckdb
-rows accepted 2
-sent abc   rejected: ConversionException: Conversion Error: Could not convert string 'abc' to INT32
-sent 12.5  accepted, stored 13 type INTEGER
-column type in the catalog: INTEGER
