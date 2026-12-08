@@ -1,0 +1,8 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== a name for the column and a column built from two
+column names by alias ['id', 'unit_price']
+rows by alias 20
+column names by expression ['line_total']
+rows with a line total 19
+first three line totals [75.0, 87.5, 480.0]
+orders whose line total passes a hundred 16
