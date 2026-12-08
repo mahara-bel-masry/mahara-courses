@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== money as a real number and money as cents
+rows in each table 3
+each row holds 10 cents
+sum as real 0.30000000000000004
+sum as cents 30
+sum as cents divided by a hundred 0.3

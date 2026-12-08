@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== fill the tables with rows
+customers       inserted 5 rows in file 5
+customer_profile inserted 5 rows in file 5
+products        inserted 6 rows in file 6
+orders          inserted 12 rows in file 12
+order_items     inserted 18 rows in file 18

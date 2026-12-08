@@ -1,0 +1,11 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== a date stored as text
+first date by text order 2025-01-04
+last date by text order 2025-05-06
+orders with a date like year-month-day 12
+orders after one row with another format 13
+first date by text order now 15/03/2025
+orders with a date like year-month-day now 12
+   order 13 has 15/03/2025
+last date by text order now 2025-05-06
+orders after removing it 12
