@@ -1,5 +1,0 @@
-python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
-== creating the child before the parent
-the table was created although the parent table does not exist
-insert rejected: OperationalError: no such table: main.not_here
-tables in the file 11
