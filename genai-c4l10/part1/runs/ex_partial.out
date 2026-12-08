@@ -1,7 +1,0 @@
-step1_fired=1 a=1 b=0 t=0 now=100
-step2_fired=1 a=2 b=0 t=0 now=200
-step3_fired=3 a=3 b=1 t=1 now=300
-pending=2
-step4_fired=3 a=5 b=2 t=1 now=500
-single_fired=8 a=5 b=2 t=1 now=500
-same=yes
