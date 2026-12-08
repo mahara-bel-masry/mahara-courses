@@ -33,3 +33,8 @@
 | مدخل الكورس 4 | [genai-c4l0-intro](../genai-c4l0-intro/) | [فيديو](https://www.youtube.com/watch?v=nEZGnFFTM64) |
 | كورس 4 — درس 1 | [genai-c4l1](../genai-c4l1/) | [فيديو](https://www.youtube.com/watch?v=e5Im-uo82UI) |
 | كورس 4 — درس 3 | [genai-c4l3](../genai-c4l3/) | [فيديو](https://www.youtube.com/watch?v=zMhVLslU5Cg) |
+| كورس 4 — درس 6 — جزء 1 | [genai-c4l6/part1](../genai-c4l6/part1/) | [فيديو](https://www.youtube.com/watch?v=W6AGJJyTLz4) |
+| كورس 4 — درس 6 — جزء 2 | [genai-c4l6/part2](../genai-c4l6/part2/) | [فيديو](https://www.youtube.com/watch?v=u3CXU74EWGA) |
+| كورس 4 — درس 7 — جزء 1 | [genai-c4l7/part1](../genai-c4l7/part1/) | [فيديو](https://www.youtube.com/watch?v=V3BhLhlqxTo) |
+| كورس 4 — درس 7 — جزء 2 | [genai-c4l7/part2](../genai-c4l7/part2/) | [فيديو](https://www.youtube.com/watch?v=rrfwjkXjw_g) |
+| كورس 4 — درس 11 — جزء 2 | [genai-c4l11/part2](../genai-c4l11/part2/) | [فيديو](https://www.youtube.com/watch?v=uRYc__iJVJE) |
