@@ -1,0 +1,13 @@
+const fs = require('fs');
+const { makeService } = require('../proj/service.js');
+const { makeStore } = require('../proj/store-adapter.js');
+const plan = JSON.parse(fs.readFileSync('../proj/refactor.json', 'utf8')).refactor;
+const clock = JSON.parse(fs.readFileSync('../proj/clock.json', 'utf8')).clock;
+const client = JSON.parse(fs.readFileSync('../proj/client.json', 'utf8')).client;
+const storeData = JSON.parse(fs.readFileSync('../proj/store.json', 'utf8'));
+const first = makeService({ clock, client, store: makeStore(storeData) }).run();
+const swapped = { start: plan.swappedStart, steps: plan.swappedSteps };
+const second = makeService({ clock: swapped, client, store: makeStore(storeData) }).run();
+console.log(`first=${first.advanced} swapped=${second.advanced}`);
+console.log(`changed=${first.advanced !== second.advanced ? 'yes' : 'no'}`);
+console.log(`calls_first=${first.calls} calls_second=${second.calls}`);
