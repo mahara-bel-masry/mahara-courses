@@ -1,0 +1,4 @@
+d1 value=2026-01-01T00:00:00Z same=yes
+d2 value=2026-06-15T12:30:00Z same=yes
+d3 value=2026-12-31T23:59:59Z same=yes
+dates=3 same=3
