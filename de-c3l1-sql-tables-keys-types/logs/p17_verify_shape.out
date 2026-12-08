@@ -1,6 +1,0 @@
-python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
-== does the shape hold
-orders with no customer                0
-customers with more than one profile   0
-duplicate pairs in order_items         0
-orders with no items                   0
