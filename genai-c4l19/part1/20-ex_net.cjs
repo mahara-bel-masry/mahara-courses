@@ -1,0 +1,41 @@
+const cfg = require('../proj/config.js');
+const exp = require('../proj/expected.json');
+const { launch, sleep } = require('../proj/cdp.js');
+(async function () {
+  const srv = require('../proj/server.js');
+  const server = await srv.start(cfg.port);
+  const cdp = await launch(9338);
+  await cdp.send('Runtime.enable');
+  await cdp.send('Network.enable');
+  await cdp.send('Page.enable');
+  await cdp.send('Page.navigate', { url: cfg.url });
+  await sleep(1200);
+  const reqs = cdp.events.filter(function (e) { return e.method === 'Network.requestWillBeSent'; });
+  const resps = cdp.events.filter(function (e) { return e.method === 'Network.responseReceived'; });
+  const done = cdp.events.filter(function (e) { return e.method === 'Network.loadingFinished'; });
+  const keep = resps.filter(function (e) {
+    const t = e.params.type;
+    return (t === 'Document' || t === 'Script' || t === 'Fetch' || t === 'XHR');
+  });
+  const rows = keep.map(function (e) {
+    const url = e.params.response.url.replace(cfg.url, '/');
+    const fin = done.filter(function (d) { return d.params.requestId === e.params.requestId; })[0];
+    const start = reqs.filter(function (r) { return r.params.requestId === e.params.requestId; })[0];
+    const wait = fin && start ? Math.round((fin.params.timestamp - start.params.timestamp) * 1000) : 0;
+    return { url: url, status: e.params.response.status, bytes: fin ? fin.params.encodedDataLength : 0, wait: wait };
+  });
+  const data = rows.filter(function (r) { return r.url.indexOf('data.json') >= 0; })[0];
+  const slow = rows.filter(function (r) { return r.url.indexOf('slow.json') >= 0; })[0];
+  cdp.close();
+  server.close();
+  console.log('exit_code=0');
+  console.log('net_count=' + rows.length);
+  rows.forEach(function (r) { console.log('net_url=' + r.url + ' status=' + r.status + ' bytes=' + r.bytes); });
+  console.log('net_doc_status=' + (rows[0] ? rows[0].status : 0));
+  console.log('net_data_status=' + (data ? data.status : 0));
+  console.log('net_data_bytes=' + (data ? data.bytes : 0));
+  console.log('net_slow_status=' + (slow ? slow.status : 0));
+  console.log('net_slow_bytes=' + (slow ? slow.bytes : 0));
+  console.log('net_slow_wait_ge_100=' + (slow && slow.wait >= 100 ? 'yes' : 'no'));
+  console.log('expected_slow_delay=' + exp.slowDelayMs);
+})().catch(function (e) { console.log('exit_code=1'); console.log('error=' + e.message); });

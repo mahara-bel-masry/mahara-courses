@@ -1,0 +1,27 @@
+const fs = require('fs');
+const path = require('path');
+const cfg = require('../proj/config.js');
+const { launch, sleep } = require('../proj/cdp.js');
+(async function () {
+  const srv = require('../proj/server.js');
+  const server = await srv.start(cfg.port);
+  const cdp = await launch(9340);
+  await cdp.send('Runtime.enable');
+  await cdp.send('Debugger.enable');
+  await cdp.send('Page.enable');
+  await cdp.send('Page.navigate', { url: cfg.url });
+  await sleep(1200);
+  const parsed = cdp.events.filter(function (e) { return e.method === 'Debugger.scriptParsed'; });
+  const app = parsed.filter(function (e) { return /app\.js$/.test(e.params.url); })[0];
+  const file = path.join(__dirname, '..', 'proj', 'app.js');
+  const text = fs.readFileSync(file, 'utf8').replace(/\n$/, '');
+  const lines = text.split('\n').length;
+  cdp.close();
+  server.close();
+  console.log('exit_code=0');
+  console.log('parsed_count=' + parsed.length);
+  console.log('script_url=' + (app ? app.params.url : 'none'));
+  console.log('script_has_id=' + (app && app.params.scriptId ? 'yes' : 'no'));
+  console.log('script_lines=' + lines);
+  console.log('script_chars=' + text.length);
+})().catch(function (e) { console.log('exit_code=1'); console.log('error=' + e.message); });
