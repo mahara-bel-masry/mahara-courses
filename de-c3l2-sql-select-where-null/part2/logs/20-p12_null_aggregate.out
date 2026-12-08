@@ -1,0 +1,10 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== count star, count column, and the average
+count star 20
+count city 16
+count qty 19
+count status 16
+sum qty 88
+avg qty 4.631578947368421
+sum qty divided by all rows 4.4
+sum qty divided by rows with a qty 4.631578947368421

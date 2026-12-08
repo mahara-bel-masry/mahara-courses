@@ -1,0 +1,7 @@
+python 3.10.12 · sqlite 3.37.2 · duckdb 1.5.6 · pandas 2.3.3
+== fill the gap in the query, not in the table
+rows with the city replaced 20
+rows labelled unknown 4
+groups by the replaced city 5
+groups by the raw city 5
+order by with nulls last ['Alexandria', 'Alexandria', 'Alexandria', 'Aswan', 'Aswan']
