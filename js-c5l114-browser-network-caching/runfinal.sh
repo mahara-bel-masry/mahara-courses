@@ -1,18 +1,14 @@
-set -e
-cd /downloads/work/w1141/proj
-OUT=/downloads/work/w1141/final_runs
-mkdir -p "$OUT"
-: > "$OUT/runs.log"
+#!/bin/bash
+set -u
+cd "$(dirname "$0")"
+mkdir -p ../final_runs
+TMP=$(mktemp -d)
 for e in ex_before ex_after ex_sw ex_report; do
-  node $e.cjs > /tmp/c1.txt
-  node $e.cjs > /tmp/c2.txt
-  n=$(wc -l < /tmp/c1.txt)
-  if diff -q /tmp/c1.txt /tmp/c2.txt >/dev/null; then
-    cp /tmp/c1.txt "$OUT/$e.out"
-    echo "stable $n of $n $e.out" >> "$OUT/runs.log"
-  else
-    echo "differs $e.out" >> "$OUT/runs.log"
-  fi
+  node "$e.cjs" > "../final_runs/$e.out" 2>&1; rc=$?
+  node "$e.cjs" > "$TMP/$e.out" 2>&1
+  if diff -q "../final_runs/$e.out" "$TMP/$e.out" > /dev/null; then echo "stable $e.out exit=$rc"; else echo "DIFF $e.out exit=$rc"; fi
 done
-echo "node $(node -v)" >> "$OUT/runs.log"
-echo "git $(git --version | cut -d' ' -f3)" >> "$OUT/runs.log"
+rm -rf "$TMP"
+node -v
+git --version
+echo FINAL

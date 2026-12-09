@@ -11,13 +11,13 @@
 من جوه الفولدر:
 
 ```bash
-node ex_bottleneck.cjs
+bash runfinal.sh
 ```
 
 أو تجربة لوحدها:
 
 ```bash
-node ex_bottleneck.cjs
+node ex_stages.cjs
 ```
 
 ## الملفات
@@ -28,9 +28,4 @@ node ex_bottleneck.cjs
 - `ex_parse.cjs`
 - `ex_report.cjs`
 - `ex_stages.cjs`
-- `page/app.css`
-- `page/app.js`
-- `page/base.css`
-- `page/extra.js`
-- `page/index.html`
-- `page/vendor.js`
+- `runfinal.sh`

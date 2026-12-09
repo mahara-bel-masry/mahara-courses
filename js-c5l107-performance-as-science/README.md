@@ -11,13 +11,13 @@
 من جوه الفولدر:
 
 ```bash
-node ex_repeat.cjs
+bash runfinal.sh
 ```
 
 أو تجربة لوحدها:
 
 ```bash
-node ex_repeat.cjs
+node ex_once.cjs
 ```
 
 ## الملفات
@@ -28,4 +28,5 @@ node ex_repeat.cjs
 - `ex_repeat.cjs`
 - `ex_report.cjs`
 - `harness.cjs`
+- `runfinal.sh`
 - `work.cjs`

@@ -11,13 +11,13 @@
 من جوه الفولدر:
 
 ```bash
-node ex_fail.cjs
+bash runfinal.sh
 ```
 
 أو تجربة لوحدها:
 
 ```bash
-node ex_fail.cjs
+node run_all.cjs
 ```
 
 ## الملفات
@@ -26,9 +26,7 @@ node ex_fail.cjs
 - `ex_fail.cjs`
 - `lint.cjs`
 - `run_all.cjs`
+- `runfinal.sh`
 - `test.cjs`
 - `typecheck.cjs`
 - `workflow.yml`
-- `src/cart.cjs`
-- `src/legacy.cjs`
-- `src/money.cjs`

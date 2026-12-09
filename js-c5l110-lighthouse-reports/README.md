@@ -14,7 +14,11 @@
 bash runfinal.sh
 ```
 
-runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.
+أو تجربة لوحدها:
+
+```bash
+node ex_audits.cjs
+```
 
 ## الملفات
 
@@ -25,5 +29,3 @@ runfinal.sh جوّه الفولدر بيفترض مسار البناء الأص�
 - `ex_report.cjs`
 - `lh.cjs`
 - `runfinal.sh`
-- `reports/after.json`
-- `reports/before.json`
