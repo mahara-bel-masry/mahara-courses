@@ -1,0 +1,7 @@
+{
+  "objects": 800,
+  "needed": 160,
+  "handlers": 40,
+  "snapshots": 3,
+  "note": "same input every run"
+}

@@ -84,3 +84,4 @@
 | الدرس 116 | [js-c5l116-long-lists-virtual-scrolling](../js-c5l116-long-lists-virtual-scrolling/) | — |
 | الدرس 117 | [js-c5l117-memoization-algorithmic-gains](../js-c5l117-memoization-algorithmic-gains/) | — |
 | الدرس 118 | [js-c5l118-memory-model-and-gc](../js-c5l118-memory-model-and-gc/) | — |
+| الدرس 119 | [js-c5l119-memory-leaks-and-diagnosis](../js-c5l119-memory-leaks-and-diagnosis/) | — |

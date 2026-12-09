@@ -1,0 +1,9 @@
+const h = require('./heap.cjs');
+const rec = h.load();
+const live = rec.nodes_total - rec.orphans;
+const f = h.makeForest(live, rec.roots);
+const reachable = h.mark(f.nodes, f.rootIds);
+console.log('nodes_total=' + rec.nodes_total);
+console.log('roots=' + rec.roots);
+console.log('reachable=' + reachable.size);
+console.log('garbage=' + (rec.nodes_total - reachable.size));

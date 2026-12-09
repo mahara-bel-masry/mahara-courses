@@ -1,0 +1,17 @@
+const h = require('./heap.cjs');
+const d = h.data();
+const objs = h.makeObjects(d.objects);
+const needed = h.keepNeeded(objs, d.needed);
+const handlers = h.attachHandlers(objs, d.handlers);
+const registry = [];
+const snaps = [];
+snaps.push(h.mark([needed, registry, handlers]));
+registry.push(objs);
+snaps.push(h.mark([needed, registry, handlers]));
+registry.length = 0;
+snaps.push(h.mark([needed, registry, handlers]));
+console.log('snapshots=' + snaps.length);
+console.log('snapshot_first=' + snaps[0]);
+console.log('snapshot_second=' + snaps[1]);
+console.log('snapshot_third=' + snaps[2]);
+console.log('growth=' + (snaps[1] - snaps[0]));

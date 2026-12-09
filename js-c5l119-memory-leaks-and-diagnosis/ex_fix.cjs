@@ -1,0 +1,11 @@
+const h = require('./heap.cjs');
+const d = h.data();
+const objs = h.makeObjects(d.objects);
+const needed = h.keepNeeded(objs, d.needed);
+const handlers = h.attachHandlers(objs, d.handlers);
+const registry = [];
+const reachable = h.mark([needed, registry, handlers]);
+console.log('objects_total=' + objs.length);
+console.log('needed=' + needed.length);
+console.log('reachable=' + reachable);
+console.log('leaked=' + (reachable - needed.length));
