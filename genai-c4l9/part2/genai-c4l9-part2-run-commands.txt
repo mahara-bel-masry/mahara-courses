@@ -1,0 +1,16 @@
+How to reproduce every number in this lesson. No network, no account, no key.
+
+cd lab
+
+python3 run_c4l10.py        -> logs/run_c4l10.log   (10 replies, 25 sentences, 5 with no source,
+                                                     thresholds 0.4 / 0.6 / 0.8, support per reply)
+python3 scores_c4l10.py     -> logs/scores_c4l10.log (what each check catches on its own, what the two
+                                                     together catch, and the same numbers with the number
+                                                     check running on any retrieved chunk)
+
+The generator is a declared simulation: gen_c4l10.py calls no model and opens no socket. The sentences it
+invents are written in that file as NUMBER_DRIFT and ABSENT, so anyone reading the lab can see exactly
+which sentences the check is supposed to catch.
+
+Outside the standard library the lab uses one package: rank_bm25 0.2.2 (the index, carried over from
+part 1). Everything else is stdlib. Python 3.10.12.

@@ -1,0 +1,24 @@
+Every number the lesson says out loud, and the line it comes from.
+
+number / claim                                     the line in the log
+8 documents, 27 sentences, 10 questions            lab/logs/run_c4l9.log: "documents 8 | sentences 27 | questions 10"
+19 chunks (sentence chunking)                      lab/logs/run_c4l10.log: "index: local bm25 | chunks 19 | questions 10"
+3 chunks retrieved per question                    lab/run_c4l10.py: search_chunks(q, k=3)
+10 replies, 25 sentences, 5 with no source         lab/logs/run_c4l10.log: "replies 10 | sentences 25 | sentences with no source 5 (3 number drift, 2 absent)"
+5 replies with 2 sentences, 5 with 3 sentences     lab/logs/run_c4l10.log: the "Q1 sentences 2 ... Q2 sentences 3 ..." rows
+threshold 6 of 10                                  lab/logs/run_c4l10.log and lab/scores_c4l10.py: T = 0.6
+words only: 4 of 5 caught, 0 of 20 flagged         lab/logs/scores_c4l10.log: "words only: caught 4 of 5 made-up sentences | flagged 0 of 20 correct sentences | replies blocked 4"
+numbers on the best chunk: 2 of 5, 2 of 20         lab/logs/scores_c4l10.log: "numbers only: caught 2 of 5 ... | flagged 2 of 20 correct sentences"
+both on the best chunk: 5 of 5, 2 of 20, 6 blocked lab/logs/scores_c4l10.log: "both: caught 5 of 5 ... | flagged 2 of 20 ... | replies blocked 6"
+numbers on any retrieved chunk: 5 of 5, 0 of 20   lab/logs/scores_c4l10.log: "numbers on any retrieved chunk: caught 5 of 5 | flagged 0 of 20 correct | replies blocked 5"
+support of the sentence that passed                lab/logs/run_c4l10.log: "Q6 sentences 3 | made up 1 | min support 0.4:0.625 0.6:0.625 0.8:0.625"
+support of the absent sentences                    lab/logs/run_c4l10.log: Q2 0.400 and Q7 0.400 rows
+support of the other two number drifts             lab/logs/run_c4l10.log: Q3 0.333 and Q10 0.500 rows
+thresholds 4, 6, 8 of ten block 1, 4, 5 replies    lab/logs/run_c4l10.log: the three "threshold ... replies blocked" lines
+the two correct sentences the number check flagged lab/logs/scores_c4l10.log: the "numbers flagged a correct sentence Q1 ... Q2 ..." lines
+75 comparisons (25 sentences x 3 chunks)           lab/logs/scores_c4l10.log: "comparisons: ... total 75 over 10 replies"
+the right chunk was in the first three results in all ten questions   lab/logs/run_c4l9.log: "sentence chunking: chunks 19 | recall at one 9 of 10 | recall at three 10 of 10 | mrr 0.950"
+each document is 3-4 sentences, so 2-3 chunks    lab/logs/run_c4l9.log: "documents 8 | sentences 27" with run_c4l10.log "chunks 19"
+3 caught by words alone, 1 by numbers alone, 1 by both   lab/logs/scores_c4l10.log detail lines: "caught Q2 words=True numbers=False", "caught Q3 ...", "caught Q7 ...", "caught Q6 words=False numbers=True", "caught Q10 words=True numbers=True"
+numbers alone catch 2 of the 5                   lab/logs/scores_c4l10.log: "numbers only: caught 2 of 5 made-up sentences | flagged 2 of 20 correct sentences"
+250 comparisons if ten chunks are retrieved    lab/logs/scores_c4l10.log: "if retrieved chunks were 10: 250 comparisons over 10 replies (25 sentences x 10)"
