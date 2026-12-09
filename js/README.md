@@ -82,3 +82,4 @@
 | الدرس 114 | [js-c5l114-browser-network-caching](../js-c5l114-browser-network-caching/) | — |
 | الدرس 115 | [js-c5l115-images-fonts-critical-css](../js-c5l115-images-fonts-critical-css/) | — |
 | الدرس 116 | [js-c5l116-long-lists-virtual-scrolling](../js-c5l116-long-lists-virtual-scrolling/) | — |
+| الدرس 117 | [js-c5l117-memoization-algorithmic-gains](../js-c5l117-memoization-algorithmic-gains/) | — |

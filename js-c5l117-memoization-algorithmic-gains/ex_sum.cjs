@@ -1,0 +1,9 @@
+const m = require('./memo.cjs');
+const rec = m.load();
+const naiveAdds = rec.items * rec.queries;
+const prefixAdds = rec.items + rec.queries;
+console.log('queries=' + rec.queries);
+console.log('items=' + rec.items);
+console.log('adds_naive=' + naiveAdds);
+console.log('adds_prefix=' + prefixAdds);
+console.log('saved_adds=' + (naiveAdds - prefixAdds));
