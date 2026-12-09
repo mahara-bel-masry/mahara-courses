@@ -1,0 +1,13 @@
+const fs=require('fs');
+const read=f=>fs.readFileSync(__dirname+'/'+f,'utf8').split('\n').filter(l=>l.trim());
+const bullets=f=>read(f).filter(l=>l.trim().startsWith('- ')).length;
+const numbered=f=>read(f).filter(l=>/^\d+\./.test(l.trim())).length;
+const heads=f=>read(f).filter(l=>l.trim().startsWith('## ')).length;
+console.log('sections='+heads('rfc.md'));
+console.log('options='+bullets('options.md'));
+console.log('reviewers='+bullets('reviewers.md'));
+console.log('open_questions='+bullets('open-questions.md'));
+console.log('rollback_steps='+numbered('rollback.md'));
+console.log('risks='+bullets('risks.md'));
+console.log('comment_rounds='+heads('rounds.md'));
+console.log('revisions='+heads('revisions.md'));

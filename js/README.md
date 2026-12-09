@@ -111,3 +111,6 @@
 | الدرس 158 | [js-c7l158-safe-refactoring-steps](../js-c7l158-safe-refactoring-steps/) | — |
 | الدرس 159 | [js-c7l159-decision-record](../js-c7l159-decision-record/) | — |
 | الدرس 160 | [js-c7l160-ai-assisted-development](../js-c7l160-ai-assisted-development/) | — |
+| الدرس 161 | [js-c7l161-ai-code-review-checklist](../js-c7l161-ai-code-review-checklist/) | — |
+| الدرس 162 | [js-c7l162-mentoring-decisions](../js-c7l162-mentoring-decisions/) | — |
+| الدرس 163 | [js-c7l163-tradeoff-docs-rfc](../js-c7l163-tradeoff-docs-rfc/) | — |
