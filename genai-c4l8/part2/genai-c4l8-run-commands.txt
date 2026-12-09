@@ -1,0 +1,8 @@
+GenAI, lesson 4.8 part 2 — how to run the lab
+
+cd lab
+python3 run_c4l8b.py    # four tasks through the loop, one row per step, then the counts
+
+Python 3.10.12, standard library only, no network, no account.
+lab/logs/run_c4l8b.log is byte for byte what this command prints; run_c4l8b.json is the same data
+written as JSON.

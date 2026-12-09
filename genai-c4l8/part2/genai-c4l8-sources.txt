@@ -1,0 +1,14 @@
+GenAI, lesson 4.8 part 2 — sources
+
+1) OWASP Gen AI Security Project — LLM06:2025 Excessive Agency
+   https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+   snapshot: fetches/owasp-llm06-excessive-agency.txt (9112 bytes)
+   accessed: 7 December 2026
+   used for: the definition quoted in part 1, and the prevention strategies this part implements in
+   code (least functionality, least permissions, least autonomy, rate limiting).
+
+2) The lab itself — no network call, no account, no real model.
+   lab/provider_c4l8.py says in its first paragraph that the provider is local and simulated.
+   lab/run_c4l8b.py prints that fact as the first line of the log. Token counts are a character-based
+   estimate (four characters per token) and are labelled as an estimate everywhere they appear.
+   All orders, customers and policy text are invented in the lab files.
