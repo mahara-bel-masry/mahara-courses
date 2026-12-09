@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const doc = fs.readFileSync(path.join(__dirname, 'decision.md'), 'utf8').split('\n').filter((l) => l.trim().length > 0);
+const alts = doc.filter((l) => l.startsWith('- بديل')).length;
+const costs = doc.filter((l) => l.startsWith('- تكلفة')).length;
+console.log('decision_lines=' + doc.length);
+console.log('alternatives=' + alts);
+console.log('cost_lines=' + costs);
+console.log('rejected=' + (alts - 1));

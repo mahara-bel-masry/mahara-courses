@@ -109,3 +109,4 @@
 | الدرس 156 | [js-c7l156-offline-sync](../js-c7l156-offline-sync/) | — |
 | الدرس 157 | [js-c7l157-legacy-code](../js-c7l157-legacy-code/) | — |
 | الدرس 158 | [js-c7l158-safe-refactoring-steps](../js-c7l158-safe-refactoring-steps/) | — |
+| الدرس 159 | [js-c7l159-decision-record](../js-c7l159-decision-record/) | — |
