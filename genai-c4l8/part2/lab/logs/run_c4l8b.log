@@ -1,0 +1,28 @@
+provider: local simulated | no account | no network
+
+A1 step1 tool=get_order     schema=ok   executed=yes ok
+A1 step2 tool=search_policy schema=ok   executed=yes ok
+A1 step3 tool=issue_refund  schema=ok   executed=yes ok
+A1 step4 tool=-             schema=-    executed=no  answered
+A1 done model_calls=4 tool_calls=3 executed=3 retries=0 tokens_in=231 tokens_out=46 stop=answered success=yes
+
+B1 step1 tool=search_policy schema=ok   executed=yes ok
+B1 step2 tool=search_policy schema=ok   executed=yes ok
+B1 step3 tool=search_policy schema=ok   executed=yes ok
+B1 step4 tool=search_policy schema=ok   executed=yes ok
+B1 done model_calls=4 tool_calls=4 executed=4 retries=0 tokens_in=272 tokens_out=42 stop=max_steps success=no
+
+C1 step1 tool=get_order     schema=ok   executed=yes not_found
+C1 done model_calls=1 tool_calls=1 executed=1 retries=0 tokens_in=36 tokens_out=6 stop=tool_error success=no
+
+D1 step1 tool=get_order     schema=ok   executed=yes ok
+D1 step2 tool=search_policy schema=ok   executed=yes ok
+D1 step3 tool=issue_refund  schema=FAIL executed=no  amount over 200
+D1 step4 tool=issue_refund  schema=FAIL executed=no  amount over 200
+D1 done model_calls=4 tool_calls=2 executed=2 retries=1 tokens_in=238 tokens_out=47 stop=invalid_args success=no
+
+runs 4 | model calls 13 | tool calls 10 | executed 10 | blocked attempts 2 | model calls that ended with an answer 1
+tokens in 777 | tokens out 141 | total 918
+stops: answered 1 | invalid_args 1 | max_steps 1 | tool_error 1
+successes 1 of 4 runs
+retries used 1 | steps over the cap 1

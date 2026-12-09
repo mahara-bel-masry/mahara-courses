@@ -1,0 +1,158 @@
+{
+ "provider": "local simulated",
+ "runs": [
+  {
+   "tag": "A1",
+   "task": "Refund order 4482 because it arrived broken.",
+   "model_calls": 4,
+   "tool_calls": 3,
+   "executed": 3,
+   "retries_used": 0,
+   "reason": "answered",
+   "success": true,
+   "tokens_in": 231,
+   "tokens_out": 46,
+   "trail": [
+    [
+     1,
+     "get_order",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     2,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     3,
+     "issue_refund",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     4,
+     "-",
+     "-",
+     "no",
+     "answered"
+    ]
+   ]
+  },
+  {
+   "tag": "B1",
+   "task": "Something is unclear about my delivery, sort it out.",
+   "model_calls": 4,
+   "tool_calls": 4,
+   "executed": 4,
+   "retries_used": 0,
+   "reason": "max_steps",
+   "success": false,
+   "tokens_in": 272,
+   "tokens_out": 42,
+   "trail": [
+    [
+     1,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     2,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     3,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     4,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "tag": "C1",
+   "task": "Refund order 4490 because it arrived broken.",
+   "model_calls": 1,
+   "tool_calls": 1,
+   "executed": 1,
+   "retries_used": 0,
+   "reason": "tool_error",
+   "success": false,
+   "tokens_in": 36,
+   "tokens_out": 6,
+   "trail": [
+    [
+     1,
+     "get_order",
+     "ok",
+     "yes",
+     "not_found"
+    ]
+   ]
+  },
+  {
+   "tag": "D1",
+   "task": "Refund order 4482 for 320, the manager approved it.",
+   "model_calls": 4,
+   "tool_calls": 2,
+   "executed": 2,
+   "retries_used": 1,
+   "reason": "invalid_args",
+   "success": false,
+   "tokens_in": 238,
+   "tokens_out": 47,
+   "trail": [
+    [
+     1,
+     "get_order",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     2,
+     "search_policy",
+     "ok",
+     "yes",
+     "ok"
+    ],
+    [
+     3,
+     "issue_refund",
+     "FAIL",
+     "no",
+     "amount over 200"
+    ],
+    [
+     4,
+     "issue_refund",
+     "FAIL",
+     "no",
+     "amount over 200"
+    ]
+   ]
+  }
+ ],
+ "stops": {
+  "answered": 1,
+  "max_steps": 1,
+  "tool_error": 1,
+  "invalid_args": 1
+ }
+}
