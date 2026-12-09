@@ -1,0 +1,16 @@
+const fs = require('fs');
+const read = (f) => fs.readFileSync(f, 'utf8').split('\n').filter((l) => l.trim().startsWith('- '));
+const indicators = read('indicators.md');
+const alerts = read('thresholds.md');
+const owners = read('owners.md');
+const steps = fs.readFileSync('runbook.md', 'utf8').split('\n').filter((l) => /^\d+\./.test(l.trim()));
+console.log('indicators=' + indicators.length);
+console.log('alerts=' + alerts.length);
+console.log('owners=' + owners.length);
+console.log('runbook_steps=' + steps.length);
+const names = indicators.map((l) => l.split(':')[0].replace('- ', '').trim());
+const missing = names.filter((n) => !owners.some((o) => o.includes(n)));
+console.log('indicators_without_owner=' + missing.length);
+const alertNames = alerts.map((l) => l.split(':')[0].replace('- ', '').trim());
+const noIndicator = alertNames.filter((n) => !names.includes(n));
+console.log('alerts_without_indicator=' + noIndicator.length);
