@@ -1,14 +1,14 @@
-set -e
-cd /downloads/work/w1231/proj
-OUT=/downloads/work/w1231/final_runs
-mkdir -p "$OUT"
-run(){ name=$1; node "$name.cjs" > "$OUT/$name.out"; node "$name.cjs" > "$OUT/$name.second"; if cmp -s "$OUT/$name.out" "$OUT/$name.second"; then echo "stable $name.out exit=0" >> "$OUT/runs.log"; else echo "unstable $name.out" >> "$OUT/runs.log"; fi; rm -f "$OUT/$name.second"; }
-: > "$OUT/runs.log"
-run ex_noisy
-run ex_warmup
-run ex_median
-run ex_outlier
-run ex_report
-node -v >> "$OUT/runs.log"
-git --version >> "$OUT/runs.log"
-echo FINAL >> "$OUT/runs.log"
+#!/bin/bash
+set -u
+cd "$(dirname "$0")"
+mkdir -p ../final_runs
+TMP=$(mktemp -d)
+for e in ex_noisy ex_warmup ex_median ex_outlier ex_report; do
+  node "$e.cjs" > "../final_runs/$e.out" 2>&1; rc=$?
+  node "$e.cjs" > "$TMP/$e.out" 2>&1
+  if diff -q "../final_runs/$e.out" "$TMP/$e.out" > /dev/null; then echo "stable $e.out exit=$rc"; else echo "DIFF $e.out exit=$rc"; fi
+done
+rm -rf "$TMP"
+node -v
+git --version
+echo FINAL
