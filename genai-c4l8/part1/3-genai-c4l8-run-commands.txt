@@ -1,8 +1,0 @@
-GenAI, lesson 4.8 part 1 — how to run the lab
-
-cd lab
-python3 run_c4l8.py     # four requests through the provider seam, six hand-made bad calls, then the counts
-
-Python 3.10.12, standard library only, no network, no account.
-pydantic_version_c4l8.py is in the folder but is NOT run: pydantic is not installed here. It shows the
-same schema written with pydantic, for readers who have it.
