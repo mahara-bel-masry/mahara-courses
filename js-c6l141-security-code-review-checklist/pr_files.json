@@ -1,0 +1,10 @@
+{"files":[
+{"path":"src/auth.js","lines":["const password = 'hunter2';","eval(req.query.code);","console.log(password);"]},
+{"path":"src/db.js","lines":["const q = 'SELECT * FROM users';","const rows = await db.query(q);"]},
+{"path":"src/api.js","lines":["const url = 'http://internal.example/health';","fetch(url).catch((e) => {});"]},
+{"path":"src/types.ts","lines":["export function pick(x: any) { return x; }","// ok"]},
+{"path":"src/report.js","lines":["// TODO: add the missing check","console.log('done');"]},
+{"path":"src/ui.js","lines":["export const label = 'report';"]},
+{"path":"README.md","lines":["# service"]},
+{"path":"src/health.js","lines":["export const ok = true;"]}
+]}

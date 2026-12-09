@@ -1,0 +1,9 @@
+{
+  "tolerance": 0.1,
+  "budgets": {"lcp": 2500, "inp": 200, "cls": 0.1},
+  "runs": [
+    {"name": "r1", "lcp": 2100, "inp": 180, "cls": 0.08},
+    {"name": "r2", "lcp": 2600, "inp": 190, "cls": 0.09},
+    {"name": "r3", "lcp": 2400, "inp": 240, "cls": 0.12}
+  ]
+}

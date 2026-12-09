@@ -1,0 +1,6 @@
+{"attacks":[
+ {"id":"X1","kind":"inline-handler"},
+ {"id":"X2","kind":"javascript-url"},
+ {"id":"X3","kind":"eval-call"},
+ {"id":"X4","kind":"remote-script"},
+ {"id":"X5","kind":"base-tag"}]}

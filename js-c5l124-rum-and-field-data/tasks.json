@@ -1,0 +1,17 @@
+{
+  "experiments": 4,
+  "samples": [
+    {"session": "s1", "ms": 100, "consent": true},
+    {"session": "s1", "ms": 120, "consent": true},
+    {"session": "s1", "ms": 130, "consent": true},
+    {"session": "s2", "ms": 150, "consent": true},
+    {"session": "s2", "ms": 200, "consent": true},
+    {"session": "s2", "ms": 260, "consent": true},
+    {"session": "s3", "ms": 300, "consent": true},
+    {"session": "s3", "ms": 340, "consent": true},
+    {"session": "s3", "ms": 400, "consent": true},
+    {"session": "s3", "ms": 520, "consent": true},
+    {"session": "s3", "ms": 700, "consent": false},
+    {"session": "s3", "ms": 900, "consent": false}
+  ]
+}

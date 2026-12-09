@@ -1,0 +1,11 @@
+{"items":[
+{"id":"C1","sev":"blocker","needle":"eval(","title":"تنفيذ كود من نص جاي من المستخدم"},
+{"id":"C2","sev":"blocker","needle":"password","title":"كلمة سر مكتوبة في الكود"},
+{"id":"C3","sev":"warn","needle":"console.log","title":"طباعة بيانات في السجل"},
+{"id":"C4","sev":"warn","needle":"SELECT *","title":"استعلام بيسحب كل الأعمدة"},
+{"id":"C5","sev":"blocker","needle":"http://","title":"رابط من غير تشفير"},
+{"id":"C6","sev":"warn","needle":"TODO","title":"حاجة مفتوحة مستنية شغل"},
+{"id":"C7","sev":"warn","needle":"catch (e) {}","title":"خطأ بيتبلع من غير أي تسجيل"},
+{"id":"C8","sev":"warn","needle":"any","title":"نوع واسع بيلغي الفحص"},
+{"id":"C9","sev":"info","needle":"// ok","title":"تعليق بيقول إن السطر متراجع"}
+]}

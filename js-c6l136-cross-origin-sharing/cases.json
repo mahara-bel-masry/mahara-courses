@@ -1,0 +1,7 @@
+{"cases":[
+{"id":"c1","origin":"https://app.example.com","method":"GET","credentials":true},
+{"id":"c2","origin":"https://app.example.com","method":"POST","credentials":true},
+{"id":"c3","origin":"https://evil.example.net","method":"GET","credentials":false},
+{"id":"c4","origin":"https://sub.app.example.com","method":"GET","credentials":false},
+{"id":"c5","origin":"null","method":"GET","credentials":false},
+{"id":"c6","origin":"https://app.example.com.evil.net","method":"GET","credentials":false}]}

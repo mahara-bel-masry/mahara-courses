@@ -1,0 +1,13 @@
+{"threats":[
+ {"id":"T1","surface":"S1","asset":"A3","likelihood":3,"impact":3,"mitigation":"escape on render","owner":"frontend"},
+ {"id":"T2","surface":"S6","asset":"A3","likelihood":3,"impact":3,"mitigation":"sanitize fragment","owner":"frontend"},
+ {"id":"T3","surface":"S9","asset":"A3","likelihood":2,"impact":3,"mitigation":"treat pasted html as text","owner":"frontend"},
+ {"id":"T4","surface":"S5","asset":"A6","likelihood":3,"impact":3,"mitigation":null,"owner":"frontend"},
+ {"id":"T5","surface":"S3","asset":"A2","likelihood":2,"impact":3,"mitigation":null,"owner":"frontend"},
+ {"id":"T6","surface":"S2","asset":"A2","likelihood":2,"impact":2,"mitigation":"server side validation","owner":"backend"},
+ {"id":"T7","surface":"S4","asset":"A6","likelihood":2,"impact":2,"mitigation":"no token in storage","owner":"frontend"},
+ {"id":"T8","surface":"S7","asset":"A4","likelihood":1,"impact":3,"mitigation":"allowlist routes","owner":"frontend"},
+ {"id":"T9","surface":"S8","asset":"A4","likelihood":1,"impact":2,"mitigation":"type and size check","owner":"backend"},
+ {"id":"T10","surface":"S2","asset":"A1","likelihood":1,"impact":2,"mitigation":"csrf token","owner":"backend"},
+ {"id":"T11","surface":"S5","asset":"A5","likelihood":1,"impact":1,"mitigation":"pinned versions","owner":"build"},
+ {"id":"T12","surface":"S4","asset":"A3","likelihood":1,"impact":1,"mitigation":"no cached html","owner":"frontend"}]}

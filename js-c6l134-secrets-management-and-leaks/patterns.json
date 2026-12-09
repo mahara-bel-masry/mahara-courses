@@ -1,0 +1,7 @@
+{"patterns":[
+{"name":"sk_live","re":"sk_live_[a-z0-9]{8,}","severity":"high"},
+{"name":"akia","re":"AKIA[A-Z0-9]{12,}","severity":"high"},
+{"name":"tok_live","re":"tok_live_[a-z0-9]{8,}","severity":"medium"},
+{"name":"dkey_live","re":"dkey_live_[a-z0-9]{8,}","severity":"medium"},
+{"name":"smtp_key","re":"smtp_local_[a-z0-9]{8,}","severity":"medium"},
+{"name":"tok_local","re":"tok_local_[a-z0-9]{8,}","severity":"low"}]}

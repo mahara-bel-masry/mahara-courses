@@ -1,0 +1,9 @@
+{"cases":[
+ {"id":"S1","kind":"token-ok","needs":"csrf","expect":"allowed"},
+ {"id":"S2","kind":"token-missing","needs":"csrf","expect":"blocked"},
+ {"id":"S3","kind":"token-wrong","needs":"csrf","expect":"blocked"},
+ {"id":"S4","kind":"same-site-post","needs":"sid","expect":"allowed"},
+ {"id":"S5","kind":"cross-site-post","needs":"sid","expect":"blocked"},
+ {"id":"S6","kind":"top-level-get","needs":"sid","expect":"allowed"},
+ {"id":"S7","kind":"subdomain-post","needs":"sid","expect":"blocked"},
+ {"id":"S8","kind":"json-post","needs":"sid","expect":"blocked"}]}

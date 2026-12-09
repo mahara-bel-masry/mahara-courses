@@ -1,0 +1,6 @@
+{"attacks":[
+ {"id":"A1","kind":"cross-site-post"},
+ {"id":"A2","kind":"cross-site-get"},
+ {"id":"A3","kind":"subdomain-post"},
+ {"id":"A4","kind":"json-post"},
+ {"id":"A5","kind":"token-wrong"}]}

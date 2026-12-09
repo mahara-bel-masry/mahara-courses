@@ -1,0 +1,9 @@
+{"cases":[
+ {"id":"K1","context":"C1","input":"<img src=x onerror=alert(1)>","expect_no":"<img"},
+ {"id":"K2","context":"C1","input":"<script>alert(1)</script>","expect_no":"<script"},
+ {"id":"K3","context":"C2","input":"\" onmouseover=\"alert(1)","expect_no":"\" "},
+ {"id":"K4","context":"C2","input":"' autofocus onfocus='alert(1)","expect_no":"' "},
+ {"id":"K5","context":"C3","input":"javascript:alert(1)","expect_no":"javascript:"},
+ {"id":"K6","context":"C3","input":"data:text/html,<script>alert(1)</script>","expect_no":"data:"},
+ {"id":"K7","context":"C4","input":"</script><script>alert(1)</script>","expect_no":"</script"},
+ {"id":"K8","context":"C5","input":"red;background:url(javascript:alert(1))","expect_no":"javascript:"}]}

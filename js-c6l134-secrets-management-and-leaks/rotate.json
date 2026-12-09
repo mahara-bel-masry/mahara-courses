@@ -1,0 +1,7 @@
+{"keys":[
+{"name":"DB_PASSWORD","state":"rotated"},
+{"name":"API_TOKEN","state":"rotated"},
+{"name":"SMTP_KEY","state":"pending"},
+{"name":"DEPLOY_KEY","state":"rotated"},
+{"name":"signing","state":"pending"},
+{"name":"aws","state":"rotated"}]}

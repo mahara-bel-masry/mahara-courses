@@ -1,0 +1,6 @@
+{"cases":[
+{"id":"c1","kind":"embed_self","origin":"https://app.example.com","note":"same origin frame"},
+{"id":"c2","kind":"embed_external","origin":"https://evil.example.net","note":"external site frames us"},
+{"id":"c3","kind":"embed_subdomain","origin":"https://sub.app.example.com","note":"subdomain frames us"},
+{"id":"c4","kind":"embed_partner","origin":"https://partner.example.com","note":"partner portal frames us"},
+{"id":"c5","kind":"frame_widget","origin":"https://widget.example.com","note":"we frame a widget"}]}

@@ -1,0 +1,7 @@
+{"cases":[
+{"id":"c1","html":"<p>hello <b>world</b></p>","note":"plain markup"},
+{"id":"c2","html":"<script>alert(1)</script><p>ok</p>","note":"script tag"},
+{"id":"c3","html":"<img src=x onerror=alert(1)>","note":"event attribute"},
+{"id":"c4","html":"<a href=\"javascript:alert(1)\">x</a>","note":"bad scheme"},
+{"id":"c5","html":"<p id=\"cookie\">x</p>","note":"id shadows a global"},
+{"id":"c6","html":"<form name=\"body\"><input name=\"action\"></form>","note":"nested name shadow"}]}

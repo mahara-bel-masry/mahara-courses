@@ -1,0 +1,9 @@
+{"cases":[
+ {"id":"P1","kind":"own-key","expect":"allowed"},
+ {"id":"P2","kind":"proto-key","expect":"blocked"},
+ {"id":"P3","kind":"constructor-key","expect":"blocked"},
+ {"id":"P4","kind":"nested-safe","expect":"allowed"},
+ {"id":"P5","kind":"nested-proto","expect":"blocked"},
+ {"id":"P6","kind":"array-proto","expect":"blocked"},
+ {"id":"P7","kind":"fresh-object","expect":"allowed"},
+ {"id":"P8","kind":"merge-proto","expect":"blocked"}]}

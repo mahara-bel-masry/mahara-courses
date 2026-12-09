@@ -1,0 +1,11 @@
+const fs=require('fs');
+const load=n=>JSON.parse(fs.readFileSync(__dirname+'/'+n,'utf8'));
+const map={'&':'&amp;','<':'&lt;','>':'&gt;'};
+const escapeHtml=s=>s.replace(/[&<>]/g,c=>map[c]);
+const escapeAttr=s=>escapeHtml(s).replace(/["']/g,c=>c==='"'?'&quot;':'&#39;');
+const safeUrl=s=>/^(https?:|\/)/i.test(s.trim())?s.trim():'about:blank';
+const jsonEncode=s=>JSON.stringify(s).replace(/</g,'\\u003c').replace(/>/g,'\\u003e');
+const cssEscape=s=>s.replace(/[^a-zA-Z0-9#.% -]/g,'');
+const DEF={escapeHtml,escapeAttr,safeUrl,jsonEncode,cssEscape};
+const apply=(ctx,input)=>{const c=load('contexts.json').contexts.find(x=>x.id===ctx);return DEF[c.defense](input);};
+module.exports={load,apply,DEF};

@@ -1,0 +1,7 @@
+{"packages":[
+{"name":"left-pad","signed":true,"builder":"github-actions"},
+{"name":"tiny-json","signed":true,"builder":"github-actions"},
+{"name":"uuid-lite","signed":false,"builder":"unknown"},
+{"name":"color-out","signed":false,"builder":"unknown"},
+{"name":"deep-merge","signed":true,"builder":"github-actions"},
+{"name":"fast-csv","signed":true,"builder":"github-actions"}]}

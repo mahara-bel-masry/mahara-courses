@@ -1,0 +1,8 @@
+[
+  {"id": "c1", "input": "hello world", "expect": "accept"},
+  {"id": "c2", "input": "test", "expect": "accept"},
+  {"id": "c3", "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "expect": "reject"},
+  {"id": "c4", "input": "x@y", "expect": "reject"},
+  {"id": "c5", "input": "one two three", "expect": "accept"},
+  {"id": "c6", "input": "code review notes", "expect": "accept"}
+]

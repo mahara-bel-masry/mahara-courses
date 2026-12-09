@@ -1,0 +1,7 @@
+{"assets":[
+ {"id":"A1","name":"session cookie","sensitive":true},
+ {"id":"A2","name":"profile data","sensitive":true},
+ {"id":"A3","name":"rendered page content","sensitive":false},
+ {"id":"A4","name":"api response cache","sensitive":true},
+ {"id":"A5","name":"build artifacts","sensitive":false},
+ {"id":"A6","name":"client side tokens","sensitive":true}]}

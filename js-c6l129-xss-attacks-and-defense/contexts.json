@@ -1,0 +1,6 @@
+{"contexts":[
+ {"id":"C1","name":"html text","defense":"escapeHtml"},
+ {"id":"C2","name":"attribute value","defense":"escapeAttr"},
+ {"id":"C3","name":"url in href","defense":"safeUrl"},
+ {"id":"C4","name":"json in script","defense":"jsonEncode"},
+ {"id":"C5","name":"css value","defense":"cssEscape"}]}

@@ -1,0 +1,6 @@
+{"attacks":[
+ {"id":"T1","kind":"proto-pollution"},
+ {"id":"T2","kind":"constructor-prototype"},
+ {"id":"T3","kind":"nested-proto"},
+ {"id":"T4","kind":"array-proto"},
+ {"id":"T5","kind":"merge-proto"}]}

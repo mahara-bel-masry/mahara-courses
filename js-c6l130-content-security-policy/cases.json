@@ -1,0 +1,9 @@
+{"cases":[
+ {"id":"N1","kind":"inline-script","directive":"script-src","expect":"blocked"},
+ {"id":"N2","kind":"eval","directive":"script-src","expect":"blocked"},
+ {"id":"N3","kind":"script-self","directive":"script-src","expect":"allowed"},
+ {"id":"N4","kind":"script-cdn","directive":"script-src","expect":"allowed"},
+ {"id":"N5","kind":"script-other","directive":"script-src","expect":"blocked"},
+ {"id":"N6","kind":"img-data","directive":"img-src","expect":"allowed"},
+ {"id":"N7","kind":"frame-embed","directive":"frame-ancestors","expect":"blocked"},
+ {"id":"N8","kind":"base-tag","directive":"base-uri","expect":"blocked"}]}

@@ -1,0 +1,3 @@
+{"session":{"revoke":true,"storage":true,"xss":true,"csrf":false,"scale":false},
+"jwt_header":{"revoke":false,"storage":false,"xss":false,"csrf":true,"scale":true},
+"jwt_cookie":{"revoke":false,"storage":false,"xss":false,"csrf":false,"scale":true}}

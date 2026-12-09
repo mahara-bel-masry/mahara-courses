@@ -1,0 +1,9 @@
+{"lockfileVersion":3,"packages":{
+"left-pad":{"version":"1.3.0","integrity":"sha512-aa11","registry":"registry.npmjs.org"},
+"tiny-json":{"version":"2.1.0","integrity":"sha512-bb22","registry":"registry.npmjs.org"},
+"uuid-lite":{"version":"3.0.2","integrity":"sha512-cc33","registry":"registry.npmjs.org"},
+"color-out":{"version":"1.4.1","integrity":"sha512-dd44","registry":"registry.example-mirror.dev"},
+"deep-merge":{"version":"0.9.0","integrity":"sha512-ee55","registry":"registry.npmjs.org"},
+"fast-csv":{"version":"4.2.0","integrity":"sha512-ff66","registry":"registry.npmjs.org"},
+"ansi-strip":{"version":"1.0.1","integrity":"sha512-gg77","registry":"registry.npmjs.org"},
+"ms-lite":{"version":"2.0.0","integrity":"sha512-hh88","registry":"registry.npmjs.org"}}}

@@ -1,0 +1,5 @@
+{"cookies":[
+ {"name":"sid","secure":true,"httpOnly":true,"sameSite":"Lax"},
+ {"name":"csrf","secure":true,"httpOnly":false,"sameSite":"Strict"},
+ {"name":"prefs","secure":true,"httpOnly":false,"sameSite":"Lax"},
+ {"name":"flash","secure":true,"httpOnly":true,"sameSite":"Strict"}]}

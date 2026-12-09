@@ -1,0 +1,15 @@
+{"surfaces":[
+ {"id":"S1","name":"url query params"},
+ {"id":"S2","name":"form fields"},
+ {"id":"S3","name":"postMessage listener"},
+ {"id":"S4","name":"localStorage read"},
+ {"id":"S5","name":"third party script tag"},
+ {"id":"S6","name":"fetched html fragments"},
+ {"id":"S7","name":"deep link handler"},
+ {"id":"S8","name":"file upload input"},
+ {"id":"S9","name":"clipboard paste"}],
+ "boundaries":[
+ {"id":"B1","from":"browser","to":"api"},
+ {"id":"B2","from":"page","to":"third party origin"},
+ {"id":"B3","from":"user input","to":"dom"},
+ {"id":"B4","from":"server html","to":"client dom"}]}

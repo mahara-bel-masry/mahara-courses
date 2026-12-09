@@ -1,0 +1,11 @@
+const fs=require('fs');
+const check=require('./check.cjs'),aud=require('./auditmod.cjs'),prov=require('./provmod.cjs');
+const pol=JSON.parse(fs.readFileSync(__dirname+'/policy.json','utf8'));
+module.exports=()=>{const c=check(),a=aud(),p=prov();
+let reasons=[];
+if(a.high>pol.max_high) reasons.push('high');
+if(a.moderate>pol.max_moderate) reasons.push('moderate');
+if(p.unsigned>0) reasons.push('unsigned');
+if(c.foreign_registry>0) reasons.push('registry');
+if(c.integrity<c.lock_entries) reasons.push('integrity');
+return {reasons:reasons.length,verdict:reasons.length?'BLOCK':'ALLOW',reason_list:reasons.join(',')};};

@@ -1,0 +1,6 @@
+{"criteria":[
+{"id":"revoke","label":"revoke now"},
+{"id":"storage","label":"server storage"},
+{"id":"xss","label":"safe from xss"},
+{"id":"csrf","label":"safe from csrf"},
+{"id":"scale","label":"scale out"}]}

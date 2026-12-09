@@ -1,0 +1,8 @@
+{"directives":[
+ {"name":"default-src","sources":["'none'"]},
+ {"name":"script-src","sources":["'self'","https://cdn.example"]},
+ {"name":"style-src","sources":["'self'"]},
+ {"name":"img-src","sources":["'self'","data:"]},
+ {"name":"connect-src","sources":["'self'"]},
+ {"name":"frame-ancestors","sources":["'none'"]},
+ {"name":"base-uri","sources":["'self'"]}]}

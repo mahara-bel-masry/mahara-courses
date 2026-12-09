@@ -1,0 +1,1 @@
+{"models":[{"id":"session","label":"session cookie"},{"id":"jwt_header","label":"jwt in header"},{"id":"jwt_cookie","label":"jwt in cookie"}]}

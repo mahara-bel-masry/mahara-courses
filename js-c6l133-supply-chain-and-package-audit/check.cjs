@@ -1,0 +1,10 @@
+const fs=require('fs');
+const pkg=JSON.parse(fs.readFileSync(__dirname+'/pkg.json','utf8'));
+const lock=JSON.parse(fs.readFileSync(__dirname+'/lock.json','utf8')).packages;
+const pol=JSON.parse(fs.readFileSync(__dirname+'/policy.json','utf8'));
+const deps=Object.keys(pkg.dependencies);
+const ent=Object.keys(lock);
+const exact=deps.filter(d=>/^\d+\.\d+\.\d+$/.test(pkg.dependencies[d])).length;
+const integ=ent.filter(e=>lock[e].integrity).length;
+const foreign=ent.filter(e=>!pol.allowed_registries.includes(lock[e].registry)).length;
+module.exports=()=>({deps:deps.length,pinned:exact,lock_entries:ent.length,integrity:integ,foreign_registry:foreign,min_age_days:pol.min_age_days});
