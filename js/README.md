@@ -64,7 +64,7 @@
 | الدرس 68 — جزء 2 | [js-c3l68p2-typescript-external-apis](../js-c3l68p2-typescript-external-apis/) | [فيديو](https://www.youtube.com/watch?v=VOp7UPymleY) |
 | الدرس 69 — جزء 1 | [js-c3l69p1-build-targets-polyfills](../js-c3l69p1-build-targets-polyfills/) | [فيديو](https://www.youtube.com/watch?v=f7iJ5B6D9BQ) |
 | الدرس 69 — جزء 2 | [js-c3l69p2-build-targets-polyfills](../js-c3l69p2-build-targets-polyfills/) | [فيديو](https://www.youtube.com/watch?v=-_XOzJJxZmo) |
-| الدرس 99 | [js-c4l99-logging-observability](../js-c4l99-logging-observability/) | — |
+| الدرس 99 | [js-c4l99-code-review](../js-c4l99-code-review/) | — |
 | الدرس 100 | [js-c4l100-git-workflows](../js-c4l100-git-workflows/) | — |
 | الدرس 101 | [js-c4l101-ci-cd](../js-c4l101-ci-cd/) | — |
 | الدرس 102 | [js-c4l102-release-management](../js-c4l102-release-management/) | — |
