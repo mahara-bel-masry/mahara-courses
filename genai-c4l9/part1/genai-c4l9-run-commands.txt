@@ -1,0 +1,10 @@
+GenAI, lesson 4.9 part 1 — how to run the lab
+
+pip install rank_bm25==0.2.2     # the only package outside the standard library; index_c4l9.py imports it
+cd lab
+python3 run_c4l9.py             # chunk both ways, index, score the ten questions, print the tables
+python3 scores_c4l9.py          # the Q4 flip: the four scores, the per-term contributions, the two drops
+
+Python 3.10.12 plus rank_bm25 0.2.2, no network, no account.
+The runs write lab/logs/run_c4l9.log, lab/logs/run_c4l9.json and lab/logs/scores_c4l9.log; those three
+files are what the script quotes.

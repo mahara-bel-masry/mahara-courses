@@ -1,0 +1,30 @@
+GenAI, lesson 4.9 part 1 — where every number in the spoken layer comes from
+
+lab/docs_c4l9.py     8 invented support documents (D1..D8, 27 sentences) and the 10 questions with the
+                     document that should answer each one. No real customer data.
+lab/chunk_c4l9.py    sentence_chunks: two sentences per chunk, one sentence of overlap, so a document of
+                     n sentences gives n-1 chunks. window_chunks: forty words per chunk, ten words of
+                     overlap, cut on the word count so a sentence can be cut in the middle.
+lab/index_c4l9.py    bm25 through rank_bm25 0.2.2, local, no network, no account, no model.
+lab/eval_c4l9.py     recall at one, recall at three, MRR.
+lab/run_c4l9.py      the run that prints lab/logs/run_c4l9.log.
+lab/scores_c4l9.py   the Q4 flip: the four scores, the per-term contributions, the two drops, the two gaps.
+
+Numbers used in the script and the line behind each one:
+  8 documents / 27 sentences / 10 questions   "documents 8 | sentences 27 | questions 10"
+  19 chunks, 9 of 10, 10 of 10, MRR 0.950     "sentence chunking: chunks 19 | recall at one 9 of 10 |
+                                               recall at three 10 of 10 | mrr 0.950"
+  9 chunks, 10 of 10, 10 of 10, MRR 1.000     "window chunking: chunks 9 | recall at one 10 of 10 |
+                                               recall at three 10 of 10 | mrr 1.000"
+  the difference (-1, +0, -0.050)             "sentence minus window: recall at one -1 | recall at
+                                               three +0 | mrr -0.050"
+  10 chunks added                             "chunks added by sentence chunking: 10"
+  the one miss, rank 2, D5 then D4 then D8    the Q4 row under sentence chunking
+  3.061 / 2.900 / gap 0.161                   "sentence mode: D5 first 3.061 | D4 second 2.900 | gap 0.161"
+  2.508 / 2.187 / gap 0.321                   "window mode:   D4 first 2.508 | D5 second 2.187 | gap 0.321"
+  drops 0.874 and 0.392                       "drop when the chunk grew: D5 0.874 | D4 0.392"
+  lengths 13, 11, 20 and averages 12.63, 20.78  the "length ... tokens" and "average chunk length" lines
+  1.531 and 1.093 per term                    the per-term contribution lines for D5#3 and D5#1
+  about a third more text stored (1.34x)      "storage with one-sentence overlap: words 254 stored 341
+                                               (1.34 times) | tokens 179 stored 240 (1.34 times)" and the
+                                               per-document line 1.21 to 1.47
