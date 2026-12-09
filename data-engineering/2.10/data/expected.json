@@ -1,0 +1,10 @@
+{
+  "rows": 1200,
+  "empty_city": 40,
+  "qty_word": 25,
+  "qty_negative": 30,
+  "price_comma": 20,
+  "status_case": 15,
+  "bad": 130,
+  "clean": 1070
+}
