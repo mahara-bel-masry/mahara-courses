@@ -80,3 +80,4 @@
 | الدرس 112 | [js-c5l112-javascript-runtime-cost](../js-c5l112-javascript-runtime-cost/) | — |
 | الدرس 113 | [js-c5l113-bundle-splitting-lazy-loading](../js-c5l113-bundle-splitting-lazy-loading/) | — |
 | الدرس 114 | [js-c5l114-browser-network-caching](../js-c5l114-browser-network-caching/) | — |
+| الدرس 115 | [js-c5l115-images-fonts-critical-css](../js-c5l115-images-fonts-critical-css/) | — |

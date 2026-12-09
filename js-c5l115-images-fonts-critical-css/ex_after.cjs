@@ -1,0 +1,16 @@
+const p = require('./page.cjs');
+const rec = p.load();
+const all = rec.after.assets;
+const b = rec.before.assets;
+console.log('assets_after=' + all.length);
+console.log('requests_after=' + all.length);
+console.log('render_blocking_after=' + p.blocking(all).length);
+console.log('blocking_css_kb_after=' + p.kb(p.blocking(all).filter((a) => a.kind === 'css')));
+console.log('critical_css_kb=' + rec.css.critical_kb);
+console.log('image_kb_after=' + p.kb(p.kind(all, 'img')));
+console.log('font_kb_after=' + p.kb(p.kind(all, 'font')));
+console.log('total_kb_after=' + p.kb(all));
+console.log('total_kb_saved=' + (p.kb(b) - p.kb(all)));
+console.log('first_paint_ms_after=' + rec.after.first_paint_ms);
+console.log('saved_ms=' + (rec.before.first_paint_ms - rec.after.first_paint_ms));
+console.log('saved_image_kb=' + (p.kb(p.kind(b, 'img')) - p.kb(p.kind(all, 'img'))));

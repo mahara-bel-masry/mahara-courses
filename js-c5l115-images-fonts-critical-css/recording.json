@@ -1,0 +1,149 @@
+{
+  "url": "http://localhost/shop/",
+  "before": {
+    "first_paint_ms": 2400,
+    "assets": [
+      {
+        "id": "a1",
+        "name": "index.html",
+        "kb": 18,
+        "kind": "html",
+        "blocking": true
+      },
+      {
+        "id": "a2",
+        "name": "styles.css",
+        "kb": 140,
+        "kind": "css",
+        "blocking": true
+      },
+      {
+        "id": "a3",
+        "name": "theme.css",
+        "kb": 26,
+        "kind": "css",
+        "blocking": true
+      },
+      {
+        "id": "a4",
+        "name": "hero.png",
+        "kb": 900,
+        "kind": "img"
+      },
+      {
+        "id": "a5",
+        "name": "card1.png",
+        "kb": 260,
+        "kind": "img"
+      },
+      {
+        "id": "a6",
+        "name": "card2.png",
+        "kb": 240,
+        "kind": "img"
+      },
+      {
+        "id": "a7",
+        "name": "card3.png",
+        "kb": 180,
+        "kind": "img"
+      },
+      {
+        "id": "a8",
+        "name": "icon.png",
+        "kb": 60,
+        "kind": "img"
+      },
+      {
+        "id": "a9",
+        "name": "font-regular.woff2",
+        "kb": 90,
+        "kind": "font"
+      },
+      {
+        "id": "a10",
+        "name": "font-bold.woff2",
+        "kb": 90,
+        "kind": "font"
+      },
+      {
+        "id": "a11",
+        "name": "app.js",
+        "kb": 220,
+        "kind": "js"
+      }
+    ]
+  },
+  "after": {
+    "first_paint_ms": 820,
+    "assets": [
+      {
+        "id": "b1",
+        "name": "index.html",
+        "kb": 30,
+        "kind": "html",
+        "blocking": true
+      },
+      {
+        "id": "b2",
+        "name": "styles.async.css",
+        "kb": 154,
+        "kind": "css"
+      },
+      {
+        "id": "b3",
+        "name": "hero.webp",
+        "kb": 180,
+        "kind": "img"
+      },
+      {
+        "id": "b4",
+        "name": "card1.webp",
+        "kb": 60,
+        "kind": "img"
+      },
+      {
+        "id": "b5",
+        "name": "card2.webp",
+        "kb": 55,
+        "kind": "img"
+      },
+      {
+        "id": "b6",
+        "name": "card3.webp",
+        "kb": 40,
+        "kind": "img"
+      },
+      {
+        "id": "b7",
+        "name": "icon.webp",
+        "kb": 12,
+        "kind": "img"
+      },
+      {
+        "id": "b8",
+        "name": "font-regular.subset.woff2",
+        "kb": 42,
+        "kind": "font"
+      },
+      {
+        "id": "b9",
+        "name": "font-bold.subset.woff2",
+        "kb": 38,
+        "kind": "font"
+      },
+      {
+        "id": "b10",
+        "name": "app.js",
+        "kb": 220,
+        "kind": "js"
+      }
+    ]
+  },
+  "css": {
+    "files": 2,
+    "rules_total": 2020,
+    "rules_critical": 250,
+    "critical_kb": 12
+  }
+}
