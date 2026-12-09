@@ -1,0 +1,40 @@
+sentence chunker: size 2 sentences, overlap 1 sentence(s)
+window chunker: size 40 words, overlap 10 words
+
+question Q4: Can I pay cash when the courier arrives?
+query terms after stop words: pay, cash, courier, arrives
+
+sentence chunking: chunks 19 | average chunk length 12.63 tokens
+  D5#3   3.061
+  D4#1   2.900
+  D8#2   2.684
+  D5#2   1.857
+  D4#1 length 11 tokens | tf {'pay': 0, 'cash': 2, 'courier': 0, 'arrives': 0}
+    cash     idf 1.946 -> 2.900
+    total 2.900
+  D5#3 length 13 tokens | tf {'pay': 0, 'cash': 0, 'courier': 1, 'arrives': 1}
+    courier  idf 1.551 -> 1.531
+    arrives  idf 1.551 -> 1.531
+    total 3.061
+  D5#1 length 8 tokens | tf {'pay': 0, 'cash': 0, 'courier': 0, 'arrives': 0}
+    total 0.000
+
+window chunking: chunks 9 | average chunk length 20.78 tokens
+  D4#1   2.508
+  D5#1   2.187
+  D8#1   2.013
+  D1#1   0.000
+  D4#1 length 20 tokens | tf {'pay': 0, 'cash': 2, 'courier': 0, 'arrives': 0}
+    cash     idf 1.735 -> 2.508
+    total 2.508
+  D5#1 length 21 tokens | tf {'pay': 0, 'cash': 0, 'courier': 1, 'arrives': 1}
+    courier  idf 1.099 -> 1.093
+    arrives  idf 1.099 -> 1.093
+    total 2.187
+
+sentence mode: D5 first 3.061 | D4 second 2.900 | gap 0.161
+window mode:   D4 first 2.508 | D5 second 2.187 | gap 0.321
+drop when the chunk grew: D5 0.874 | D4 0.392
+storage with one-sentence overlap: words 254 stored 341 (1.34 times) | tokens 179 stored 240 (1.34 times)
+per document: D1 1.41 | D2 1.42 | D3 1.29 | D4 1.32 | D5 1.47 | D6 1.21 | D7 1.24 | D8 1.31
+note: D4 holds the word cash only. It does not hold courier, arrives or pay in either mode.
