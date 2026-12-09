@@ -1,0 +1,12 @@
+const fs = require('fs');
+const lines = (f) => fs.readFileSync(f, 'utf8').split('\n').filter((l) => l.trim().startsWith('- '));
+const design = lines('design.md');
+const scope = lines('scope.md');
+const milestones = lines('milestones.md');
+const risks = lines('risks.md');
+console.log('design_lines=' + design.length);
+console.log('scope_in=' + scope.filter((l) => l.includes('جوّه النطاق')).length);
+console.log('scope_out=' + scope.filter((l) => l.includes('بره النطاق')).length);
+console.log('milestones=' + milestones.length);
+console.log('risks=' + risks.length);
+console.log('risks_with_step=' + risks.filter((l) => l.includes('والخطوة')).length);

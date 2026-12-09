@@ -116,3 +116,4 @@
 | الدرس 163 | [js-c7l163-tradeoff-docs-rfc](../js-c7l163-tradeoff-docs-rfc/) | — |
 | الدرس 164 | [js-c7l164-code-ownership-conventions](../js-c7l164-code-ownership-conventions/) | — |
 | الدرس 165 | [js-c7l165-monitoring-alerts](../js-c7l165-monitoring-alerts/) | — |
+| الدرس 166 | [js-c7l166-architecture-redesign-project](../js-c7l166-architecture-redesign-project/) | — |
