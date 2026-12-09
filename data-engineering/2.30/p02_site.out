@@ -1,0 +1,5 @@
+python 3.10.12
+== a real HTTP server on this machine, no internet
+base url http://127.0.0.1:45325
+port 45325
+handler ThreadingHTTPServer

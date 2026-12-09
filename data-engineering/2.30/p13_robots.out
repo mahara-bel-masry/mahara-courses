@@ -1,0 +1,7 @@
+python 3.10.12
+== robots.txt says which paths the crawler leaves alone
+status 200 lines 2
+disallow rules 1 ['/contact.html']
+path /index.html allowed
+path /products.html allowed
+path /contact.html disallowed

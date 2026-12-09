@@ -1,0 +1,5 @@
+python 3.10.12
+== how deep the tree goes
+page index.html max depth 5 path html>body>ul>li>a
+page products.html max depth 5 path html>body>table>tr>th
+page docs/index.html max depth 3 path html>head>title

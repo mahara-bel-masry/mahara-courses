@@ -1,0 +1,12 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+orders over 1000 16 revenue 144387.90
+NaN cells 1 zero cells 1
+status  paid  refunded  shipped
+city                           
+alex     1.0       1.0      1.0
+asyut    1.0       1.0      1.0
+cairo    1.0       2.0      NaN
+giza     1.0       1.0      1.0
+tanta    1.0       2.0      1.0
+stacked from NaN 14 stacked from zero 15
+sum NaN version 16 zero version 16

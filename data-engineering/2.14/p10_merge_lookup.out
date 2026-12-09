@@ -1,0 +1,14 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+ city    city_ar         region
+ alex الإسكندرية         الساحل
+asyut      أسيوط         الصعيد
+cairo    القاهرة القاهرة الكبرى
+ giza     الجيزة القاهرة الكبرى
+tanta       طنطا         الدلتا
+rows before 920 after 920
+missing city_ar 0
+ order_id  city    city_ar region
+    30001 tanta       طنطا الدلتا
+    30002  alex الإسكندرية الساحل
+    30003  alex الإسكندرية الساحل
+revenue 2198191.54

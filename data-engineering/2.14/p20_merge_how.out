@@ -1,0 +1,8 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+lookup rows 4 cities 4
+inner rows 737 revenue 1740026.29 missing 0
+left rows 920 revenue 2198191.54 missing 183
+right rows 737 revenue 1740026.29 missing 0
+outer rows 920 revenue 2198191.54 missing 183
+orders total 920 revenue 2198191.54
+tanta orders 183

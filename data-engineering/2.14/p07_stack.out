@@ -1,0 +1,11 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+stacked entries 15 wide cells 15
+index names ['city', 'status']
+city   status  
+alex   paid        59
+       refunded    66
+       shipped     46
+asyut  paid        50
+       refunded    66
+sum 920
+type Series

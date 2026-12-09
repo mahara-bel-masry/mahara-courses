@@ -1,0 +1,11 @@
+python 3.10.12
+== the table comes out as rows of cells
+rows 8
+columns 3
+row شاي | 65 | 37
+row بن | 240 | 31
+row مكسرات | 180 | 28
+row عصير | 35 | 26
+row برطمان | 90 | 24
+row لمبة مكتب | 320 | 16
+row كابل USB-C | 75 | 2

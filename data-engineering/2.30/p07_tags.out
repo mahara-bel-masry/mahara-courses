@@ -1,0 +1,6 @@
+python 3.10.12
+== the page is a tree of tags, not text
+page index.html tags 18 kinds 10
+counts a=5 body=1 h1=1 head=1 html=1 li=5 meta=1 p=1 title=1 ul=1
+page products.html tags 39 kinds 10
+counts body=1 h1=1 head=1 html=1 meta=1 table=1 td=21 th=3 title=1 tr=8

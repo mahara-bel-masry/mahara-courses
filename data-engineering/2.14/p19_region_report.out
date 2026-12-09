@@ -1,0 +1,20 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+status          paid  refunded  shipped
+region                                 
+الدلتا            66        62       55
+الساحل            59        66       46
+الصعيد            50        66       67
+القاهرة الكبرى   132       125      126
+regions 4 cells 12 total 920
+                  revenue
+region                   
+الدلتا          458165.25
+الساحل          434025.44
+الصعيد          456989.85
+القاهرة الكبرى  849011.00
+revenue total 2198191.54
+region status  orders
+الدلتا   paid      66
+الساحل   paid      59
+الصعيد   paid      50
+long rows 12 sum 920

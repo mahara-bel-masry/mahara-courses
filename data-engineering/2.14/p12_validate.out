@@ -1,0 +1,5 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+one_to_one -> MergeError
+    Merge keys are not unique in either left or right dataset; not a one-to-one merge
+many_to_one -> MergeError
+    Merge keys are not unique in right dataset; not a many-to-one merge

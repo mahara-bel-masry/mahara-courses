@@ -1,0 +1,10 @@
+python 3.10.12
+== checks that catch a bad load before anyone reads the numbers
+PASS row count is 7
+PASS no empty name
+PASS every price above zero
+PASS no negative stock
+PASS cheapest 35
+PASS dearest 320
+PASS stock total 164
+all checks PASS

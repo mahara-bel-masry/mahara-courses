@@ -1,0 +1,6 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+half rows 460 460 concat rows 920
+identical to source True
+side columns ['order_id', 'revenue', 'units'] rows 920
+same index True
+side revenue sum 2198191.54

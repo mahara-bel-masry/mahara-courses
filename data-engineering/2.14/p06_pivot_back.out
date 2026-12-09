@@ -1,0 +1,10 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+back shape (5, 3)
+identical True
+status  paid  refunded  shipped
+city                           
+alex      59        66       46
+asyut     50        66       67
+cairo     65        68       62
+giza      67        57       64
+tanta     66        62       55

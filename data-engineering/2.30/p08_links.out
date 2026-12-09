@@ -1,0 +1,10 @@
+python 3.10.12
+== links: relative in the page, absolute after joining the base
+links 5
+relative 5
+absolute 0
+link products.html -> /products.html
+link about.html -> /about.html
+link contact.html -> /contact.html
+link docs/ -> /docs/
+link robots.txt -> /robots.txt

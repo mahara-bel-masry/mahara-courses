@@ -1,0 +1,8 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+rows 920 missing region 0
+       order_id     city_ar  region  revenue
+city                                        
+tanta     30001        طنطا  الدلتا   640.68
+alex      30002  الإسكندرية  الساحل  1213.65
+alex      30003  الإسكندرية  الساحل  2664.96
+index name city

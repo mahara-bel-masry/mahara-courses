@@ -1,0 +1,7 @@
+python 3.10.12
+== one run from the request to the rows in the table
+status 200 content-type text/html bytes 606
+disallow rules 1 contact blocked True
+rows parsed 7 rows stored 7
+dearest لمبة مكتب 320
+gate PASS

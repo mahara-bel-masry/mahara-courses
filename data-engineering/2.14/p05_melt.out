@@ -1,0 +1,11 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+ city   status  orders
+ alex     paid      59
+asyut     paid      50
+cairo     paid      65
+ giza     paid      67
+tanta     paid      66
+ alex refunded      66
+long rows 15 wide cells 15
+sum long 920 sum wide 920
+columns ['city', 'status', 'orders']

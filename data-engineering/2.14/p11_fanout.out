@@ -1,0 +1,5 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+lookup rows 6 unique cities 5
+orders 920 merged 1103 extra 183
+tanta orders 183
+revenue before 2198191.54 after 2656356.79

@@ -1,0 +1,8 @@
+python 3.10.12
+== one request, written out by hand
+status 200 OK
+headers 5
+content-type text/html
+content-length 483
+body bytes 483
+first line <!doctype html>

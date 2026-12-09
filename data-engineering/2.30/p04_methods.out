@@ -1,0 +1,5 @@
+python 3.10.12
+== the same url with three different methods
+method GET status 200 body bytes 483
+method HEAD status 200 body bytes 0
+method POST status 501 body bytes 497

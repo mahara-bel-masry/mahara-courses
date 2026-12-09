@@ -1,0 +1,5 @@
+python 3.10.12
+== the header that tells the client what the body is
+path /index.html content-type text/html server SimpleHTTP/0.6 Python/3.10.12
+path /robots.txt content-type text/plain server SimpleHTTP/0.6 Python/3.10.12
+path /products.html content-type text/html server SimpleHTTP/0.6 Python/3.10.12

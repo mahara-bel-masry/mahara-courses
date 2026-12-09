@@ -1,0 +1,9 @@
+python 3.10.12
+== the crawler starts from one page and follows the links
+page /index.html status 200 bytes 483
+page /products.html status 200 bytes 606
+page /about.html status 200 bytes 326
+page /contact.html status 200 bytes 269
+page /docs/ status 200 bytes 268
+page /robots.txt status 200 bytes 38
+pages 6 total bytes 1990

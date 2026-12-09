@@ -1,0 +1,10 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+ order_id  city measure  value
+    30001 tanta     qty    1.0
+    30002  alex     qty    9.0
+    30003  alex     qty    3.0
+    30004  alex     qty    3.0
+rows 1840 orders 920
+qty rows 920 price rows 920
+qty sum 4721 df qty sum 4721
+price sum 425249.52

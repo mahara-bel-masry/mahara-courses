@@ -1,0 +1,18 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+status
+refunded    319
+paid        307
+shipped     294
+status total 920
+city
+cairo    195
+giza     188
+asyut    183
+tanta    183
+alex     171
+city total 920
+top cell
+ city   status  orders
+cairo refunded      68
+asyut  shipped      67
+ giza     paid      67

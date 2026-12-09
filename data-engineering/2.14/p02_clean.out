@@ -1,0 +1,9 @@
+python 3.10.12 | sqlite 3.42.0 | pandas 2.3.3 | openpyxl 3.1.5
+rows 1000
+empty_city 35
+qty_word 25
+qty_negative 20
+price_comma 18
+status_case 12
+clean rows 920 cities 5 statuses 3
+revenue 2198191.54

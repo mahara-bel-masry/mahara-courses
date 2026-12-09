@@ -1,0 +1,5 @@
+python 3.10.12
+== three answers the server can give
+path /index.html status 200 location None
+path /missing.html status 404 location None
+path /docs status 301 location /docs/
