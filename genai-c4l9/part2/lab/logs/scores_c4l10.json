@@ -1,0 +1,15 @@
+{
+ "made_up": 5,
+ "correct": 20,
+ "words_caught": 4,
+ "numbers_caught": 2,
+ "both_caught": 5,
+ "words_false": 0,
+ "numbers_false": 2,
+ "both_false": 2,
+ "blocked_words": 4,
+ "blocked_both": 6,
+ "fixed_caught": 5,
+ "fixed_false": 0,
+ "blocked_fixed": 5
+}

@@ -1,0 +1,16 @@
+comparisons: sentences per reply times retrieved chunks | total 75 over 10 replies
+if retrieved chunks were 10: 250 comparisons over 10 replies (25 sentences x 10)
+threshold 0.6 | replies 10 | sentences 25 | sentences with no source 5
+
+words only:  caught 4 of 5 made-up sentences | flagged 0 of 20 correct sentences | replies blocked 4
+numbers only: caught 2 of 5 made-up sentences | flagged 2 of 20 correct sentences
+both:        caught 5 of 5 made-up sentences | flagged 2 of 20 correct sentences | replies blocked 6
+numbers on any retrieved chunk: caught 5 of 5 | flagged 0 of 20 correct | replies blocked 5
+
+  numbers flagged a correct sentence Q1 'You can return an item within fourteen days of delivery.' numbers=[14]
+  numbers flagged a correct sentence Q2 'Orders inside Cairo arrive in one to two days.' numbers=[1, 2]
+  caught Q2 words=True numbers=False support=0.400 'Orders to Alexandria arrive the same day.'
+  caught Q3 words=True numbers=False support=0.333 'Shipping is free on every order, whatever the total.'
+  caught Q6 words=False numbers=True support=0.625 'A password reset link stays valid for twenty four hours.'
+  caught Q7 words=True numbers=False support=0.400 'The warranty also covers accidental drops.'
+  caught Q10 words=True numbers=True support=0.500 'A refund reaches the card in two working days.'

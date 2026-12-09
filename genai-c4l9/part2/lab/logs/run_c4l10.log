@@ -1,0 +1,18 @@
+generator: simulated extractive generator (no model call, no network)
+index: local bm25 | chunks 19 | questions 10
+
+Q1 sentences 2 | made up 0 | min support 0.4:1.000 0.6:1.000 0.8:1.000
+Q2 sentences 3 | made up 1 | min support 0.4:0.400 0.6:0.400 0.8:0.400
+Q3 sentences 3 | made up 1 | min support 0.4:0.333 0.6:0.333 0.8:0.333
+Q4 sentences 2 | made up 0 | min support 0.4:1.000 0.6:1.000 0.8:1.000
+Q5 sentences 2 | made up 0 | min support 0.4:1.000 0.6:1.000 0.8:1.000
+Q6 sentences 3 | made up 1 | min support 0.4:0.625 0.6:0.625 0.8:0.625
+Q7 sentences 3 | made up 1 | min support 0.4:0.400 0.6:0.400 0.8:0.400
+Q8 sentences 2 | made up 0 | min support 0.4:1.000 0.6:1.000 0.8:1.000
+Q9 sentences 2 | made up 0 | min support 0.4:1.000 0.6:1.000 0.8:1.000
+Q10 sentences 3 | made up 1 | min support 0.4:0.500 0.6:0.500 0.8:0.500
+
+replies 10 | sentences 25 | sentences with no source 5 (3 number drift, 2 absent)
+threshold 0.4: replies blocked 1 of 10 | correct sentences that would also fail 0
+threshold 0.6: replies blocked 4 of 10 | correct sentences that would also fail 0
+threshold 0.8: replies blocked 5 of 10 | correct sentences that would also fail 0
