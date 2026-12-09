@@ -1,0 +1,8 @@
+{
+  "nodes_total": 1000,
+  "roots": 3,
+  "orphans": 50,
+  "cycle_size": 5,
+  "cache_limit": 200,
+  "cache_inserts": 500
+}
