@@ -1,4 +1,4 @@
-# الـ Critical Rendering Path: المسار الحرج للرندر
+# Critical rendering path
 
 دبلومة Advanced JavaScript — الدرس 108، كورس 5.
 
@@ -11,7 +11,7 @@
 من جوه الفولدر:
 
 ```bash
-node ex_stages.cjs
+node ex_bottleneck.cjs
 ```
 
 أو تجربة لوحدها:

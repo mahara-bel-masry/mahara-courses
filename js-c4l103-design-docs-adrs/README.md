@@ -1,4 +1,4 @@
-# الـ ADR والـ Design Docs: توثيق القرارات المعمارية
+# Design docs و ADRs
 
 دبلومة Advanced JavaScript — الدرس 103، كورس 4.
 
@@ -17,7 +17,7 @@ bash runfinal.sh
 أو تجربة لوحدها:
 
 ```bash
-node ex_adr_parse.cjs
+node ex_diff.cjs
 ```
 
 ## الملفات

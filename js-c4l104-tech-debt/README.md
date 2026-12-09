@@ -1,4 +1,4 @@
-# الدين التقني (Tech Debt): المسح والتقييم والأولوية
+# Tech debt
 
 دبلومة Advanced JavaScript — الدرس 104، كورس 4.
 
@@ -17,7 +17,7 @@ bash runfinal.sh
 أو تجربة لوحدها:
 
 ```bash
-node ex_scan.cjs
+node ex_diff.cjs
 ```
 
 ## الملفات

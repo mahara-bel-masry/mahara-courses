@@ -1,4 +1,4 @@
-# شغل الـ Git المتقدم: الفروع والدمج والـ Rebase والـ Cherry-pick والـ Stash
+# Git workflows
 
 دبلومة Advanced JavaScript — الدرس 100، كورس 4.
 

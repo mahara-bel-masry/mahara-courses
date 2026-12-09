@@ -1,4 +1,4 @@
-# الكاش: HTTP وCDN وService Worker
+# الكاش في المتصفح والشبكة
 
 دبلومة Advanced JavaScript — الدرس 114، كورس 5.
 
@@ -12,12 +12,6 @@
 
 ```bash
 bash runfinal.sh
-```
-
-أو تجربة لوحدها:
-
-```bash
-node ex_sw.cjs
 ```
 
 runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.

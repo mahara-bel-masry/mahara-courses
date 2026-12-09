@@ -1,4 +1,4 @@
-# بناء الـ CI Pipeline: المراحل والشروط والـ Matrix والكاش والـ Artifacts
+# CI/CD بعمق
 
 دبلومة Advanced JavaScript — الدرس 101، كورس 4.
 
@@ -17,7 +17,7 @@ bash runfinal.sh
 أو تجربة لوحدها:
 
 ```bash
-node ex_plan.cjs
+node ex_diff.cjs
 ```
 
 ## الملفات

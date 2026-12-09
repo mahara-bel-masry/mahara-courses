@@ -1,4 +1,4 @@
-# الـ Long Tasks والـ Flame Graph: فين الوقت بيضيع
+# Performance profiler
 
 دبلومة Advanced JavaScript — الدرس 111، كورس 5.
 
@@ -12,12 +12,6 @@
 
 ```bash
 bash runfinal.sh
-```
-
-أو تجربة لوحدها:
-
-```bash
-node ex_tasks.cjs
 ```
 
 runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.

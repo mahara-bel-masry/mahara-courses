@@ -64,3 +64,19 @@
 | الدرس 68 — جزء 2 | [js-c3l68p2-typescript-external-apis](../js-c3l68p2-typescript-external-apis/) | [فيديو](https://www.youtube.com/watch?v=VOp7UPymleY) |
 | الدرس 69 — جزء 1 | [js-c3l69p1-build-targets-polyfills](../js-c3l69p1-build-targets-polyfills/) | [فيديو](https://www.youtube.com/watch?v=f7iJ5B6D9BQ) |
 | الدرس 69 — جزء 2 | [js-c3l69p2-build-targets-polyfills](../js-c3l69p2-build-targets-polyfills/) | [فيديو](https://www.youtube.com/watch?v=-_XOzJJxZmo) |
+| الدرس 99 | [js-c4l99-logging-observability](../js-c4l99-logging-observability/) | — |
+| الدرس 100 | [js-c4l100-git-workflows](../js-c4l100-git-workflows/) | — |
+| الدرس 101 | [js-c4l101-ci-cd](../js-c4l101-ci-cd/) | — |
+| الدرس 102 | [js-c4l102-release-management](../js-c4l102-release-management/) | — |
+| الدرس 103 | [js-c4l103-design-docs-adrs](../js-c4l103-design-docs-adrs/) | — |
+| الدرس 104 | [js-c4l104-tech-debt](../js-c4l104-tech-debt/) | — |
+| الدرس 105 | [js-c4l105-course-project](../js-c4l105-course-project/) | — |
+| الجزء 106 (مقدمة الكورس الخامس) | — | — |
+| الدرس 107 | [js-c5l107-performance-as-science](../js-c5l107-performance-as-science/) | — |
+| الدرس 108 | [js-c5l108-critical-rendering-path](../js-c5l108-critical-rendering-path/) | — |
+| الدرس 109 | [js-c5l109-core-web-vitals](../js-c5l109-core-web-vitals/) | — |
+| الدرس 110 | [js-c5l110-lighthouse-reports](../js-c5l110-lighthouse-reports/) | — |
+| الدرس 111 | [js-c5l111-performance-profiler](../js-c5l111-performance-profiler/) | — |
+| الدرس 112 | [js-c5l112-javascript-runtime-cost](../js-c5l112-javascript-runtime-cost/) | — |
+| الدرس 113 | [js-c5l113-bundle-splitting-lazy-loading](../js-c5l113-bundle-splitting-lazy-loading/) | — |
+| الدرس 114 | [js-c5l114-browser-network-caching](../js-c5l114-browser-network-caching/) | — |

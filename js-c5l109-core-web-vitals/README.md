@@ -1,4 +1,4 @@
-# الـ Core Web Vitals: LCP وCLS وINP
+# Core Web Vitals
 
 دبلومة Advanced JavaScript — الدرس 109، كورس 5.
 
@@ -12,12 +12,6 @@
 
 ```bash
 bash runfinal.sh
-```
-
-أو تجربة لوحدها:
-
-```bash
-node ex_lcp.cjs
 ```
 
 runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.

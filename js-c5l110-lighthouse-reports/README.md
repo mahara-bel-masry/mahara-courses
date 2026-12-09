@@ -1,4 +1,4 @@
-# تدقيق Lighthouse: الفرص والأولويات
+# Lighthouse وقراءة التقارير
 
 دبلومة Advanced JavaScript — الدرس 110، كورس 5.
 
@@ -12,12 +12,6 @@
 
 ```bash
 bash runfinal.sh
-```
-
-أو تجربة لوحدها:
-
-```bash
-node ex_audits.cjs
 ```
 
 runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.

@@ -1,4 +1,4 @@
-# الـ SemVer والـ Changelog: ترقيم الإصدارات وإدارة الريليز
+# Release management
 
 دبلومة Advanced JavaScript — الدرس 102، كورس 4.
 
@@ -17,7 +17,7 @@ bash runfinal.sh
 أو تجربة لوحدها:
 
 ```bash
-node ex_versions.cjs
+node ex_diff.cjs
 ```
 
 ## الملفات

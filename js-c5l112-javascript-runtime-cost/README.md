@@ -1,4 +1,4 @@
-# مراحل التشغيل والوحدات: Parse وCompile وExecute
+# تكلفة تشغيل JavaScript
 
 دبلومة Advanced JavaScript — الدرس 112، كورس 5.
 
@@ -12,12 +12,6 @@
 
 ```bash
 bash runfinal.sh
-```
-
-أو تجربة لوحدها:
-
-```bash
-node ex_phases.cjs
 ```
 
 runfinal.sh جوّه الفولدر بيفترض مسار البناء الأصلي؛ لتشغيل تجربة لوحدها استخدم `node ex_*.cjs` من جوه الفولدر.
