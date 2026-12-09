@@ -106,3 +106,5 @@
 | الدرس 139 | [js-c6l139-input-limits-and-redos](../js-c6l139-input-limits-and-redos/) | — |
 | الدرس 140 | [js-c6l140-advisories-and-decisions](../js-c6l140-advisories-and-decisions/) | — |
 | الدرس 141 | [js-c6l141-security-code-review-checklist](../js-c6l141-security-code-review-checklist/) | — |
+| الدرس 156 | [js-c7l156-offline-sync](../js-c7l156-offline-sync/) | — |
+| الدرس 157 | [js-c7l157-legacy-code](../js-c7l157-legacy-code/) | — |
