@@ -1,0 +1,9 @@
+const l = require('./list.cjs');
+const rec = l.load();
+const w = l.windowOf(rec, rec.scroll.target_row);
+console.log('target_row=' + rec.scroll.target_row);
+console.log('start_scroll=' + w.start);
+console.log('end_scroll=' + w.end);
+console.log('nodes_scroll=' + w.count);
+console.log('offset_px=' + w.offsetPx);
+console.log('scroll_ms=' + rec.scroll.scroll_ms);

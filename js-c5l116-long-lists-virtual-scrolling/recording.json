@@ -1,0 +1,9 @@
+{
+  "total_rows": 10000,
+  "row_height_px": 40,
+  "viewport_px": 800,
+  "buffer": 5,
+  "before": {"nodes": 10000, "paint_ms": 1400, "memory_mb": 190},
+  "after": {"paint_ms": 45, "memory_mb": 12},
+  "scroll": {"target_row": 5000, "scroll_ms": 8}
+}

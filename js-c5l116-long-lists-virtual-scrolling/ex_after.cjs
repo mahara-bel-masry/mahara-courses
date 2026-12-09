@@ -1,0 +1,11 @@
+const l = require('./list.cjs');
+const rec = l.load();
+const w = l.windowOf(rec, 0);
+console.log('nodes_after=' + w.count);
+console.log('start_after=' + w.start);
+console.log('end_after=' + w.end);
+console.log('paint_ms_after=' + rec.after.paint_ms);
+console.log('memory_mb_after=' + rec.after.memory_mb);
+console.log('saved_ms=' + (rec.before.paint_ms - rec.after.paint_ms));
+console.log('saved_nodes=' + (rec.before.nodes - w.count));
+console.log('saved_memory_mb=' + (rec.before.memory_mb - rec.after.memory_mb));
