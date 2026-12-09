@@ -1,0 +1,10 @@
+'use strict';
+const { score, ITEMS } = require('./score.cjs');
+const { order, moved } = require('./priority.cjs');
+const scored = ITEMS.map((i) => ({ ...i, score: score(i) }));
+const sorted = order(scored);
+console.log(`items=${scored.length}`);
+console.log(`first=${sorted[0].id}`);
+console.log(`last=${sorted[sorted.length - 1].id}`);
+console.log(`moved_positions=${moved(scored, sorted)}`);
+console.log(`order=${sorted.map((i) => i.id).join(',')}`);

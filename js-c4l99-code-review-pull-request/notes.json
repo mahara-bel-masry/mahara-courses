@@ -1,0 +1,8 @@
+[
+  { "id": 1, "file": "cart.new.js", "line": 4, "severity": "blocking", "kind": "behavior", "text": "rate default changes totals for existing callers" },
+  { "id": 2, "file": "cart.new.js", "line": 3, "severity": "blocking", "kind": "magic-number", "text": "TAX constant has no comment on where 0.14 comes from" },
+  { "id": 3, "file": "cart.new.js", "line": 5, "severity": "suggestion", "kind": "naming", "text": "names returns strings, mapNames reads better" },
+  { "id": 4, "file": "cart.new.js", "line": 4, "severity": "suggestion", "kind": "readability", "text": "the reduce body needs a comment for the tax step" },
+  { "id": 5, "file": "cart.new.js", "line": 11, "severity": "nit", "kind": "style", "text": "export order puts TAX last" },
+  { "id": 6, "file": "cart.js", "line": 6, "severity": "blocking", "kind": "bug", "text": "old loop multiplies price by qty without a guard" }
+]

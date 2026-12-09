@@ -1,0 +1,11 @@
+'use strict';
+const { score, ITEMS } = require('./score.cjs');
+const scored = ITEMS.map((i) => ({ ...i, score: score(i) }));
+const top = scored.reduce((a, b) => (b.score > a.score ? b : a));
+const low = scored.reduce((a, b) => (b.score < a.score ? b : a));
+console.log(`items=${scored.length}`);
+console.log(`top=${top.id}`);
+console.log(`top_score=${top.score}`);
+console.log(`low=${low.id}`);
+console.log(`low_score=${low.score}`);
+console.log(`sum=${Math.round(scored.reduce((s, i) => s + i.score, 0) * 100) / 100}`);

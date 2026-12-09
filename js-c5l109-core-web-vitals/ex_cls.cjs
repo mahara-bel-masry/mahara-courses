@@ -1,0 +1,10 @@
+const v = require('./vitals.cjs');
+const data = v.load();
+const r = v.cls(data);
+console.log('layout_shifts=' + data.layout_shifts.length);
+console.log('cls_milli=' + r.milli);
+console.log('cls_value=' + (r.milli / 1000).toFixed(3));
+console.log('worst_shift=' + r.worst.id);
+console.log('worst_shift_milli=' + r.worstMilli);
+console.log('cls_threshold_milli=100');
+console.log('cls_verdict=' + v.verdictCls(r.milli));

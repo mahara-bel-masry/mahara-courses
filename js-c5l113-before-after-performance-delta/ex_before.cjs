@@ -1,0 +1,10 @@
+const p = require('./prof.cjs');
+const rec = p.load();
+const all = p.beforeAll(rec);
+console.log('chunks_before=' + rec.before.chunks);
+console.log('modules_before=' + all.length);
+console.log('kb_before=' + p.totalKb(all));
+console.log('parse_before=' + p.sum(all, 'parse_ms'));
+console.log('compile_before=' + p.sum(all, 'compile_ms'));
+console.log('execute_before=' + p.sum(all, 'execute_ms'));
+console.log('first_load_before=' + p.totalMs(all));

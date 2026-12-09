@@ -1,0 +1,10 @@
+'use strict';
+const { parse, FIXTURES } = require('./adr.cjs');
+const { build } = require('./indexer.cjs');
+const idx = build(FIXTURES.map(parse));
+console.log(`adrs=${idx.sorted.length}`);
+console.log(`active=${idx.active.length}`);
+console.log(`superseded=${idx.superseded.length}`);
+console.log(`chains=${idx.chains.length}`);
+console.log(`chain_targets=${idx.chains.map((c) => c.to).join(',')}`);
+console.log(`index_lines=${idx.lines.length}`);

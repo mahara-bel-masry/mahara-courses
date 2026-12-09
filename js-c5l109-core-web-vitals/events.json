@@ -1,0 +1,18 @@
+{
+  "page": "page/index.html",
+  "lcp_candidates": [
+    {"id": "title", "tag": "H1", "size_bytes": 42000, "time_ms": 620},
+    {"id": "hero", "tag": "IMG", "size_bytes": 184000, "time_ms": 1840},
+    {"id": "card", "tag": "IMG", "size_bytes": 96000, "time_ms": 1210}
+  ],
+  "layout_shifts": [
+    {"id": "banner", "impact_permille": 520, "distance_permille": 280, "time_ms": 1180},
+    {"id": "ad", "impact_permille": 340, "distance_permille": 120, "time_ms": 2140},
+    {"id": "footer", "impact_permille": 100, "distance_permille": 50, "time_ms": 3010}
+  ],
+  "interactions": [
+    {"id": "click-menu", "latency_ms": 232, "time_ms": 2400},
+    {"id": "key-search", "latency_ms": 96, "time_ms": 2900},
+    {"id": "tap-card", "latency_ms": 148, "time_ms": 3300}
+  ]
+}

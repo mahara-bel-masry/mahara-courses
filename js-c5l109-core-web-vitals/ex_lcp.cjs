@@ -1,0 +1,10 @@
+const v = require('./vitals.cjs');
+const data = v.load();
+const big = v.lcp(data);
+console.log('lcp_candidates=' + data.lcp_candidates.length);
+console.log('lcp_element=' + big.id);
+console.log('lcp_tag=' + big.tag);
+console.log('lcp_size_bytes=' + big.size_bytes);
+console.log('lcp_time_ms=' + big.time_ms);
+console.log('lcp_threshold_ms=2500');
+console.log('lcp_verdict=' + v.verdictLcp(big.time_ms));

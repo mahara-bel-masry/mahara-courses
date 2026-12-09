@@ -1,0 +1,12 @@
+const fs = require('fs');
+const path = require('path');
+const dir = path.join(__dirname, 'artifacts');
+fs.rmSync(dir, { recursive: true, force: true });
+fs.mkdirSync(dir, { recursive: true });
+fs.writeFileSync(path.join(dir, 'report.txt'), 'build ok\n');
+fs.writeFileSync(path.join(dir, 'log.txt'), 'step ok\n');
+const files = fs.readdirSync(dir).sort();
+const bytes = files.reduce((a, f) => a + fs.statSync(path.join(dir, f)).size, 0);
+console.log('artifacts=' + files.length);
+console.log('artifact_bytes=' + bytes);
+console.log('artifact_names=' + files.join(','));

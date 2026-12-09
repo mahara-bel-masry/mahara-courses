@@ -1,0 +1,9 @@
+{
+  "stages": [
+    {"name": "build", "needs": [], "steps": [{"run": "build"}]},
+    {"name": "test", "needs": ["build"], "steps": [{"run": "test"}]},
+    {"name": "lint", "needs": ["build"], "if": "lint:true", "steps": [{"run": "lint"}]},
+    {"name": "deploy", "needs": ["test"], "if": "deploy:true", "steps": [{"run": "deploy"}]},
+    {"name": "notify", "needs": ["deploy"], "steps": [{"run": "notify"}]}
+  ]
+}

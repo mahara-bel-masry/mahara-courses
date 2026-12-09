@@ -1,0 +1,13 @@
+'use strict';
+const { measure, stats } = require('./harness.cjs');
+const { dedupeIncludes, dedupeSet } = require('./work.cjs');
+const opts = { warmup: 3, repeats: 15, inner: 20 };
+const a = stats(measure(dedupeIncludes, opts).samples);
+const b = stats(measure(dedupeSet, opts).samples);
+console.log('candidates=2');
+console.log('same_result=' + (dedupeIncludes() === dedupeSet()));
+console.log('includes_median_us=' + Math.round(a.median));
+console.log('set_median_us=' + Math.round(b.median));
+console.log('winner=' + (b.median < a.median ? 'set' : 'includes'));
+console.log('ranges_overlap=' + !(b.max < a.min || a.max < b.min));
+console.log('ratio_at_least_2=' + (a.median >= 2 * b.median));

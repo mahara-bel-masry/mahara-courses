@@ -1,0 +1,14 @@
+{
+  "url": "http://localhost/page/",
+  "categories": {"performance": 88, "accessibility": 91, "best-practices": 83, "seo": 92},
+  "audits": [
+    {"id": "largest-contentful-paint", "score": 0.86, "numericValue": 1840, "details": {"savings_ms": 0}},
+    {"id": "total-blocking-time", "score": 0.74, "numericValue": 210, "details": {"savings_ms": 0}},
+    {"id": "cumulative-layout-shift", "score": 0.88, "numericValue": 0.09, "details": {"savings_ms": 0}},
+    {"id": "render-blocking-resources", "score": 0.94, "numericValue": 0, "details": {"savings_ms": 120}},
+    {"id": "unused-javascript", "score": 0.71, "numericValue": 0, "details": {"savings_ms": 210, "savings_bytes": 31000}},
+    {"id": "properly-size-images", "score": 0.93, "numericValue": 0, "details": {"savings_ms": 60, "savings_bytes": 22000}},
+    {"id": "uses-text-compression", "score": 1.0, "numericValue": 0, "details": {"savings_ms": 0, "savings_bytes": 0}},
+    {"id": "font-display", "score": 0.9, "numericValue": 0, "details": {"savings_ms": 40}}
+  ]
+}

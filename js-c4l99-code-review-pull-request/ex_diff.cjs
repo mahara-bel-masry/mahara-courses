@@ -1,0 +1,15 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const a = fs.readFileSync(path.join(path.dirname(__filename), 'cart.js'), 'utf8').split('\n');
+const b = fs.readFileSync(path.join(path.dirname(__filename), 'cart.new.js'), 'utf8').split('\n');
+const added = b.filter((l) => !a.includes(l)).length;
+const removed = a.filter((l) => !b.includes(l)).length;
+console.log(`old_lines=${a.length}`);
+console.log(`new_lines=${b.length}`);
+console.log(`added=${added}`);
+console.log(`removed=${removed}`);
+console.log(`net=${b.length - a.length}`);
+console.log(`old_chars=${a.join('\n').length}`);
+console.log(`new_chars=${b.join('\n').length}`);
+console.log(`changed_files=2`);

@@ -1,0 +1,15 @@
+const v = require('./vitals.cjs');
+const data = v.load();
+const l = v.verdictLcp(v.lcp(data).time_ms);
+const c = v.verdictCls(v.cls(data).milli);
+const i = v.verdictInp(v.inp(data).latency_ms);
+const all = [l, c, i];
+const count = (x) => all.filter((y) => y === x).length;
+console.log('metrics=' + all.length);
+console.log('lcp_verdict=' + l);
+console.log('cls_verdict=' + c);
+console.log('inp_verdict=' + i);
+console.log('good=' + count('good'));
+console.log('needs_improvement=' + count('needs_improvement'));
+console.log('poor=' + count('poor'));
+console.log('overall=' + (count('poor') ? 'poor' : (count('needs_improvement') ? 'needs_improvement' : 'good')));

@@ -1,0 +1,16 @@
+'use strict';
+const oldCart = require('./cart.js');
+const newCart = require('./cart.new.js');
+const items = [{ price: 10, qty: 2, name: 'a' }, { price: 5, qty: 1, name: 'b' }];
+const oldTotal = oldCart.total(items, 0.14);
+const newTotal = newCart.total(items, 0.14);
+const newDefault = newCart.total(items);
+console.log(`items=${items.length}`);
+console.log(`old_total=${oldTotal}`);
+console.log(`new_total=${newTotal}`);
+console.log(`same_with_rate=${oldTotal === newTotal}`);
+console.log(`new_default_total=${newDefault}`);
+console.log(`default_matches_rate=${newDefault === newTotal}`);
+console.log(`old_names=${oldCart.names(items).join('|')}`);
+console.log(`new_names=${newCart.names(items).join('|')}`);
+console.log(`names_equal=${oldCart.names(items).join('|') === newCart.names(items).join('|')}`);

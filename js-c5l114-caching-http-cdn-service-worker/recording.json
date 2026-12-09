@@ -1,0 +1,14 @@
+{
+  "url": "http://localhost/app/",
+  "assets": [
+    {"id": "a1", "name": "index.html", "kb": 20, "cacheable": false},
+    {"id": "a2", "name": "app.css", "kb": 30, "cacheable": true},
+    {"id": "a3", "name": "app.js", "kb": 80, "cacheable": false},
+    {"id": "a4", "name": "vendor.js", "kb": 300, "cacheable": true},
+    {"id": "a5", "name": "logo.png", "kb": 40, "cacheable": true},
+    {"id": "a6", "name": "font.woff2", "kb": 10, "cacheable": true}
+  ],
+  "before": {"load_ms": 900},
+  "after": {"load_ms": 350},
+  "sw": {"load_ms": 150}
+}

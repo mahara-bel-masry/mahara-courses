@@ -1,0 +1,18 @@
+{
+  "url": "http://localhost/page/",
+  "tasks": [
+    {"id": "t1", "start_ms": 120, "duration_ms": 180},
+    {"id": "t2", "start_ms": 420, "duration_ms": 95},
+    {"id": "t3", "start_ms": 640, "duration_ms": 60},
+    {"id": "t4", "start_ms": 820, "duration_ms": 45}
+  ],
+  "frames": [
+    {"id": "f1", "name": "root", "parent": null, "self_ms": 0},
+    {"id": "f2", "name": "evaluateScript", "parent": "f1", "self_ms": 40},
+    {"id": "f3", "name": "compile", "parent": "f2", "self_ms": 60},
+    {"id": "f4", "name": "renderList", "parent": "f2", "self_ms": 110},
+    {"id": "f5", "name": "sortItems", "parent": "f4", "self_ms": 70},
+    {"id": "f6", "name": "layout", "parent": "f1", "self_ms": 50},
+    {"id": "f7", "name": "paint", "parent": "f1", "self_ms": 30}
+  ]
+}

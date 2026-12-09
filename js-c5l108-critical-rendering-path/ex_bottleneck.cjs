@@ -1,0 +1,13 @@
+'use strict';
+const c = require('./crp.cjs');
+const html = c.readHtml();
+const list = c.resources(html);
+const s = c.summarize(list, html);
+const rows = s.css.concat(s.blocking).map((r) => ({ file: r.file, kind: r.kind, size: c.bytes(r.file) }));
+rows.sort((a, b) => b.size - a.size);
+console.log('blocking_resources=' + rows.length);
+console.log('largest_file=' + rows[0].file);
+console.log('largest_bytes=' + rows[0].size);
+console.log('largest_is_js=' + (rows[0].kind === 'js'));
+console.log('bottleneck_stage=' + (rows[0].kind === 'js' ? 'script' : 'style'));
+console.log('largest_share_pct=' + Math.round((rows[0].size / rows.reduce((a, r) => a + r.size, 0)) * 100));

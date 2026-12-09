@@ -1,0 +1,10 @@
+const { addTax } = require('./src/money.cjs');
+const want = 114;
+const got = addTax(100, 10.4);
+const failed = got === want ? 0 : 1;
+console.log('tests=1');
+console.log('passed=' + (1 - failed));
+console.log('failed=' + failed);
+console.log('expected=' + want);
+console.log('got=' + got);
+process.exitCode = failed === 0 ? 0 : 1;

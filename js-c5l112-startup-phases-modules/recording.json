@@ -1,0 +1,87 @@
+{
+  "url": "http://localhost/app/",
+  "bundle_kb": 240,
+  "phases": [
+    {
+      "id": "p1",
+      "name": "parse",
+      "ms": 140
+    },
+    {
+      "id": "p2",
+      "name": "compile",
+      "ms": 60
+    },
+    {
+      "id": "p3",
+      "name": "execute",
+      "ms": 220
+    }
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "name": "vendor.js",
+      "kb": 120,
+      "parse_ms": 70,
+      "compile_ms": 30,
+      "execute_ms": 40
+    },
+    {
+      "id": "m2",
+      "name": "chart.js",
+      "kb": 60,
+      "parse_ms": 35,
+      "compile_ms": 15,
+      "execute_ms": 95
+    },
+    {
+      "id": "m3",
+      "name": "app.js",
+      "kb": 40,
+      "parse_ms": 20,
+      "compile_ms": 10,
+      "execute_ms": 55
+    },
+    {
+      "id": "m4",
+      "name": "utils.js",
+      "kb": 20,
+      "parse_ms": 15,
+      "compile_ms": 5,
+      "execute_ms": 30
+    }
+  ],
+  "functions": [
+    {
+      "id": "f1",
+      "name": "init",
+      "self_ms": 20
+    },
+    {
+      "id": "f2",
+      "name": "renderChart",
+      "self_ms": 55
+    },
+    {
+      "id": "f3",
+      "name": "formatData",
+      "self_ms": 35
+    },
+    {
+      "id": "f4",
+      "name": "buildTable",
+      "self_ms": 45
+    },
+    {
+      "id": "f5",
+      "name": "attachEvents",
+      "self_ms": 25
+    },
+    {
+      "id": "f6",
+      "name": "hydrate",
+      "self_ms": 40
+    }
+  ]
+}

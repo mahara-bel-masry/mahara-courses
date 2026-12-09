@@ -1,0 +1,15 @@
+'use strict';
+const { measure, stats } = require('./harness.cjs');
+const { dedupeIncludes } = require('./work.cjs');
+const m = measure(dedupeIncludes, { warmup: 3, repeats: 15, inner: 20 });
+const s = stats(m.samples);
+console.log('warmup=' + m.warmup);
+console.log('repeats=' + m.repeats);
+console.log('inner=' + m.inner);
+console.log('input_size=' + require('./work.cjs').INPUT.length);
+console.log('unique_result=' + dedupeIncludes());
+console.log('min_us=' + Math.round(s.min));
+console.log('median_us=' + Math.round(s.median));
+console.log('max_us=' + Math.round(s.max));
+console.log('spread_pct=' + s.spreadPct);
+console.log('median_between_min_max=' + (s.min <= s.median && s.median <= s.max));

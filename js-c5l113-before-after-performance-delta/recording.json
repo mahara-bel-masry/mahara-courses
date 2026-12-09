@@ -1,0 +1,23 @@
+{
+  "url": "http://localhost/app/",
+  "before": {
+    "chunks": 1,
+    "modules": [
+      {"id": "m1", "name": "vendor.js", "kb": 120, "parse_ms": 70, "compile_ms": 30, "execute_ms": 40},
+      {"id": "m2", "name": "chart.js", "kb": 60, "parse_ms": 35, "compile_ms": 15, "execute_ms": 95},
+      {"id": "m3", "name": "app.js", "kb": 40, "parse_ms": 20, "compile_ms": 10, "execute_ms": 55},
+      {"id": "m4", "name": "utils.js", "kb": 20, "parse_ms": 15, "compile_ms": 5, "execute_ms": 30}
+    ]
+  },
+  "after": {
+    "chunks": 3,
+    "initial": [
+      {"id": "m1", "name": "vendor.js", "kb": 120, "parse_ms": 70, "compile_ms": 30, "execute_ms": 40},
+      {"id": "m3", "name": "app.js", "kb": 40, "parse_ms": 25, "compile_ms": 10, "execute_ms": 80}
+    ],
+    "lazy": [
+      {"id": "m2", "name": "chart.js", "kb": 60, "parse_ms": 35, "compile_ms": 15, "execute_ms": 95},
+      {"id": "m4", "name": "utils.js", "kb": 20, "parse_ms": 15, "compile_ms": 5, "execute_ms": 30}
+    ]
+  }
+}

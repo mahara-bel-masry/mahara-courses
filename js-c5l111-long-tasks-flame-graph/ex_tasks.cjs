@@ -1,0 +1,9 @@
+const p = require('./prof.cjs');
+const rec = p.load();
+const lt = p.longTasks(rec);
+console.log('tasks=' + rec.tasks.length);
+console.log('long_tasks=' + lt.length);
+console.log('blocking_ms=' + p.blockingMs(rec));
+console.log('longest_id=' + p.longest(rec).id);
+console.log('longest_ms=' + p.longest(rec).duration_ms);
+console.log('threshold_ms=50');

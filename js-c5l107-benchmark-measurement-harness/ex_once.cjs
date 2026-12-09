@@ -1,0 +1,12 @@
+'use strict';
+const { timeOnce } = require('./harness.cjs');
+const { dedupeIncludes } = require('./work.cjs');
+const times = [];
+for (let i = 0; i < 5; i = i + 1) times.push(timeOnce(dedupeIncludes, 1).us);
+console.log('shots=' + times.length);
+times.forEach((t, i) => console.log('shot_' + (i + 1) + '_us=' + Math.round(t)));
+const allEqual = times.every((t) => t === times[0]);
+console.log('all_equal=' + allEqual);
+const first = times[0];
+const rest = times.slice(1);
+console.log('first_is_slowest=' + rest.every((t) => t < first));

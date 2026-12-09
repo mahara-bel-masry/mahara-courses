@@ -1,0 +1,23 @@
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: lint
+        run: node lint.cjs
+      - name: typecheck
+        run: node typecheck.cjs
+      - name: test
+        run: node test.cjs
+      - name: e2e
+        run: node e2e.cjs
+      - name: summary
+        run: node run_all.cjs

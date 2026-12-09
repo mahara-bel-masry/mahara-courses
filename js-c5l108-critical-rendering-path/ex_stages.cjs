@@ -1,0 +1,13 @@
+'use strict';
+const c = require('./crp.cjs');
+const html = c.readHtml();
+const list = c.resources(html);
+const s = c.summarize(list, html);
+console.log('html_bytes=' + Buffer.byteLength(html));
+console.log('css_files=' + s.css.length);
+console.log('js_files=' + s.js.length);
+console.log('blocking_scripts=' + s.blocking.length);
+console.log('deferred_scripts=' + s.deferred.length);
+console.log('order=' + c.chain(list));
+console.log('css_before_js=' + (s.css.every((r) => list.indexOf(r) < list.findIndex((x) => x.kind === 'js'))));
+console.log('html_before_css=' + (s.css.length > 0 && list[0].kind === 'css'));
