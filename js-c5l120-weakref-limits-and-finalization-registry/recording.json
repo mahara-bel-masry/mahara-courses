@@ -1,0 +1,6 @@
+{
+  "objects": 500,
+  "keep": 40,
+  "weak": 20,
+  "note": "same input every run"
+}
