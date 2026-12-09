@@ -1,0 +1,2 @@
+const d=require('./dom122.cjs');const server='<div><h1>Title</h1><ul><li>a</li><li>b</li><li>c</li></ul></div>';const root=d.el('div');const h=d.add(root,d.el('h1','Title'));const ul=d.add(root,d.el('ul'));['a','b','c'].forEach(function(t){d.add(ul,d.el('li',t));});
+const client=d.render(root);console.log('same='+(server===client?1:0));console.log('mismatch_at='+(server===client?-1:server.split('').findIndex(function(ch,i){return ch!==client[i];})));

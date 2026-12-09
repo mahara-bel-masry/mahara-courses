@@ -87,3 +87,5 @@
 | الدرس 119 | [js-c5l119-memory-leaks-and-diagnosis](../js-c5l119-memory-leaks-and-diagnosis/) | — |
 | الدرس 120 | [js-c5l120-weakref-limits-and-finalization-registry](../js-c5l120-weakref-limits-and-finalization-registry/) | — |
 | الدرس 121 | [js-c5l121-moving-work-to-workers](../js-c5l121-moving-work-to-workers/) | — |
+| الدرس 122 | [js-c5l122-ssr-csr-and-hydration](../js-c5l122-ssr-csr-and-hydration/) | — |
+| الدرس 123 | [js-c5l123-measurement-methodology](../js-c5l123-measurement-methodology/) | — |
