@@ -1,0 +1,18 @@
+provider: local simulated | no account | no network
+
+U1 request="Where is my order 4471?" tool=get_order     args=order_id=4471 schema=ok   tokens_in=25  tokens_out=6   
+U2 request="What is the policy on delivery windows?" tool=search_policy args=query=delivery window,top_k=2 schema=ok   tokens_in=29  tokens_out=11  
+U3 request="Please refund order 4482, it arrived broken." tool=issue_refund  args=amount=90,approval=APR-1,order_id=4482 schema=ok   tokens_in=30  tokens_out=15  
+U4 request="Hello, are you there?" tool=-             args=- schema=ok   tokens_in=25  tokens_out=14  
+
+V1 tool=get_order     args=order_id=44 seventy one                        schema=FAIL order_id does not match ^\d{4}$
+V2 tool=get_order     args=customer_id=C-202,order_id=4471                schema=FAIL customer_id not in the schema
+V3 tool=search_policy args=query=ok,top_k=9                               schema=FAIL query shorter than 3,top_k over 5
+V4 tool=issue_refund  args=amount=90,order_id=4482                        schema=FAIL approval missing
+V5 tool=issue_refund  args=amount=320,approval=APR-1,order_id=4482        schema=FAIL amount over 200
+V6 tool=drop_table    args=name=orders                                    schema=FAIL unknown tool
+
+requests 4 | tool calls 3 | answered without a tool 1
+tokens in 109 | tokens out 46 | total 155
+schema failures in the simulated planner's calls 0 of 3
+hand-made bad calls refused 6 of 6

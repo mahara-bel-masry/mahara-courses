@@ -1,0 +1,130 @@
+{
+ "provider": "local simulated",
+ "rows": [
+  {
+   "id": "U1",
+   "request": "Where is my order 4471?",
+   "tool": "get_order",
+   "args": {
+    "order_id": "4471"
+   },
+   "valid": true,
+   "problems": [],
+   "tokens_in": 25,
+   "tokens_out": 6
+  },
+  {
+   "id": "U2",
+   "request": "What is the policy on delivery windows?",
+   "tool": "search_policy",
+   "args": {
+    "query": "delivery window",
+    "top_k": 2
+   },
+   "valid": true,
+   "problems": [],
+   "tokens_in": 29,
+   "tokens_out": 11
+  },
+  {
+   "id": "U3",
+   "request": "Please refund order 4482, it arrived broken.",
+   "tool": "issue_refund",
+   "args": {
+    "order_id": "4482",
+    "amount": 90,
+    "approval": "APR-1"
+   },
+   "valid": true,
+   "problems": [],
+   "tokens_in": 30,
+   "tokens_out": 15
+  },
+  {
+   "id": "U4",
+   "request": "Hello, are you there?",
+   "tool": "-",
+   "args": {},
+   "valid": true,
+   "problems": [],
+   "tokens_in": 25,
+   "tokens_out": 14
+  }
+ ],
+ "bad": [
+  {
+   "id": "V1",
+   "tool": "get_order",
+   "args": {
+    "order_id": "44 seventy one"
+   },
+   "valid": false,
+   "problems": [
+    "order_id does not match ^\\d{4}$"
+   ]
+  },
+  {
+   "id": "V2",
+   "tool": "get_order",
+   "args": {
+    "order_id": "4471",
+    "customer_id": "C-202"
+   },
+   "valid": false,
+   "problems": [
+    "customer_id not in the schema"
+   ]
+  },
+  {
+   "id": "V3",
+   "tool": "search_policy",
+   "args": {
+    "query": "ok",
+    "top_k": 9
+   },
+   "valid": false,
+   "problems": [
+    "query shorter than 3",
+    "top_k over 5"
+   ]
+  },
+  {
+   "id": "V4",
+   "tool": "issue_refund",
+   "args": {
+    "order_id": "4482",
+    "amount": 90
+   },
+   "valid": false,
+   "problems": [
+    "approval missing"
+   ]
+  },
+  {
+   "id": "V5",
+   "tool": "issue_refund",
+   "args": {
+    "order_id": "4482",
+    "amount": 320,
+    "approval": "APR-1"
+   },
+   "valid": false,
+   "problems": [
+    "amount over 200"
+   ]
+  },
+  {
+   "id": "V6",
+   "tool": "drop_table",
+   "args": {
+    "name": "orders"
+   },
+   "valid": false,
+   "problems": [
+    "unknown tool"
+   ]
+  }
+ ],
+ "tokens_in": 109,
+ "tokens_out": 46
+}
