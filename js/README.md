@@ -114,3 +114,4 @@
 | الدرس 161 | [js-c7l161-ai-code-review-checklist](../js-c7l161-ai-code-review-checklist/) | — |
 | الدرس 162 | [js-c7l162-mentoring-decisions](../js-c7l162-mentoring-decisions/) | — |
 | الدرس 163 | [js-c7l163-tradeoff-docs-rfc](../js-c7l163-tradeoff-docs-rfc/) | — |
+| الدرس 164 | [js-c7l164-code-ownership-conventions](../js-c7l164-code-ownership-conventions/) | — |
