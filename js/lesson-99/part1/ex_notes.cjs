@@ -1,0 +1,13 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const notes = JSON.parse(fs.readFileSync(path.join(path.dirname(__filename), 'notes.json'), 'utf8'));
+const count = (s) => notes.filter((n) => n.severity === s).length;
+const files = [...new Set(notes.map((n) => n.file))];
+console.log(`notes=${notes.length}`);
+console.log(`blocking=${count('blocking')}`);
+console.log(`suggestion=${count('suggestion')}`);
+console.log(`nit=${count('nit')}`);
+console.log(`kinds=${new Set(notes.map((n) => n.kind)).size}`);
+console.log(`files_cited=${files.join(',')}`);
+console.log(`lines_cited=${[...new Set(notes.map((n) => n.line))].sort((a, b) => a - b).join(',')}`);
