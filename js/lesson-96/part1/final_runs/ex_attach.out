@@ -1,0 +1,8 @@
+exit_code=0
+node_version=v22.23.5
+inspector_url_local=yes
+debugger_enabled=yes
+scripts_seen=121
+handler_script=yes
+main_module=server.js
+listening_line=yes
