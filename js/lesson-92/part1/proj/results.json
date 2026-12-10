@@ -1,0 +1,15 @@
+{
+  "defaults": {
+    "items": ["شاي", "قهوة", "سكر"],
+    "empty_query": "",
+    "error_query": "خطأ"
+  },
+  "labels": {
+    "search": "ابحث عن صنف",
+    "submit": "ابحث",
+    "results": "النتائج",
+    "status_empty": "اكتب حاجة الأول",
+    "status_pending": "بيدور...",
+    "status_error": "حصل خطأ في البحث"
+  }
+}
