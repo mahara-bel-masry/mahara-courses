@@ -1,0 +1,9 @@
+exit_code=0
+watch_reads=3
+watch_first=0
+watch_second=10
+watch_third=30
+third_field_type=undefined
+items_missing_value=1
+status=200
+body_total_is_null=yes
