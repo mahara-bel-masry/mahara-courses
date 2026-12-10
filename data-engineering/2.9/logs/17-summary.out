@@ -1,0 +1,11 @@
+python 3.10.12 | lab de29
+$ python3 script/a16_summary.py
+lines: 50000
+clean: 47800
+bad: 2200
+clean share: 95.6 percent
+reasons: 6
+total amount: 21742408.89 EGP
+
+the report is the only place these numbers come from; nothing here recounts the file
+[exit 0]

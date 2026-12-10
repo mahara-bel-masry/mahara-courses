@@ -1,0 +1,13 @@
+python 3.10.12 | lab de29
+$ python3 script/a12_retry.py
+attempt 1 failed: bad ts
+attempt 2 failed: bad ts
+ok on attempt 3
+
+attempt 1 failed: non numeric
+attempt 2 failed: non numeric
+attempt 3 failed: non numeric
+gave up after 3 attempts: non numeric (line 3)
+
+retry is only for failures that can pass later; a bad row will never pass, so it belongs in the counts
+[exit 0]

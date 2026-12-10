@@ -1,0 +1,7 @@
+python 3.10.12 | lab de29
+$ python3 script/a04_else_finally.py
+12.5  -> try ok | else | finally
+N/A   -> except | finally
+
+finally is where the file gets closed, even when the row is bad
+[exit 0]

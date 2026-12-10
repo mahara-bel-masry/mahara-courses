@@ -1,0 +1,13 @@
+python 3.10.12 | lab de29
+$ python3 script/a10_count_reasons.py
+bad ts          300
+broken json     200
+empty           100
+missing amount  500
+negative        400
+non numeric     700
+
+clean rows: 47800
+total amount: 21742408.89
+bad rows: 2200
+[exit 0]

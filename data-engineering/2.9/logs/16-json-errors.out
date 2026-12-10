@@ -1,0 +1,9 @@
+python 3.10.12 | lab de29
+$ python3 script/a15_json_errors.py
+JSONDecodeError parents: JSONDecodeError <- ValueError <- Exception <- BaseException
+is ValueError: True
+{"a": 1}   -> {'a': 1}
+{"a": 1    -> JSONDecodeError: Expecting ',' delimiter: line 1 column 8 (char 7)
+
+catch the narrowest type that can happen; catch ValueError and you also catch a broken JSON line
+[exit 0]

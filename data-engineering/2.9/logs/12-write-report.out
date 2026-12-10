@@ -1,0 +1,6 @@
+python 3.10.12 | lab de29
+$ python3 script/a11_write_report.py
+written: data/report.json
+clean: 47800
+bad: 2200
+[exit 0]

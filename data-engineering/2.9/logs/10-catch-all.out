@@ -1,0 +1,10 @@
+python 3.10.12 | lab de29
+$ python3 script/a09_catch_all.py
+value  -> caught ValueError: bad value
+key    -> caught KeyError: 'amount'
+type   -> caught TypeError: amount is None
+none   -> fine
+
+Exception does not catch KeyboardInterrupt or SystemExit; those are BaseException, and they should stop the program
+a bare except catches them too, which is why it is the wrong tool here
+[exit 0]

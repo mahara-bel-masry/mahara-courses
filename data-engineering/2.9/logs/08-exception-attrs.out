@@ -1,0 +1,12 @@
+python 3.10.12 | lab de29
+$ python3 script/a07_exception_attrs.py
+class: ValueError
+args: ("invalid literal for int() with base 10: 'N/A'",)
+str: invalid literal for int() with base 10: 'N/A'
+parents: ValueError <- Exception <- BaseException <- object
+
+BadRow args: ('bad ts (line 12)',)
+BadRow parents: BadRow <- Exception <- BaseException <- object
+
+KeyError, ValueError, JSONDecodeError and BadRow are all Exception; that is why one except Exception catches them
+[exit 0]

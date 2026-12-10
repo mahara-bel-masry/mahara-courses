@@ -1,0 +1,11 @@
+python 3.10.12 | lab de29
+$ python3 script/a02_try_except.py
+12.50   -> added
+N/A     -> skipped (could not convert string to float: 'N/A')
+7       -> added
+12,50   -> skipped (could not convert string to float: '12,50')
+9.99    -> added
+
+total: 29.49
+without the try, the loop stops at the first bad value and the rest is lost
+[exit 0]

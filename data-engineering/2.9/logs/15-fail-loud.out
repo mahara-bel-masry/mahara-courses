@@ -1,0 +1,6 @@
+python 3.10.12 | lab de29
+$ python3 script/a14_fail_loud.py
+data/truncated.json -> BadRow: broken json (line 1)
+cause: JSONDecodeError
+exit code 1: a config that cannot be read must stop the run, not be counted and skipped
+[exit 1]

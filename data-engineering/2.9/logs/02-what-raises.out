@@ -1,0 +1,9 @@
+python 3.10.12 | lab de29
+$ python3 script/a01_what_raises.py
+int("42")                  -> ok: 42
+int("N/A")                 -> ValueError: invalid literal for int() with base 10: 'N/A'
+{}["amount"]               -> KeyError: 'amount'
+open("data/missing.json")  -> FileNotFoundError: [Errno 2] No such file or directory: 'data/missing.json'
+
+an exception is an object: it has a type and a message, and it stops the line it happened on
+[exit 0]

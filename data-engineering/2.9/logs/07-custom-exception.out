@@ -1,0 +1,12 @@
+python 3.10.12 | lab de29
+$ python3 script/a06_custom_exception.py
+type: BadRow
+str: non numeric (line 41)
+reason: non numeric
+line_no: 41
+detail: N/A 12.50
+is an Exception: True
+caught reason: negative
+
+a plain Exception cannot tell you which row failed; this one can
+[exit 0]

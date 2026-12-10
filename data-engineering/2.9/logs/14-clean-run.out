@@ -1,0 +1,14 @@
+python 3.10.12 | lab de29
+$ python3 script/a13_clean_run.py
+lines: 50000
+clean: 47800
+bad: 2200
+bad ts          300 (expected 300)
+broken json     200 (expected 200)
+empty           100 (expected 100)
+missing amount  500 (expected 500)
+negative        400 (expected 400)
+non numeric     700 (expected 700)
+total amount: 21742408.89
+checks ok
+[exit 0]

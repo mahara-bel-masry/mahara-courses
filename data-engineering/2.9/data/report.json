@@ -1,0 +1,12 @@
+{
+  "clean": 47800,
+  "total": 21742408.89,
+  "counts": {
+    "empty": 100,
+    "broken json": 200,
+    "missing amount": 500,
+    "non numeric": 700,
+    "negative": 400,
+    "bad ts": 300
+  }
+}

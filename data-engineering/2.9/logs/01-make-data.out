@@ -1,0 +1,8 @@
+python 3.10.12 | lab de29
+$ python3 script/make_data.py
+lines written: 50000
+injected: non numeric 700 | missing amount 500 | negative 400 | bad ts 300 | broken json 200 | empty 100
+total bad: 2200
+expected clean: 47800
+events.jsonl bytes: 4059947
+[exit 0]

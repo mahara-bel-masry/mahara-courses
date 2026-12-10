@@ -1,0 +1,23 @@
+python 3.10.12 | lab de29
+$ python3 script/a08_chain.py
+reason: non numeric
+cause type: ValueError
+cause text: could not convert string to float: 'N/A'
+Traceback (most recent call last):
+  File "~/de29/script/pipeline.py", line 11, in parse_row
+    amount = float(obj['amount'])
+ValueError: could not convert string to float: 'N/A'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "~/de29/script/a08_chain.py", line 7, in <module>
+    parse_row({'id': 7, 'amount': 'N/A', 'ts': '2026-03-01T10:00:00'}, 7)
+  File "~/de29/script/pipeline.py", line 13, in parse_row
+    raise BadRow('non numeric', line_no, repr(obj['amount'])) from e
+errors.BadRow: non numeric (line 7)
+
+the traceback keeps both frames: the float that failed and the raise that wrapped it
+
+without from, the original is still there as __context__ but the chain reads less clearly
+[exit 0]

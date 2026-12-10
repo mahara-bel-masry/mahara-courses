@@ -1,0 +1,8 @@
+python 3.10.12 | lab de29
+$ python3 script/a05_raise.py
+'12.50' -> 12.50
+'N/A' -> ValueError: amount is not a number: 'N/A'
+None -> ValueError: amount is missing
+
+raise stops the function at that line, and the message travels with the exception
+[exit 0]

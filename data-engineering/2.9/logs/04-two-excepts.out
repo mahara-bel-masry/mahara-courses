@@ -1,0 +1,9 @@
+python 3.10.12 | lab de29
+$ python3 script/a03_two_excepts.py
+{'amount': '10'} -> ok 10.00
+{'amount': 'x'} -> ValueError: could not convert string to float: 'x'
+{'city': 'cairo'} -> KeyError: no key 'amount'
+{'amount': '-5'} -> ValueError: negative amount
+
+the handler you write is the handler that runs; anything you do not catch keeps going up
+[exit 0]
