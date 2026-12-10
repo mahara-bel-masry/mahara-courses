@@ -1,0 +1,16 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const manual = `export {};
+const raw = 'v13';
+const major: number = 12;
+console.log(major, raw);`;
+const extracted = `export {};
+type Major<S extends string> = S extends \`v\${infer N extends number}\` ? N : never;
+const raw = 'v13' as const;
+const major: Major<typeof raw> = 12;
+console.log(major, raw);`;
+const a = runTsc('vermanual', { 'main.ts': manual });
+const b = runTsc('verinfer', { 'main.ts': extracted });
+console.log('errors with a typed number', a.errors);
+console.log('errors with the number read from the string', b.errors);
+console.log('the two numbers disagree and only the second sees it', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

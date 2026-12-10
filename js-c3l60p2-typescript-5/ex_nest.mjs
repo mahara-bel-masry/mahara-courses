@@ -1,0 +1,17 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+type Tagged<T> = { [K in keyof T]: T[K] };
+type User = { name: string };
+const t: Tagged<User> = { name: 'x' };
+console.log(t['tag:name']);`;
+const nested = `export {};
+type Tagged<T> = { [K in keyof T as \`tag:\${string & K}\`]: T[K] };
+type User = { name: string };
+const t: Tagged<User> = { 'tag:name': 'x' };
+console.log(t['tag:name']);`;
+const a = runTsc('nestplain', { 'main.ts': plain });
+const b = runTsc('nesttag', { 'main.ts': nested });
+console.log('errors with plain keys', a.errors);
+console.log('errors with tagged keys', b.errors);
+console.log('the tagged name exists only in the second', a.errors === 1 && b.errors === 0);
+clean(a.dir); clean(b.dir);

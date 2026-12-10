@@ -1,0 +1,16 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+const raw = 'users/42';
+const head: string = 'user';
+console.log(head, raw);`;
+const split = `export {};
+type Head<S> = S extends \`\${infer H}/\${string}\` ? H : never;
+const raw = 'users/42' as const;
+const head: Head<typeof raw> = 'user';
+console.log(head, raw);`;
+const a = runTsc('splitplain', { 'main.ts': plain });
+const b = runTsc('splitparts', { 'main.ts': split });
+console.log('errors with a plain string', a.errors);
+console.log('errors with the split parts', b.errors);
+console.log('the wrong first part passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

@@ -1,0 +1,17 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+type EventName = string;
+const e: EventName = 'click-tablet';
+console.log(e);`;
+const cross = `export {};
+type Action = 'click' | 'focus';
+type Device = 'desktop' | 'mobile';
+type EventName = \`\${Action}-\${Device}\`;
+const e: EventName = 'click-tablet';
+console.log(e);`;
+const a = runTsc('uniplain', { 'main.ts': plain });
+const b = runTsc('unicross', { 'main.ts': cross });
+console.log('errors with a plain string', a.errors);
+console.log('errors with the combined keys', b.errors);
+console.log('the missing device passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

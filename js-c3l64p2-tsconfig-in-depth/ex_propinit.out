@@ -1,0 +1,3 @@
+errors with the property init flag off 0
+errors with the property init flag on 1
+the property init flag caught the missing assignment true

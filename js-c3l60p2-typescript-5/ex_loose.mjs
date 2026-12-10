@@ -1,0 +1,14 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+const k: string = 'API/users';
+console.log(k);`;
+const tight = `export {};
+type Route = \`api/\${string}\`;
+const k: Route = 'API/users';
+console.log(k);`;
+const a = runTsc('looseplein', { 'main.ts': plain });
+const b = runTsc('loosetight', { 'main.ts': tight });
+console.log('errors with a plain string', a.errors);
+console.log('errors with the tight prefix', b.errors);
+console.log('the upper case key passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

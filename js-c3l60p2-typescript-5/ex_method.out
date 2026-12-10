@@ -1,0 +1,3 @@
+errors with a plain string key 0
+errors with the composed key 1
+the wrong method passed the plain one true

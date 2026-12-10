@@ -1,0 +1,17 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+type Event = 'click' | 'focus';
+type Handlers = { [K in Event]: () => void };
+const h: Handlers = { click: () => {}, focus: () => {} };
+h.onClick();`;
+const tpl = `export {};
+type Event = 'click' | 'focus';
+type Handlers = { [K in Event as \`on\${Capitalize<K>}\`]: () => void };
+const h: Handlers = { onClick: () => {}, onFocus: () => {} };
+h.onClick();`;
+const a = runTsc('evtplain', { 'main.ts': plain });
+const b = runTsc('evttpl', { 'main.ts': tpl });
+console.log('errors with plain keys', a.errors);
+console.log('errors with on prefix keys', b.errors);
+console.log('the handler name exists only in the second', a.errors === 1 && b.errors === 0);
+clean(a.dir); clean(b.dir);

@@ -1,0 +1,14 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+const seg: string = 'comments';
+console.log(seg);`;
+const union = `export {};
+type Segments<S> = S extends \`\${infer H}/\${infer R}\` ? H | Segments<R> : S;
+const seg: Segments<'users/42/posts'> = 'comments';
+console.log(seg);`;
+const a = runTsc('recplain', { 'main.ts': plain });
+const b = runTsc('recunion', { 'main.ts': union });
+console.log('errors with a plain string', a.errors);
+console.log('errors with the segment union', b.errors);
+console.log('the missing segment passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

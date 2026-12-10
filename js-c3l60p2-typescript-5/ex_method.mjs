@@ -1,0 +1,15 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+const key: string = 'PUT /users';
+console.log(key);`;
+const composed = `export {};
+type Method = 'GET' | 'POST';
+type Key = \`\${Method} /users\`;
+const key: Key = 'PUT /users';
+console.log(key);`;
+const a = runTsc('methodplain', { 'main.ts': plain });
+const b = runTsc('methodkey', { 'main.ts': composed });
+console.log('errors with a plain string key', a.errors);
+console.log('errors with the composed key', b.errors);
+console.log('the wrong method passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);

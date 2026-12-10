@@ -1,0 +1,15 @@
+import { runTsc, clean } from './tools/tsrun.mjs';
+const plain = `export {};
+type Action = string;
+const a: Action = 'save';
+console.log(a);`;
+const upper = `export {};
+type Action = Uppercase<'save' | 'delete'>;
+const a: Action = 'save';
+console.log(a);`;
+const a = runTsc('caseplain', { 'main.ts': plain });
+const b = runTsc('caseupper', { 'main.ts': upper });
+console.log('errors with plain string', a.errors);
+console.log('errors with uppercase keys', b.errors);
+console.log('the lowercase value passed the plain one', a.errors === 0 && b.errors === 1);
+clean(a.dir); clean(b.dir);
