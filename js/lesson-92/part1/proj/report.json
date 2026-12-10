@@ -1,0 +1,8 @@
+{
+  "experiments": [
+    { "name": "ex_queries", "checks": 4, "failures": 0, "role_hits": 6, "brittle_hits": 0 },
+    { "name": "ex_events", "checks": 4, "failures": 0, "typed_chars": 3, "search_calls": 1, "rendered_items": 3 },
+    { "name": "ex_async", "checks": 4, "failures": 0, "pending_seen": 1, "settled": 1, "rendered_items": 3 },
+    { "name": "ex_errors", "checks": 5, "failures": 0, "alerts": 2, "calls_empty": 0, "calls_error": 1 }
+  ]
+}
