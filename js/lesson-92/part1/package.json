@@ -1,0 +1,9 @@
+{
+  "name": "lesson-92-component-testing-runs",
+  "private": true,
+  "version": "1.0.0",
+  "description": "تشغيلات درس 92: اختبار المكوّنات بـ Testing Library و jsdom — من غير أي تثبيت وقت التشغيل",
+  "scripts": {
+    "run": "./regen.sh"
+  }
+}
