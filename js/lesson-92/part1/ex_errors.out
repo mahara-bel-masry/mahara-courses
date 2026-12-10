@@ -1,0 +1,5 @@
+alerts_after_empty = 1
+calls_after_empty = 0
+alerts_total = 2
+search_calls = 1
+items_after_error = 0
