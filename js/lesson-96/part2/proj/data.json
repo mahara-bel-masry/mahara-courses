@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "name": "first", "value": 10 },
+    { "name": "second", "value": 20 },
+    { "name": "third", "price": 5 }
+  ],
+  "numerator": 10,
+  "divisor": 0,
+  "expected": { "total": 35, "ratio": 5 }
+}
