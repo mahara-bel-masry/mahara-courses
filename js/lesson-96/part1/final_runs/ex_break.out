@@ -1,0 +1,11 @@
+exit_code=0
+paused_reason=other
+breakpoint_locations=1
+hit_breakpoints=1
+paused_line=6
+call_frames=6
+top_function=total
+sum_at_pause=0
+item_name=first
+status=200
+body_total_is_null=yes
