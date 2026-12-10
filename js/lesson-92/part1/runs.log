@@ -1,0 +1,9 @@
+# node: v22.23.5
+# platform: linux x64
+# timezone: Africa/Cairo
+# packages: none (no npm install, no network)
+# vendor/jsdom.cjs sha256 939fba174d117163ec71fc144ed6de4b46ae14ef0368ed41f7b871b13a2e46f8
+# vendor/rtl-dom.cjs sha256 938d69e2dec5ce2bcffc2afe7aece019a4875e4794ef84c4769bf4c1581798f6
+# vendor/rtl-user.cjs sha256 5f7d0afc9c9d129d39e960f4a35987d2913232a4e25877b9091045a11a318f05
+# vendor/xhr-sync-worker.js sha256 a0498e247544e66795565a474d50a6b1566acacafc1339bcc43587ca1f9a9a50
+# runs: 5 scripts = 4 experiments + 1 report collector
